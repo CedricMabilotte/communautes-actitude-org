@@ -293,7 +293,7 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}">' for l in i18n.LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{path}">'
     swl = "".join(f'<a lang="{l}" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}"{" aria-current=true" if l == L else ""}>{i18n.NOMS[l]}</a>' for l in i18n.LANGS)
     switcher = f'<nav class="langs" aria-label="{e("Langue")}">{swl}</nav>'
-    trad_note = "" if L == "fr" else f'<p class="tradnote wrap">{t("Le français fait foi : cette page est une traduction et peut différer du texte original. Les notes de droits, les chronologies, les sources et certains dossiers restent en français tant qu’ils ne sont pas traduits.")} <a href="{BASE}{path}" hreflang="fr" lang="fr">Français</a></p>'
+    trad_note = ""  # bandeau « le français fait foi » retiré le 2026-12-03 (décision de Cedric)
     i18n_js = "" if L == "fr" else '<script>window.I18N=' + json.dumps({"fiche": t("fiche"), "fiches": t("fiches"), "sur": t("sur"), "plus": t("Afficher {n} de plus ({r} restantes)"), "deg": t("degré"), "copie": t("Lien copié"), "copier": t("Copier le lien :"), "lang": L}, ensure_ascii=False) + '</script>'
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == path else ""}>{e(t)}</a>' for h, t in NAV)
     full_title = title if path == "/" else f"{title} — {t('Communautés reconnues')}"
