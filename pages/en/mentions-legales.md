@@ -1,7 +1,7 @@
 ---
 titre: Legal notice
 kicker: Publisher and hosting
-description: "Publisher, publication director and host of the communautes.actitude.org site."
+description: "Publisher, publication director and host of the peuples.actitude.org site."
 ---
 ## Publisher {#editeur}
 Site published by Cedric Mabilotte, as part of actitude.org. Publication director: Cedric Mabilotte. Contact: [{{CONTACT}}](mailto:{{CONTACT}}).

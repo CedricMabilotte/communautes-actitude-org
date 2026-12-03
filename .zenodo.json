@@ -1,13 +1,13 @@
 {
   "title": "Communautés reconnues — atlas des peuples et communautés disposant de droits d'autonomie",
   "upload_type": "dataset",
-  "description": "Fiches YAML (une par communauté : reconnaissance internationale ou nationale, douze droits d'autonomie, textes, sources), tables et dossiers thématiques ; site communautes.actitude.org. Le français fait foi ; le site est traduit en anglais, espagnol, russe et allemand.",
+  "description": "Fiches YAML (une par communauté : reconnaissance internationale ou nationale, douze droits d'autonomie, textes, sources), tables et dossiers thématiques ; site peuples.actitude.org. Le français fait foi ; le site est traduit en anglais, espagnol, russe et allemand.",
   "creators": [{"name": "Mabilotte, Cedric"}],
   "license": "cc-by-nc-sa-4.0",
   "language": "fra",
   "keywords": ["communs", "peuples autochtones", "droit international", "open data", "autonomie", "atlas"],
   "related_identifiers": [
-    {"identifier": "https://communautes.actitude.org", "relation": "isDocumentedBy", "scheme": "url"},
+    {"identifier": "https://peuples.actitude.org", "relation": "isDocumentedBy", "scheme": "url"},
     {"identifier": "https://github.com/CedricMabilotte/communautes-actitude-org", "relation": "isSupplementTo", "scheme": "url"}
   ]
 }

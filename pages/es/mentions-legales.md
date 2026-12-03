@@ -1,7 +1,7 @@
 ---
 titre: Aviso legal
 kicker: Editor y alojamiento
-description: "Editor, director de la publicación y proveedor de alojamiento del sitio communautes.actitude.org."
+description: "Editor, director de la publicación y proveedor de alojamiento del sitio peuples.actitude.org."
 ---
 ## Editor {#editeur}
 Sitio editado por Cedric Mabilotte, en el marco de actitude.org. Director de la publicación: Cedric Mabilotte. Contacto: [{{CONTACT}}](mailto:{{CONTACT}}).

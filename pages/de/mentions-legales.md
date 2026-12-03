@@ -1,7 +1,7 @@
 ---
 titre: Impressum
 kicker: Herausgeber und Hosting
-description: "Herausgeber, Verantwortlicher für die Veröffentlichung und Hostinganbieter der Website communautes.actitude.org."
+description: "Herausgeber, Verantwortlicher für die Veröffentlichung und Hostinganbieter der Website peuples.actitude.org."
 ---
 ## Herausgeber {#editeur}
 Website herausgegeben von Cedric Mabilotte, im Rahmen von actitude.org. Verantwortlicher für die Veröffentlichung: Cedric Mabilotte. Kontakt: [{{CONTACT}}](mailto:{{CONTACT}}).

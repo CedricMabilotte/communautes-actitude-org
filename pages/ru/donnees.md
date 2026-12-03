@@ -8,4 +8,4 @@ description: "Скачайте атлас признанных сообщест�
 - [communautes.csv](/donnees/communautes.csv): одна строка на сообщество, один столбец на право, с населением, местами, деревнями и площадью. Открывается в электронной таблице.
 - [reserves-communautaires-inde.csv](/donnees/reserves-communautaires-inde.csv): общинные заповедники, объявленные в Индии (название, штат, округ, площадь, год, источник), таблица из тематического досье «Индия: управлять своей территорией в деревне».
 Ключи и значения описаны на странице [Рамка](/cadre/). Исходные карточки в формате YAML находятся в [открытом репозитории]({{REPO}}/tree/main/data/communautes).
-Лицензия: CC BY-NC-SA 4.0. Как цитировать: «Communautés reconnues, communautes.actitude.org».
+Лицензия: CC BY-NC-SA 4.0. Как цитировать: «Communautés reconnues, peuples.actitude.org».

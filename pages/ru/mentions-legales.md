@@ -1,7 +1,7 @@
 ---
 titre: Правовая информация
 kicker: Издатель и хостинг
-description: "Издатель, директор публикации и хостинг-провайдер сайта communautes.actitude.org."
+description: "Издатель, директор публикации и хостинг-провайдер сайта peuples.actitude.org."
 ---
 ## Издатель {#editeur}
 Сайт издаётся Cedric Mabilotte в рамках actitude.org. Директор публикации: Cedric Mabilotte. Контакт: [{{CONTACT}}](mailto:{{CONTACT}}).
