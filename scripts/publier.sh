@@ -12,7 +12,7 @@ flock -n 9 || { echo "une publication est déjà en cours"; exit 0; }
 log() { printf '%s %s\n' "$(date -Is)" "$*" | tee -a _build/publier.log; }
 git fetch -q "$REMOTE" "$BRANCH"
 AVANT=$(git rev-parse HEAD); CIBLE=$(git rev-parse "$REMOTE/$BRANCH")
-if [ "$AVANT" = "$CIBLE" ] && [ "${FORCER:-0}" != 1 ] && [ -f _build/dernier-deploiement ] && [ "$(cat _build/dernier-deploiement)" = "$CIBLE" ]; then
+if [ "$AVANT" = "$CIBLE" ] && [ "${FORCER:-0}" != 1 ] && [ -f _build/dernier-deploiement-$FQDN ] && [ "$(cat _build/dernier-deploiement-$FQDN)" = "$CIBLE" ]; then
   exit 0   # rien de neuf
 fi
 log "début : $AVANT → $CIBLE ($FQDN)"
@@ -20,5 +20,5 @@ git merge -q --ff-only "$REMOTE/$BRANCH"
 "$PY" scripts/social_cards.py 2>&1 | tail -1 | tee -a _build/publier.log
 "$PY" scripts/generate_site.py 2>&1 | tail -1 | tee -a _build/publier.log
 "$PY" scripts/deployer_gandi.py "$FQDN" 2>&1 | tee -a _build/publier.log
-git rev-parse HEAD > _build/dernier-deploiement
+git rev-parse HEAD > _build/dernier-deploiement-$FQDN
 log "terminé : $(git rev-parse --short HEAD)"
