@@ -19,7 +19,7 @@ printf 'cd %s/htdocs-nouveau\nlcd %s\nput -r .\n' "$R" "$SRC" | "${SFTP[@]}" -b 
 BAD=0
 while IFS= read -r d; do
   rel="${d#"$SRC"}"; rel="${rel#/}"
-  l=$(find "$d" -maxdepth 1 -mindepth 1 | wc -l)
+  l=$(find "$d" -maxdepth 1 -mindepth 1 -not -name ".*" | wc -l)   # sftp ls -1 masque les fichiers cachés
   r=$(printf 'ls -1 %s/htdocs-nouveau/%s\n' "$R" "$rel" | "${SFTP[@]}" -b - "$INSTANCE@$HOST" 2>/dev/null | grep -vc '^sftp>' || true)
   [ "$l" = "$r" ] || { echo "ÉCART $rel : local=$l distant=$r"; BAD=1; }
 done < <(find "$SRC" -maxdepth 2 -type d)
