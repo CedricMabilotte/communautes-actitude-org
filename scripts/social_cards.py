@@ -153,11 +153,26 @@ def main():
                 sub = [x for x in fiches if x["uid"] in {c.get("atlas_uid") for c in dos.get("cas") or []}] or fiches
                 shot(card_generic(dos["titre"] if len(dos["titre"]) < 60 else dos["titre"].split(":")[0], f'Dossier thématique · {len(dos.get("cas") or [])} cas', sub, landuri), 1200, 630, CARDS / f"_dossier-{dos['slug']}.jpg")
             shot(card_generic("Douze droits, côte à côte", "Tableau comparatif des droits d'autonomie de chaque communauté de l’atlas.", fiches, landuri), 1200, 630, CARDS / "_comparer.jpg")
+        # Vignettes incrémentales : on ne refait que les fiches dont les données ou le gabarit ont changé.
+        import hashlib, json as _json
+        hfile = ROOT / "assets" / "cards-src" / "hashes.json"
+        try:
+            old = _json.loads(hfile.read_text(encoding="utf-8"))
+        except Exception:
+            old = {}
+        gab = hashlib.sha1(b"".join((ROOT / "scripts" / n).read_bytes() for n in ("social_cards.py", "visuel.py"))).hexdigest()
+        new = {}
         for d in fiches:
             if (only or gen) and d["uid"] not in only:
                 continue
+            src = ROOT / "data" / "communautes" / f"{d['uid']}.yml"
+            h = hashlib.sha1(src.read_bytes() + gab.encode()).hexdigest()
+            new[d["uid"]] = h
+            if old.get(d["uid"]) == h and (CARDS / f"{d['uid']}.jpg").exists() and (CARDS / f"{d['uid']}-portrait.jpg").exists():
+                continue
             shot(card_land(d, landuri), 1200, 630, CARDS / f"{d['uid']}.jpg")
             shot(card_land(d, landuri, portrait=True), 1080, 1350, CARDS / f"{d['uid']}-portrait.jpg")
+        hfile.write_text(_json.dumps({**old, **new}), encoding="utf-8")
         b.close()
     tmp.unlink(missing_ok=True)
     print("vignettes :", len(list(CARDS.glob("*.jpg"))))

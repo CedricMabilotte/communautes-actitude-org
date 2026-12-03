@@ -1,0 +1,10 @@
+[Unit]
+Description=Publication de peuples.actitude.org (Forgejo → vignettes → site → Gandi)
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/publier-communautes
+Environment=PY=%h/publier-communautes/.venv/bin/python
+ExecStart=/usr/bin/bash scripts/publier.sh peuples.actitude.org
+TimeoutStartSec=3h
+Nice=10

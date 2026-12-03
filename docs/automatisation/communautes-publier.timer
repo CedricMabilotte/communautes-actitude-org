@@ -1,0 +1,10 @@
+[Unit]
+Description=Vérifie toutes les 15 min si main a avancé et publie
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
