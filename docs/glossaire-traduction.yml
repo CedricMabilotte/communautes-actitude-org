@@ -1,0 +1,164 @@
+# Glossaire de traduction — le français est la langue de référence.
+# Chaque terme garde la même traduction dans toutes les pages et toutes les fiches.
+titre_site:
+  fr: "Communautés reconnues — qui décide ici ?"
+  en: "Recognised communities — who decides here?"
+  es: "Comunidades reconocidas — ¿quién decide aquí?"
+  ru: "Признанные сообщества — кто здесь решает?"
+  de: "Anerkannte Gemeinschaften – wer entscheidet hier?"
+atlas:
+  en: "atlas"
+  es: "atlas"
+  ru: "атлас"
+  de: "Atlas"
+degre_autonomie:
+  en: "degree of autonomy"
+  es: "grado de autonomía"
+  ru: "степень автономии"
+  de: "Autonomiegrad"
+douze_droits:
+  en: "the twelve rights"
+  es: "los doce derechos"
+  ru: "двенадцать прав"
+  de: "die zwölf Rechte"
+grille:
+  en: "grid"
+  es: "cuadrícula"
+  ru: "сетка"
+  de: "Raster"
+autogouvernement:
+  en: "self-government"
+  es: "autogobierno"
+  ru: "самоуправление"
+  de: "Selbstregierung"
+gestion_propre:
+  en: "own management"
+  es: "gestión propia"
+  ru: "собственное управление"
+  de: "Eigenverwaltung"
+institutions_propres:
+  en: "own institutions"
+  es: "instituciones propias"
+  ru: "собственные институты"
+  de: "eigene Institutionen"
+pouvoir_normatif:
+  en: "rule-making power"
+  es: "potestad normativa"
+  ru: "нормотворческая власть"
+  de: "Normsetzungsbefugnis"
+justice_propre:
+  en: "own justice"
+  es: "justicia propia"
+  ru: "собственное правосудие"
+  de: "eigene Gerichtsbarkeit"
+terres_territoire:
+  en: "lands and territory"
+  es: "tierras y territorio"
+  ru: "земли и территория"
+  de: "Land und Territorium"
+ressources_naturelles:
+  en: "natural resources"
+  es: "recursos naturales"
+  ru: "природные ресурсы"
+  de: "natürliche Ressourcen"
+consultation_consentement:
+  en: "consultation and consent"
+  es: "consulta y consentimiento"
+  ru: "консультации и согласие"
+  de: "Konsultation und Zustimmung"
+cclpi:
+  fr: "consentement libre, préalable et éclairé"
+  en: "free, prior and informed consent"
+  es: "consentimiento libre, previo e informado"
+  ru: "свободное, предварительное и осознанное согласие"
+  de: "freie, vorherige und informierte Zustimmung"
+sieges_garantis:
+  en: "guaranteed seats"
+  es: "escaños garantizados"
+  ru: "гарантированные места"
+  de: "garantierte Sitze"
+statut_personnel:
+  en: "personal status"
+  es: "estatuto personal"
+  ru: "личный статус"
+  de: "Personalstatut"
+autodetermination_externe:
+  en: "choosing one's status (external self-determination)"
+  es: "elegir su estatuto (autodeterminación externa)"
+  ru: "выбор своего статуса (внешнее самоопределение)"
+  de: "Wahl des eigenen Status (äußere Selbstbestimmung)"
+autonomie_legislative:
+  en: "legislative autonomy"
+  es: "autonomía legislativa"
+  ru: "законодательная автономия"
+  de: "Gesetzgebungsautonomie"
+autodetermination_ouverte:
+  en: "open self-determination"
+  es: "autodeterminación abierta"
+  ru: "открытое самоопределение"
+  de: "offene Selbstbestimmung"
+peuple_autochtone:
+  en: "Indigenous people"
+  es: "pueblo indígena"
+  ru: "коренной народ"
+  de: "indigenes Volk"
+peuple_tribal:
+  en: "tribal people"
+  es: "pueblo tribal"
+  ru: "племенной народ"
+  de: "in Stämmen lebendes Volk"
+minorite_nationale:
+  en: "national minority"
+  es: "minoría nacional"
+  ru: "национальное меньшинство"
+  de: "nationale Minderheit"
+territoire_non_autonome:
+  en: "Non-Self-Governing Territory"
+  es: "territorio no autónomo"
+  ru: "несамоуправляющаяся территория"
+  de: "Hoheitsgebiet ohne Selbstregierung"
+communaute_locale:
+  en: "local community"
+  es: "comunidad local"
+  ru: "местная община"
+  de: "lokale Gemeinschaft"
+afrodescendant:
+  en: "Afro-descendant community"
+  es: "comunidad afrodescendiente"
+  ru: "община афропотомков"
+  de: "afrodeszendente Gemeinschaft"
+droit_de_reponse:
+  en: "right of reply"
+  es: "derecho de réplica"
+  ru: "право на ответ"
+  de: "Recht auf Gegendarstellung"
+verifie:
+  en: "verified"
+  es: "verificado"
+  ru: "проверено"
+  de: "überprüft"
+non_confirme:
+  en: "unconfirmed"
+  es: "no confirmado"
+  ru: "не подтверждено"
+  de: "nicht bestätigt"
+effectivite:
+  en: "effective application"
+  es: "aplicación efectiva"
+  ru: "фактическое применение"
+  de: "tatsächliche Anwendung"
+onu:
+  en: "United Nations (UN)"
+  es: "Naciones Unidas (ONU)"
+  ru: "Организация Объединённых Наций (ООН)"
+  de: "Vereinte Nationen (UN)"
+oit_169:
+  en: "ILO Convention No. 169"
+  es: "Convenio n.º 169 de la OIT"
+  ru: "Конвенция МОТ № 169"
+  de: "IAO-Übereinkommen Nr. 169"
+dnudpa:
+  en: "UN Declaration on the Rights of Indigenous Peoples"
+  es: "Declaración de las Naciones Unidas sobre los derechos de los pueblos indígenas"
+  ru: "Декларация Организации Объединённых Наций о правах коренных народов"
+  de: "Erklärung der Vereinten Nationen über die Rechte indigener Völker"
