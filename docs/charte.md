@@ -1,4 +1,4 @@
-# Charte visuelle — communautes.actitude.org (V01.2, 2026-10-01)
+# Charte visuelle — peuples.actitude.org (V01.2, 2026-10-01)
 
 Deux thèmes, deux lectures des mêmes données. Le thème suit le réglage du système ; le bouton « Clair / sombre » force l'un ou l'autre.
 

@@ -1,7 +1,7 @@
 ---
 titre: Mentions légales
 kicker: Éditeur et hébergement
-description: "Éditeur, directeur de la publication et hébergeur du site communautes.actitude.org."
+description: "Éditeur, directeur de la publication et hébergeur du site peuples.actitude.org."
 ---
 ## Éditeur {#editeur}
 

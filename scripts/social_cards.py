@@ -75,7 +75,7 @@ def card_land(d, landuri, portrait=False):
     t = d["titre"]; ex = d["nom"] if d["titre"] != d["nom"] else (d.get("territoire") or "")
     kick = f'{g.REGIONS[d["region"]]} · {g.TYPES[d["type"]]}'
     lbl = g.DEGRES[d["degre"]][1]
-    foot_txt = 'communautes.actitude.org'
+    foot_txt = 'peuples.actitude.org'
     if not portrait:
         fs = fit(t, 88, 16)
         inner = f"""
@@ -125,7 +125,7 @@ def card_generic(title, sub, fiches, landuri):
 </div>
 <div class="loc" style="position:absolute;left:600px;top:110px;width:560px"><img src="{landuri}">{''.join(pts)}</div>
 <div class="lad" style="position:absolute;left:600px;top:420px;width:560px">{ladder(-1)}</div>
-<div class="foot" style="left:64px;right:64px;top:568px"><span>communautes.actitude.org</span><b><span class="mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Communautés reconnues</b></div>"""
+<div class="foot" style="left:64px;right:64px;top:568px"><span>peuples.actitude.org</span><b><span class="mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Communautés reconnues</b></div>"""
     return doc(1200, 630, inner)
 
 def main():

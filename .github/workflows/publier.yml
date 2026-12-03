@@ -1,4 +1,4 @@
-name: Publication — communautes.actitude.org
+name: Publication — peuples.actitude.org
 # Régénère le site depuis data/ et le publie sur GitHub Pages à chaque push sur main.
 on:
   push:

@@ -2,7 +2,7 @@
 
 Atlas des peuples et communautés officiellement reconnus (Nations unies, systèmes régionaux ou État) qui disposent, dans le droit de leur État, de droits d'autonomie : institutions propres, terres, justice, langue, jusqu'au choix de leur statut.
 
-Site : **https://communautes.actitude.org**
+Site : **https://peuples.actitude.org**
 
 Créé par Cedric Mabilotte. Licence : CC BY-NC-SA 4.0 (voir `LICENCE`).
 
@@ -30,12 +30,12 @@ Ajouter une communauté : créer `data/communautes/<uid>.yml` sur le modèle de 
 
 ## Corrections
 
-Voir la page [Droit de réponse](https://communautes.actitude.org/droit-de-reponse/) ou ouvrir un ticket.
+Voir la page [Droit de réponse](https://peuples.actitude.org/droit-de-reponse/) ou ouvrir un ticket.
 
 ## Réutiliser
 
-- **Fiches** : `data/communautes/<slug>.yml` (une fiche par communauté), tables dans `data/tables/`, dossiers dans `data/dossiers/`. Adresse stable sur le site : https://communautes.actitude.org/c/<slug>/ (site hors ligne au 08/11 : certificat, ticket Support en cours).
-- **Téléchargement** : https://communautes.actitude.org/donnees/communautes.json et communautes.csv (régénérés au build).
+- **Fiches** : `data/communautes/<slug>.yml` (une fiche par communauté), tables dans `data/tables/`, dossiers dans `data/dossiers/`. Adresse stable sur le site : https://peuples.actitude.org/c/<slug>/ (site hors ligne au 08/11 : certificat, ticket Support en cours).
+- **Téléchargement** : https://peuples.actitude.org/donnees/communautes.json et communautes.csv (régénérés au build).
 - **Licences** (`LICENSE`) : textes CC BY-NC-SA 4.0 ; données ODbL 1.0 ; code AGPL-3.0-or-later ; sources tierces à leur licence.
 - **Citer** : `CITATION.cff` (GitHub : « Cite this repository »). Archive pérenne : Software Heritage,
   https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/CedricMabilotte/communautes-actitude-org

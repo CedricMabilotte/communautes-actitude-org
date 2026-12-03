@@ -11,4 +11,4 @@ L'ensemble de l'atlas est téléchargeable. Les deux fichiers sont régénérés
 
 Les clés et les valeurs sont décrites sur la page [Le cadre](/cadre/). Les fiches sources, au format YAML, sont dans le [dépôt public]({{REPO}}/tree/main/data/communautes).
 
-Licence : CC BY-NC-SA 4.0. Citer : « Communautés reconnues, communautes.actitude.org ».
+Licence : CC BY-NC-SA 4.0. Citer : « Communautés reconnues, peuples.actitude.org ».

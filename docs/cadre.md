@@ -1,4 +1,4 @@
-# Cadre de catégorisation — communautes.actitude.org
+# Cadre de catégorisation — peuples.actitude.org
 
 Version 2 — 2026-10-01 : le critère d'entrée s'ouvre aux reconnaissances nationales et régionales ; ajout des chiffres (lieux, villages, surface, population). Version 1.1 — 2026-09-30 (libellés affichés, base territoriale/personnelle, force de la reconnaissance ONU, règle du degré). Ce cadre fixe ce qu'on range, comment on le range, et ce qu'on refuse de conclure.
 
