@@ -1,0 +1,248 @@
+porto-rico:
+  nom: Puerto Rico (Estado Libre Asociado)
+  titre: Puerto Rico (Estado Libre Asociado)
+  territoire: Isla de Puerto Rico e islas adyacentes (Vieques, Culebra, Mona)
+prefectures-districts-autonomes-chine:
+  nom: Prefecturas y distritos autónomos de China
+  titre: Prefecturas y distritos autónomos de China
+  territoire: Prefecturas autónomas y distritos o banderas autónomos situados fuera de las cinco regiones autónomas o dentro de ellas, en particular en Yunnan, Sichuan, Qinghai, Guizhou, Gansu, Jilin, Hunan, Hubei y Xinjiang
+tsawwassen-premiere-nation:
+  nom: Primera Nación Tsawwassen
+  titre: Primera Nación Tsawwassen
+  territoire: Tierras tsawwassen, Roberts Bank, delta del Fraser (Columbia Británica)
+yukon-premieres-nations:
+  nom: Primeras Naciones autónomas del Yukón
+  titre: Primeras Naciones autónomas del Yukón
+  territoire: Tierras designadas de las once Primeras Naciones autónomas (Yukón)
+competence-education-premieres-nations-cb:
+  nom: Primeras Naciones de Columbia Británica (competencia en educación)
+  titre: Primeras Naciones de Columbia Británica (competencia en educación)
+  territoire: Tierras de reserva de las siete Primeras Naciones participantes, Columbia Británica
+great-bear-rainforest:
+  nom: Primeras Naciones de la selva pluvial del Gran Oso
+  titre: Primeras Naciones de la selva pluvial del Gran Oso
+  territoire: Selva pluvial del Gran Oso (Great Bear Rainforest), costa central y costa norte de Columbia Británica, con la parte sur de la costa central
+reserves-premieres-nations-loi-sur-les-indiens:
+  nom: Primeras Naciones y reservas regidas por la Indian Act (Ley de Indios)
+  titre: Primeras Naciones y reservas regidas por la Indian Act (Ley de Indios)
+  territoire: Reservas indias de las provincias y de los Territorios del Noroeste (Canadá)
+maanulthes-premieres-nations:
+  nom: Primeras Naciones maa-nulth (Nuu-chah-nulth)
+  titre: Primeras Naciones maa-nulth (Nuu-chah-nulth)
+  territoire: Tierras maa-nulth, costa oeste de la isla de Vancouver, desde Barkley Sound hasta Kyuquot Sound (Columbia Británica)
+gestion-terres-premieres-nations:
+  nom: Primeras Naciones bajo el Acuerdo Marco sobre la Gestión de las Tierras de las Primeras Naciones
+  titre: Primeras Naciones bajo el Acuerdo Marco sobre la Gestión de las Tierras de las Primeras Naciones
+  territoire: Tierras de reserva y tierras reservadas (en el Yukón) de las Primeras Naciones signatarias cuyo código de tierras está en vigor, en varias provincias y territorios de Canadá
+traite-victoria-gellung-warl:
+  nom: Primeros Pueblos de Victoria (tratado de 2025)
+  titre: Primeros Pueblos de Victoria (tratado de 2025)
+  territoire: Estado de Victoria
+presidences-communaute-usages-tlaxcala:
+  nom: Presidencias de comunidad consuetudinarias de Tlaxcala
+  titre: Presidencias de comunidad consuetudinarias de Tlaxcala
+  territoire: 94 localidades (presidencias de comunidad) repartidas en 24 municipios del estado de Tlaxcala
+assentamentos-agroextractivistes-bresil:
+  nom: Proyectos de Asentamiento Agroextractivistas (PAE) de Brasil
+  titre: Proyectos de Asentamiento Agroextractivistas (PAE) de Brasil
+  territoire: Tierras públicas federales asignadas por el INCRA, el Instituto Nacional de Colonización y Reforma Agraria, a poblaciones que las ocupan tradicionalmente; 403 proyectos creados en la Amazonia Legal hasta 2017
+proprietes-communautaires-paysannes-bolivie:
+  nom: Propiedades comunitarias de las comunidades campesinas de Bolivia
+  titre: Propiedades comunitarias de las comunidades campesinas de Bolivia
+  territoire: Valles, llanuras tropicales y Altiplano de Bolivia
+voivodine-serbie:
+  nom: Provincia Autónoma de Voivodina
+  titre: Provincia Autónoma de Voivodina
+  territoire: 'Provincia Autónoma de Voivodina, en el norte de Serbia: Bačka, Banato y Srem, 45 ciudades y municipios'
+jeju:
+  nom: Provincia Autónoma Especial de Jeju
+  titre: Provincia Autónoma Especial de Jeju
+  territoire: Isla de Jeju e islas anexas (Udo, Chuja, Gapa, Mara, Biyang), al sur de la península de Corea
+galapagos-regime-special:
+  nom: Provincia de Galápagos (régimen especial)
+  titre: Provincia de Galápagos (régimen especial)
+  territoire: Archipiélago de Galápagos, en el Pacífico; cantones de San Cristóbal, Santa Cruz e Isabela; capital Puerto Baquerizo Moreno
+prud-homies-peche-mediterranee:
+  nom: Prud'homies de pesca del Mediterráneo
+  titre: Prud'homies de pesca del Mediterráneo
+  territoire: Litoral mediterráneo de la Francia continental, desde la frontera española hasta la frontera italiana, y Córcega; en el mar, hasta el límite de las aguas territoriales (12 millas marinas)
+afroboliviens:
+  nom: Pueblo afroboliviano
+  titre: Pueblo Afroboliviano
+  territoire: Yungas del departamento de La Paz (provincias de Nor Yungas, Sud Yungas y Caranavi), con poblaciones urbanas en La Paz, Cochabamba y Santa Cruz
+peuple-afroequatorien-territoires-ancestraux:
+  nom: Pueblo afroecuatoriano y territorios ancestrales del norte de Esmeraldas
+  titre: Pueblo afroecuatoriano
+  territoire: Tierras colectivas de las comunidades afroecuatorianas de la provincia de Esmeraldas (cantones del norte)
+pueblos-originarios-cdmx:
+  nom: Pueblos y barrios originarios de la Ciudad de México
+  titre: Pueblos y barrios originarios de la Ciudad de México
+  territoire: 'Ciudad de México: pueblos y barrios originarios, concentrados en las alcaldías del sur (Milpa Alta, Xochimilco, Tláhuac, Tlalpan, La Magdalena Contreras, Cuajimalpa, Álvaro Obregón)'
+afar-ethiopie:
+  nom: Afar de Etiopía
+  titre: Qafar
+  territoire: 'Estado Regional Afar (capital: Semera)'
+karakalpaks-karakalpakstan:
+  nom: Karakalpacos
+  titre: Qaraqalpaqlar
+  territoire: República de Karakalpastán
+qom-wichi-moqoit-chaco:
+  nom: Qom, Wichí y Moqoit de la provincia del Chaco
+  titre: Qom, Wichí, Moqoit
+  territoire: Provincia del Chaco (Argentina), en particular los departamentos General Güemes, Libertador General San Martín, San Fernando y 25 de Mayo
+karaimes-krymtchaks-ukraine:
+  nom: Caraítas y krymchaks de Crimea
+  titre: Qrımqaraylar ; Qrımçahlar
+  territoire: Península de Crimea (República Autónoma de Crimea y Sebastopol)
+tatars-crimee:
+  nom: Tártaros de Crimea
+  titre: Qırımtatarlar
+  territoire: Península de Crimea (República Autónoma de Crimea y Sebastopol)
+quebecois-quebec:
+  nom: Nación quebequesa
+  titre: Quebequeses
+  territoire: Provincia de Quebec
+quilombolas-bresil:
+  nom: Quilombolas
+  titre: Quilombolas
+  territoire: Territorios quilombolas (comunidades remanentes de quilombos), principalmente en el Nordeste
+quotas-developpement-communautaire-alaska-occidental:
+  nom: Cuotas de pesca comunitarias del oeste de Alaska (CDQ)
+  titre: Cuotas de pesca comunitarias del oeste de Alaska (CDQ)
+  territoire: Aldeas del oeste de Alaska nombradas por la ley, la mayoría situadas a menos de 50 millas de la costa del mar de Bering, desde las islas Aleutianas hasta el estrecho de Bering; zona de gestión de pesquerías del mar de Bering y las islas Aleutianas
+raui-iles-cook:
+  nom: Ra'ui de las islas Cook
+  titre: Ra'ui de las islas Cook
+  territoire: Arrecifes, lagunas y tierras de los distritos de las islas Cook sometidos a ra'ui
+rahui-polynesie-francaise:
+  nom: Rāhui de la Polinesia Francesa
+  titre: Rāhui de la Polinesia Francesa
+  territoire: Lagunas y espacios marítimos de las comunas y comunas asociadas con un rāhui o una zona de pesca reglamentada (Tahití, Moorea, Tetiaroa, Raiatea, Tuamotu, Tubuai, Ua Huka)
+raizales-san-andres-colombie:
+  nom: Raizales de San Andrés et Providencia
+  titre: Raizales de San Andrés et Providencia
+  territoire: Departamento archipiélago de San Andrés, Providencia y Santa Catalina
+rapa-nui-chili:
+  nom: Rapa Nui
+  titre: Rapa Nui
+  territoire: Territorio Especial de Isla de Pascua (Rapa Nui)
+raqaypampa-bolivie:
+  nom: Quechuas de Raqaypampa
+  titre: Raqaypampa
+  territoire: Territorio Indígena Originario Campesino de Raqaypampa (TIOC-R), provincia de Mizque, departamento de Cochabamba
+recifs-coutumiers-chuuk:
+  nom: Arrecifes y municipios consuetudinarios de Chuuk
+  titre: Arrecifes y municipios consuetudinarios de Chuuk
+  territoire: Estado de Chuuk (laguna de Chuuk e islas exteriores)
+regimes-speciaux-gestion-parcs-colombie:
+  nom: Regímenes especiales de manejo de los parques nacionales (Colombia)
+  titre: Regímenes especiales de manejo de los parques nacionales (Colombia)
+  territoire: 'Parques nacionales naturales de Colombia cuya área se superpone total o parcialmente con un resguardo (tierra colectiva indígena titulada): Amazonía, Pacífico, Caribe y Andes'
+oecusse-ambeno:
+  nom: Región Administrativa Especial de Oé-Cusse Ambeno
+  titre: Región Administrativa Especial de Oé-Cusse Ambeno
+  territoire: Enclave de Oé-Cusse Ambeno (Região Administrativa Especial de Oe-Cusse Ambeno, RAEOA), costa norte de la parte occidental de Timor
+hong-kong:
+  nom: Región Administrativa Especial de Hong Kong
+  titre: Región Administrativa Especial de Hong Kong
+  territoire: Hong Kong
+macao:
+  nom: Región Administrativa Especial de Macao
+  titre: Región Administrativa Especial de Macao
+  territoire: Península de Macao, islas de Taipa y Coloane, relleno de Cotai y zonas ganadas al mar, orilla occidental del delta del río de las Perlas
+gran-chaco-autonomie-regionale-bolivie:
+  nom: Región Autónoma del Gran Chaco
+  titre: Región Autónoma del Gran Chaco
+  territoire: Región del Gran Chaco tarijeño (municipios de Yacuiba, Caraparí y Villa Montes), departamento de Tarija
+gorno-badakhchan-tadjikistan:
+  nom: Región Autónoma de Gorno-Badakhshán (Pamir)
+  titre: Región Autónoma de Gorno-Badakhshán (Pamir)
+  territoire: Región Autónoma de Gorno-Badakhshán (Kŭhistoni Badakhshon), Pamir
+sicile:
+  nom: Región Siciliana
+  titre: Región Siciliana
+  territoire: Sicilia y las islas Eolias, Egadas, Pelagias, Ustica y Pantelleria
+regions-anglophones-statut-special-cameroun:
+  nom: Regiones de estatuto especial de Camerún
+  titre: Regiones de estatuto especial de Camerún
+  territoire: Regiones del Noroeste (capital Bamenda) y del Suroeste (capital Buea), oeste de Camerún
+regole-venetie:
+  nom: Regole del Véneto
+  titre: Regole del Véneto
+  territoire: Bosques, pastos y pastos de alta montaña en propiedad colectiva, sobre todo en la provincia de Belluno (Cadore, Comelico, Ampezzo, Zoldo, Alpago), y una Regola en la provincia de Vicenza (Véneto)
+abkhazie-georgie:
+  nom: República Autónoma de Abjasia (derecho georgiano)
+  titre: República Autónoma de Abjasia (derecho georgiano)
+  territoire: República Autónoma de Abjasia, noroeste de Georgia
+adjarie-georgie:
+  nom: República Autónoma de Adjaria
+  titre: República Autónoma de Adjaria
+  territoire: Adjaria, en el suroeste de Georgia, en el mar Negro, en la frontera con Turquía; capital Batumi
+nakhitchevan-azerbaidjan:
+  nom: República Autónoma de Najicheván
+  titre: República Autónoma de Najicheván
+  territoire: Najicheván, exclave de Azerbaiyán entre Armenia, Irán y Turquía; capital Najicheván
+republiques-nationales-russie:
+  nom: Repúblicas nacionales de Rusia
+  titre: Repúblicas nacionales de Rusia
+  territoire: 19 repúblicas de la Federación de Rusia (excepto Tatarstán y Yakutia)
+reserves-communales-perou:
+  nom: Reservas comunales del Perú
+  titre: Reservas comunales del Perú
+  territoire: Reservas comunales (categoría de área natural protegida) de la Amazonía peruana, en los departamentos de Amazonas, Cusco, Huánuco, Junín, Loreto, Madre de Dios, Pasco y Ucayali
+reserves-peche-communautaires-namibie:
+  nom: Reservas de pesca comunitarias de Namibia
+  titre: Reservas de pesca comunitarias de Namibia
+  territoire: Canales, llanuras de inundación y charcas de los ríos Zambeze, Chobe y Kwando (región del Zambeze) y del río Kavango (región de Kavango Oriental), en siete conservancias comunales
+reserves-extractivistes-bresil:
+  nom: Reservas extractivistas (RESEX) de Brasil
+  titre: Reservas extractivistas (RESEX) de Brasil
+  territoire: 98 reservas extractivistas federales, estatales y municipal, sobre todo en la Amazonía y en el litoral
+reserves-forestieres-villageoises-tanzanie:
+  nom: Reservas forestales aldeanas de Tanzania
+  titre: Reservas forestales aldeanas de Tanzania
+  territoire: Reservas forestales aldeanas en tierras de la aldea, reservas forestales comunitarias y áreas de manejo forestal aldeano dentro de reservas del Estado y de las autoridades locales, Tanzania continental
+reserves-marines-interet-halieutique-galice:
+  nom: Reservas marinas cogestionadas de Galicia
+  titre: Reservas marinas cogestionadas de Galicia
+  territoire: 'Aguas interiores de Galicia: costa de Lira (Os Miñarzos, Costa da Morte) y ría de Cedeira, provincia de A Coruña'
+reserves-naturelles-communautaires-senegal:
+  nom: Reservas naturales comunitarias de Senegal
+  titre: Reservas naturales comunitarias de Senegal
+  territoire: Territorios de los municipios (antiguas comunidades rurales) que han creado una reserva, sobre todo en las regiones de Matam, Tambacounda, Kédougou, Kolda, Fatick, Thiès, Louga, Saint-Louis y Ziguinchor
+resguardos-colombie:
+  nom: Resguardos indígenas de Colombia
+  titre: Resguardos indígenas de Colombia
+  territoire: Resguardos (tierras colectivas tituladas a nombre de comunidades indígenas)
+rodrigues-maurice:
+  nom: Rodrigues
+  titre: Rodrigues
+  territoire: Isla Rodrigues, en el océano Índico, a unos 560 km al este de la isla Mauricio; capital Port-Mathurin
+roms-slovenie:
+  nom: Comunidad romaní de Eslovenia
+  titre: Roma
+  territoire: Prekmurje, Dolenjska, Bela krajina y Posavje (20 municipios de asentamiento histórico)
+roms-hongrie:
+  nom: Romaníes de Hungría
+  titre: Roma / Cigányok / Beás
+  territoire: Hungría (autogobiernos locales, territoriales y nacional)
+hongrois-sicules-roumanie:
+  nom: Húngaros de Rumanía
+  titre: Romániai magyarok ; székelyek
+  territoire: Rumanía, sobre todo Transilvania; País Sículo (condados de Harghita y Covasna y parte de Mureș)
+rondas-campesinas-perou:
+  nom: Rondas campesinas del Perú
+  titre: Rondas campesinas del Perú
+  territoire: Zonas rurales del Perú, en particular Cajamarca y el norte de los Andes
+rotuma-fidji:
+  nom: Rotumanos
+  titre: Rotumanos
+  territoire: Isla de Rotuma (dependencia de Fiyi)
+rrom-colombie:
+  nom: Pueblo rrom (kumpañy) de Colombia
+  titre: Rrom
+  territoire: Kumpañy de Bogotá y de los departamentos de Norte de Santander, Santander, Antioquia, Córdoba, Sucre, Valle del Cauca, Atlántico, Tolima y Nariño
+romanches-grisons:
+  nom: Romanches (Grisones)
+  titre: Rumantschs
+  territoire: Municipios de lengua romanche del cantón de los Grisones (Surselva, Sutselva, Surmeir, Alta Engadina, Baja Engadina, Val Müstair)

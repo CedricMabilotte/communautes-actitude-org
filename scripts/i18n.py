@@ -10,6 +10,7 @@ LOCALE = {"fr": "fr_FR", "en": "en_GB", "es": "es_ES", "ru": "ru_RU", "de": "de_
 cur = "fr"
 UI = {}
 RESUMES = {}
+NOMS_FICHES = {}
 VUS = set()      # textes demandés par les gabarits (pour préparer les dictionnaires)
 MISS = set()
 OBSOLETES = {}   # langue → nombre de traductions écartées parce que le français a changé
@@ -40,10 +41,17 @@ def charger_resumes(lang, fiches):
             del out[uid]; bad += 1
     OBSOLETES[lang] = bad
     return out
+def charger_noms(lang):
+    d = {}
+    base = ROOT / "data" / "i18n" / lang / "noms"
+    for p in sorted(base.glob("*.yml")) if base.exists() else []:
+        d.update(yaml.safe_load(p.read_text(encoding="utf-8")) or {})
+    return d
 def set_lang(lang, fiches=None):
-    global cur, UI, RESUMES
+    global cur, UI, RESUMES, NOMS_FICHES
     cur = lang
     UI = {} if lang == "fr" else charger_ui(lang)
+    NOMS_FICHES = {} if lang == "fr" else charger_noms(lang)
     RESUMES = {} if lang == "fr" or fiches is None else charger_resumes(lang, fiches)
 def tr(s):
     if cur == "fr":

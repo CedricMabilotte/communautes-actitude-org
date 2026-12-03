@@ -1,3 +1,4 @@
+var T=window.I18N||{fiche:"fiche",fiches:"fiches",sur:"sur",plus:"Afficher {n} de plus ({r} restantes)",deg:"degré",copie:"Lien copié",copier:"Copier le lien :",lang:"fr"};
 (function(){
   var form=document.querySelector(".filters"),list=document.querySelector("[data-rows]");
   if(!form||!list)return;
@@ -27,9 +28,9 @@
       if(m)ok.push(r);r.hidden=true});
     ok.forEach(function(r,i){if(i<shown){r.hidden=false;var f=r.querySelector("[data-fp]");if(f&&window.fpFill)fpFill(f)}});
     var n=ok.length;
-    count.textContent=n+(n>1?" fiches":" fiche")+(n<rows.length?" sur "+rows.length:"");
+    count.textContent=n+" "+(n>1?T.fiches:T.fiche)+(n<rows.length?" "+T.sur+" "+rows.length:"");
     empty.hidden=n>0;
-    if(more){var rest=n-shown;more.hidden=rest<=0;if(rest>0)more.textContent="Afficher "+Math.min(PAGE,rest)+" de plus ("+rest+" restantes)"}
+    if(more){var rest=n-shown;more.hidden=rest<=0;if(rest>0)more.textContent=T.plus.replace("{n}",Math.min(PAGE,rest)).replace("{r}",rest)}
     bar.forEach(function(b){b.setAttribute("aria-pressed",degs.has(b.dataset.deg)?"true":"false")});
     if(push!==false){var p=new URLSearchParams(s).toString();history.replaceState(null,"",p?"?"+p:location.pathname)}
     if(window.atlasMapRelax)atlasMapRelax();
@@ -49,7 +50,7 @@
     if(on){var c=p.querySelector("circle.c"),bb=c.getBoundingClientRect(),mb=map.getBoundingClientRect();
       var x=bb.left+bb.width/2-mb.left,y=bb.top+bb.height/2-mb.top;
       var meta=r.querySelector(".meta").textContent;
-      tip.innerHTML="";var b=document.createElement("b");b.textContent=r.querySelector(".n").childNodes[0].textContent;tip.appendChild(b);tip.appendChild(document.createElement("br"));tip.appendChild(document.createTextNode(meta.split(" · ")[0]+" · degré "+r.dataset.deg));
+      tip.innerHTML="";var b=document.createElement("b");b.textContent=r.querySelector(".n").childNodes[0].textContent;tip.appendChild(b);tip.appendChild(document.createElement("br"));tip.appendChild(document.createTextNode(meta.split(" · ")[0]+" · "+T.deg+" "+r.dataset.deg));
       tip.style.left=x+"px";tip.style.top=y+"px";tip.style.display="block"}else{tip.style.display="none"}}
   Object.keys(pts).forEach(function(k){var p=pts[k];
     p.addEventListener("mouseenter",function(){show(p,true)});p.addEventListener("mouseleave",function(){show(p,false)});

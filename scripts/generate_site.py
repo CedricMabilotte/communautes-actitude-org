@@ -294,7 +294,7 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
     swl = "".join(f'<a lang="{l}" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}"{" aria-current=true" if l == L else ""}>{i18n.NOMS[l]}</a>' for l in i18n.LANGS)
     switcher = f'<nav class="langs" aria-label="{e("Langue")}">{swl}</nav>'
     trad_note = "" if L == "fr" else f'<p class="tradnote wrap">{t("Le français fait foi : cette page est une traduction et peut différer du texte original. Les notes de droits, les chronologies, les sources et certains dossiers restent en français tant qu’ils ne sont pas traduits.")} <a href="{BASE}{path}" hreflang="fr" lang="fr">Français</a></p>'
-    i18n_js = "" if L == "fr" else '<script>window.I18N=' + json.dumps({"fiche": t("fiche"), "fiches": t("fiches"), "sur": t("sur"), "plus": t("Afficher {n} de plus ({r} restantes)"), "deg": t("degré"), "copie": t("Lien copié"), "copier": t("Copier le lien :")}, ensure_ascii=False) + '</script>'
+    i18n_js = "" if L == "fr" else '<script>window.I18N=' + json.dumps({"fiche": t("fiche"), "fiches": t("fiches"), "sur": t("sur"), "plus": t("Afficher {n} de plus ({r} restantes)"), "deg": t("degré"), "copie": t("Lien copié"), "copier": t("Copier le lien :"), "lang": L}, ensure_ascii=False) + '</script>'
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == path else ""}>{e(t)}</a>' for h, t in NAV)
     full_title = title if path == "/" else f"{title} — {t('Communautés reconnues')}"
     ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>' if jsonld else ""
@@ -322,7 +322,7 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
 <meta name="twitter:card" content="summary_large_image">
 {alts}{i18n_js}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-<link rel="alternate" type="application/atom+xml" title="Communautés reconnues — mises à jour" href="/flux.xml">
+<link rel="alternate" type="application/atom+xml" title="{e("Communautés reconnues — mises à jour")}" href="/flux.xml">
 <link rel="preload" href="/assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 <script>try{{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}}catch(_){{}}</script>
@@ -348,6 +348,10 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
 <script src="/assets/theme.js" defer></script>{js}
 </body></html>"""
 
+def etl(l):
+    return ", ".join(tr(x) for x in l)
+
+
 def courts():
     return {k: tr(v) for k, v in COURTS.items()}
 def localize(h):
@@ -363,6 +367,9 @@ def overlay(fiches):
         g = dict(f)
         if i18n.RESUMES.get(f["uid"]):
             g["resume"] = i18n.RESUMES[f["uid"]]
+        for k, v in (i18n.NOMS_FICHES.get(f["uid"]) or {}).items():
+            if v:
+                g[k] = v
         out.append(g)
     return out
 def facts_row(dt_, dd):
@@ -387,7 +394,7 @@ def chiffres_html(d):
     for key, label, unit in (("population", "personnes", None), ("lieux", None, "unite"), ("villages", "villages", None), ("surface_km2", "km²", None)):
         c = d.get(key) or {}
         if c.get("valeur") is None:
-            items.append(f'<div class="ch ch-na"><b>—</b><span>{e(dict(population="population", lieux="lieux", villages="villages", surface_km2="surface")[key])} : aucune source trouvée</span></div>')
+            items.append(f'<div class="ch ch-na"><b>—</b><span>{e(dict(population="population", lieux="lieux", villages="villages", surface_km2="surface")[key])}{t(" : aucune source trouvée")}</span></div>')
             continue
         lab = c.get("unite") if unit else label
         per = c.get("perimetre") or ""
@@ -448,7 +455,7 @@ def dossiers_index_html(dossiers):
     body = f"""<div class="wrap"><header style="padding:44px 0 8px"><p class="kicker">{t("Dossiers thématiques")}</p><h1>{t("Des questions précises, communauté par communauté")}</h1>
 <p class="lede prose">{t("Chaque dossier suit une question à travers les communautés de l'atlas et au-delà : les notions qu'elles emploient, les textes qui les fondent, ce qui s'applique réellement.")}</p></header>
 <ol class="dlist">{''.join(cards)}</ol></div>"""
-    return page("/dossiers/", "Dossiers thématiques", "Études thématiques : une question suivie à travers les communautés de l'atlas, avec les textes, les institutions et ce qui s'applique réellement.", body)
+    return page("/dossiers/", t("Dossiers thématiques"), t("Études thématiques : une question suivie à travers les communautés de l'atlas, avec les textes, les institutions et ce qui s'applique réellement."), body)
 
 def lire_table(fichier):
     txt = (ROOT / "data" / "tables" / fichier).read_text(encoding="utf-8-sig")
@@ -500,7 +507,7 @@ def dossier_html(d, fiches_par_uid):
     counts = {m["cle"]: sum(1 for c in cas if c["mecanisme"] == m["cle"]) for m in mecas}
     legend = "".join(f'<li><a href="#m-{m["cle"]}"><b class="mono">{counts[m["cle"]]}</b> {e(m["libelle"])}</a><p>{e(m.get("definition", ""))}</p></li>' for m in mecas)
     idx = "".join(
-        f'<tr><td><a href="#{c["id"]}">{e(c.get("entite") or c["communaute"])}</a></td><td>{e(c["communaute"])}</td><td>{e(", ".join(c.get("etats") or []))}</td>'
+        f'<tr><td><a href="#{c["id"]}">{e(c.get("entite") or c["communaute"])}</a></td><td>{e(c["communaute"])}</td><td>{e(etl(c.get("etats") or []))}</td>'
         f'<td class="mono">{e(c.get("annee") or "")}</td><td>{e(next(m["libelle"] for m in mecas if m["cle"] == c["mecanisme"]))}</td></tr>' for c in cas)
     concepts = "".join(
         f'<div class="cpt"><dt>{e(k["terme"])} <span class="muted sans">({e(k.get("langue", ""))})</span></dt><dd>{e(k.get("sens", ""))}'
@@ -510,28 +517,28 @@ def dossier_html(d, fiches_par_uid):
         items = []
         for c in [c for c in cas if c["mecanisme"] == m["cle"]]:
             f = fiches_par_uid.get(c.get("atlas_uid"))
-            atl = f'<p class="sans atl">Fiche de l\'atlas : <a href="/c/{f["uid"]}/">{e(f["titre"])}</a></p>' if f else ""
+            atl = f'<p class="sans atl">{t("Fiche de l\'atlas :")} <a href="/c/{f["uid"]}/">{e(f["titre"])}</a></p>' if f else ""
             textes = "".join(f'<li><span class="tag">{e(t.get("nature", ""))}</span>{link(t["source"], t["titre"]) if t.get("source") else e(t.get("titre"))}{" · " + str(t["annee"]) if t.get("annee") else ""}</li>' for t in c.get("textes") or [])
             srcs = "".join(f'<li>{link(x["url"], x.get("titre") or x["url"])}</li>' for x in c.get("sources") or [])
-            items.append(f"""<article class="cas" id="{e(c['id'])}"><header><p class="kicker">{e(", ".join(c.get("etats") or []))}{" · " + str(c["annee"]) if c.get("annee") else ""}</p>
+            items.append(f"""<article class="cas" id="{e(c['id'])}"><header><p class="kicker">{e(etl(c.get("etats") or []))}{" · " + str(c["annee"]) if c.get("annee") else ""}</p>
 <h3>{e(c.get("entite") or c["communaute"])}</h3><p class="sub">{e(c["communaute"])}{(" — <em>" + e(c["concept_local"]) + "</em>") if c.get("concept_local") else ""}</p></header>
 {paras(c.get("resume"))}
 <dl class="facts">{facts_row("Qui agit", e(c.get("gouvernance", "")))}{facts_row("Application", e(c.get("effectivite", "")))}</dl>
-{('<h4>Textes de référence</h4><ul class="un">' + textes + '</ul>') if textes else ''}
-{('<details><summary class="sans">Sources</summary><ol class="srcs">' + srcs + '</ol></details>') if srcs else ''}{atl}</article>""")
+{('<h4>' + t('Textes de référence') + '</h4><ul class="un">' + textes + '</ul>') if textes else ''}
+{('<details><summary class="sans">' + t('Sources') + '</summary><ol class="srcs">' + srcs + '</ol></details>') if srcs else ''}{atl}</article>""")
         blocs.append(f'<section id="m-{m["cle"]}"><h2>{e(m["libelle"])}</h2><p class="prose muted">{e(m.get("definition", ""))}</p>{"".join(items)}</section>')
     lim = "".join(f"<li>{e(x)}</li>" for x in d.get("limites") or [])
-    body = f"""<div class="wrap dossier"><header style="padding:44px 0 8px"><p class="kicker">Dossier thématique · {len(cas)} cas</p><h1>{e(d["titre"])}</h1>
+    body = f"""<div class="wrap dossier"><header style="padding:44px 0 8px"><p class="kicker">{t("Dossier thématique")} · {t("{n} cas", n=len(cas))}</p><h1>{e(d["titre"])}</h1>
 <p class="lede prose">{e(d.get("chapeau", ""))}</p></header>
 <div class="prose">{paras(d.get("introduction"))}</div>
-<h2 id="mecanismes">Les mécanismes</h2><ul class="mlist">{legend}</ul>
-<h2 id="index">Les cas</h2><div class="cmpwrap"><table class="plain"><thead><tr><th>Entité ou terre</th><th>Communauté</th><th>État</th><th>Année</th><th>Mécanisme</th></tr></thead><tbody>{idx}</tbody></table></div>
-{('<h2 id="concepts">Les notions des communautés</h2><dl class="cpts">' + concepts + '</dl>') if concepts else ''}
+<h2 id="mecanismes">{t("Les mécanismes")}</h2><ul class="mlist">{legend}</ul>
+<h2 id="index">{t("Les cas")}</h2><div class="cmpwrap"><table class="plain"><thead><tr><th>{t("Entité ou terre")}</th><th>{t("Communauté")}</th><th>{t("État")}</th><th>{t("Année")}</th><th>{t("Mécanisme")}</th></tr></thead><tbody>{idx}</tbody></table></div>
+{('<h2 id="concepts">' + t('Les notions des communautés') + '</h2><dl class="cpts">' + concepts + '</dl>') if concepts else ''}
 {''.join(blocs)}
 {tableau_html(d["tableau"]) if d.get("tableau") else ""}
-<h2 id="synthese">Ce que les cas ont en commun</h2><div class="prose">{paras(d.get("synthese"))}</div>
-{('<h2 id="limites">Limites du dossier</h2><ul class="prose">' + lim + '</ul>') if lim else ''}
-<p class="warn">Information juridique générale, à la date de mise à jour. Une erreur ? <a href="/droit-de-reponse/">Droit de réponse</a>.</p></div>"""
+<h2 id="synthese">{t("Ce que les cas ont en commun")}</h2><div class="prose">{paras(d.get("synthese"))}</div>
+{('<h2 id="limites">' + t('Limites du dossier') + '</h2><ul class="prose">' + lim + '</ul>') if lim else ''}
+<p class="warn">{t("Information juridique générale, à la date de mise à jour. Une erreur ?")} <a href="/droit-de-reponse/">{t("Droit de réponse")}</a>.</p></div>"""
     jl = {"@context": "https://schema.org", "@type": "Article", "headline": d["titre"], "description": d.get("chapeau", ""), "inLanguage": "fr",
           "author": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL, "url": f"{BASE}/dossiers/{d['slug']}/"}
     return page(f"/dossiers/{d['slug']}/", d["titre"], d.get("chapeau", ""), body, og_img=f"/assets/cards/_dossier-{d['slug']}.jpg", og_type="article", jsonld=jl)
@@ -614,7 +621,7 @@ def fiche_html(d):
 <section><h2 id="textes">{t("Textes nationaux")}</h2><ul class="un">{nat or '<li class="muted">' + t("Aucune entrée.") + '</li>'}</ul></section>
 </div>
 
-{tableau_html({"titre": "Les sites de ce régime", "fichier": d["uid"] + ".csv"}, "sites") if (ROOT / "data" / "tables" / (d["uid"] + ".csv")).exists() else ""}
+{tableau_html({"titre": tr("Les sites de ce régime"), "fichier": d["uid"] + ".csv"}, "sites") if (ROOT / "data" / "tables" / (d["uid"] + ".csv")).exists() else ""}
 {dossiers_liens(d)}
 <h2 id="application">{t("Ce qui s'applique réellement")}</h2>
 <div class="box prose"><p class="kicker" style="margin:0 0 6px">{e(EFFECT[eff['valeur']])}</p><p style="margin:0">{e(eff.get('note', ''))}</p>{('<p class="src sans" style="font-size:.78rem;margin:8px 0 0">' + link(eff['source'], 'Source : ' + domain(eff['source'])) + '</p>') if eff.get('source') else ''}</div>
@@ -636,7 +643,7 @@ def fiche_html(d):
           "copyrightHolder": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL,
           "isPartOf": {"@type": "WebSite", "name": "Communautés reconnues", "url": BASE + "/"},
           "about": {"@type": "Place", "name": d.get("territoire") or d["nom"], "geo": {"@type": "GeoCoordinates", "latitude": d["coord"][0], "longitude": d["coord"][1]}}}
-    desc = f'{d["nom"]} ({", ".join(d["etats"])}) : {tr(DEGRES[d["degre"]][1]).lower()}. ' + t("Les douze droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.")
+    desc = f'{d["nom"]} ({etl(d["etats"])}) : {tr(DEGRES[d["degre"]][1]).lower()}. ' + t("Les douze droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.")
     return page(f'/c/{d["uid"]}/', d["titre"], desc, body, og_img=f'/assets/cards/{d["uid"]}.jpg', og_type="article", jsonld=jl, scripts=("/assets/share.js",))
 
 def howto(fiches):
@@ -654,10 +661,10 @@ def row_html(f):
     vals = " ".join(f'{k}:{f["droits"][k]["valeur"]}' for k in DKEYS)
     search = " ".join([f["nom"], f.get("endonyme") or "", f.get("territoire") or "", " ".join(f["etats"])]).lower()
     sub = f' <small>{e(f["nom"])}</small>' if f["titre"] != f["nom"] else (f' <small lang="und">{e(f["endonyme"])}</small>' if f.get("endonyme") and f["endonyme"] != f["nom"] else "")
-    return (f'<li class="row" data-uid="{f["uid"]}" data-etats="{e("|".join(f["etats"]))}" data-region="{f["region"]}" data-fam="{FAM_DE.get(f["type"], "")}" data-type="{f["type"]}" data-deg="{f["degre"]}" '
+    return (f'<li class="row" data-uid="{f["uid"]}" data-etats="{html.escape("|".join(f["etats"]))}" data-region="{f["region"]}" data-fam="{FAM_DE.get(f["type"], "")}" data-type="{f["type"]}" data-deg="{f["degre"]}" '
             f'data-eff="{f["effectivite"]["valeur"]}" data-niv="{f["niveau_reconnaissance"]}" data-base="{f["base"]}" data-d="{e(vals)}" data-q="{e(search)}">'
             f'<div><a class="n" href="/c/{f["uid"]}/">{e(f["titre"])}{sub}</a>'
-            f'<div class="meta">{e(", ".join(f["etats"]))} · {e(TYPES[f["type"]])} · {e(EFFECT[f["effectivite"]["valeur"]])}</div></div>'
+            f'<div class="meta">{e(etl(f["etats"]))} · {e(TYPES[f["type"]])} · {e(EFFECT[f["effectivite"]["valeur"]])}</div></div>'
             f'<div class="right">{fp(f)}{dg(f["degre"], label=False)}</div></li>')
 
 def slug_pays(t):
@@ -688,7 +695,7 @@ def pays_index_html(fiches):
         li = []
         for x in sorted([x for x, fs in pp.items() if any(f["region"] == rk for f in fs)], key=cle_tri):
             fs = pp[x]
-            bar = "".join(f'<i style="background:var(--d{f["degre"]})" title="{e(f["titre"])} : degré {f["degre"]}"></i>' for f in sorted(fs, key=lambda f: -f["degre"]))
+            bar = "".join(f'<i style="background:var(--d{f["degre"]})" title="{e(f["titre"])} : {t("degré {i}", i=f["degre"])}"></i>' for f in sorted(fs, key=lambda f: -f["degre"]))
             li.append(f'<li><a href="/pays/{slug_pays(x)}/">{e(x)}</a><span class="mono">{len(fs)}</span><span class="pbar" aria-hidden="true">{bar}</span></li>')
         if li:
             blocs.append(f'<section><h2 id="{rk}">{e(rl)}</h2><ul class="plist">{"".join(li)}</ul></section>')
@@ -709,7 +716,7 @@ def pays_html(nom, fs, fiches_par_uid):
 {legende_etats()}
 <ul class="rows" data-fpall>{"".join(row_html(f) for f in fs)}</ul>
 {dl}</div>"""
-    return page(f"/pays/{slug_pays(nom)}/", t("{nom} : communautés reconnues", nom=nom), t("{n} communautés de l'atlas en {nom} : droits d'autonomie inscrits dans le droit de l'État, textes et sources.", n=len(fs), nom=nom), body, scripts=("/assets/fp.js",))
+    return page(f"/pays/{slug_pays(nom)}/", t("{nom} : communautés reconnues", nom=tr(nom)), t("{n} communautés de l'atlas en {nom} : droits d'autonomie inscrits dans le droit de l'État, textes et sources.", n=len(fs), nom=tr(nom)), body, scripts=("/assets/fp.js",))
 
 FAMILLES = [
     ("peuples", "Peuples et minorités", "Peuples autochtones, peuples tribaux ou coutumiers, minorités nationales, communautés afrodescendantes.",
@@ -726,7 +733,7 @@ def bloc_familles(fiches):
     for k, nom, txt, ts in FAMILLES:
         fs = [f for f in fiches if f["type"] in ts]
         degs = [sum(1 for f in fs if f["degre"] == i) for i in range(6)]
-        bar = "".join(f'<i style="flex:{c};background:var(--d{i})" title="degré {i} : {c}"></i>' for i, c in enumerate(degs) if c)
+        bar = "".join(f'<i style="flex:{c};background:var(--d{i})" title="{t("degré {i} : {c}", i=i, c=c)}"></i>' for i, c in enumerate(degs) if c)
         cards.append(f'<li><a href="/?fam={k}#liste"><b>{len(fs)}</b><h3>{e(nom)}</h3><p>{e(txt)}</p><span class="fbar2" aria-hidden="true">{bar}</span></a></li>')
     return f'<section class="familles" aria-labelledby="fam-t"><h2 id="fam-t" class="kicker">{t("Trois familles de fiches")}</h2><ul>{"".join(cards)}</ul></section>'
 
@@ -772,7 +779,7 @@ def index_html(fiches):
     pos = V.dorling(vrai, r0, gap=.8, iters=300, pull=.03)
     for f, (x, y), (x0, y0) in zip(ordre, pos, vrai):
         dd = f["degre"]
-        pts.append(f'<a class="pt" href="/c/{f["uid"]}/" data-uid="{f["uid"]}" data-x="{x0:.1f}" data-y="{y0:.1f}" aria-label="{e(f["titre"])}, degré {dd}">'
+        pts.append(f'<a class="pt" href="/c/{f["uid"]}/" data-uid="{f["uid"]}" data-x="{x0:.1f}" data-y="{y0:.1f}" aria-label="{e(f["titre"])}, {t("degré {i}", i=dd)}">'
                    f'<circle class="halo" cx="{x:.1f}" cy="{y:.1f}"/><circle class="c" cx="{x:.1f}" cy="{y:.1f}" style="fill:var(--d{dd})"/>'
                    f'<text x="{x:.1f}" y="{y + .4:.1f}" style="fill:var(--t{dd})">{dd}</text></a>')
     svg = (f'<svg viewBox="0 0 {MAP["W"]} {MAP["H"]}" style="--r0:{r0:.2f}" role="group" aria-label="{t("Carte du monde : un cercle par communauté, placé près de son territoire, avec son degré d'autonomie")}">'
@@ -791,8 +798,8 @@ def index_html(fiches):
 <div class="degbar" data-degbar>{degbar}</div></div>
 </section>
 {bloc_familles(fiches)}
-<figure class="map" data-map><div class="zoom" role="group" aria-label="Zoom de la carte"><button type="button" data-zin aria-label="Zoomer">+</button><button type="button" data-zout aria-label="Dézoomer">−</button><button type="button" data-zreset aria-label="Vue du monde entier">Monde</button><span data-zlevel aria-live="polite">× 1</span></div>{svg}<div class="tip" data-tip></div><p class="maphint" data-maphint hidden>Ctrl + molette pour zoomer · double-clic pour agrandir</p>
-<figcaption class="maplegend"><span class="only-light">Un cercle par communauté, déplacé au plus près de son territoire pour rester lisible ; le chiffre est le degré d'autonomie. Frontières d'États affichées au zoom.</span><span class="only-dark">Un point par communauté ; plus le point est clair, plus le degré d'autonomie calculé est élevé. Fond : côtes Natural Earth 1:110 m, frontières d'États affichées au zoom.</span><span>Projection Equal Earth</span></figcaption></figure>
+<figure class="map" data-map><div class="zoom" role="group" aria-label="{e("Zoom de la carte")}"><button type="button" data-zin aria-label="{e("Zoomer")}">+</button><button type="button" data-zout aria-label="{e("Dézoomer")}">−</button><button type="button" data-zreset aria-label="{e("Vue du monde entier")}">{t("Monde")}</button><span data-zlevel aria-live="polite">× 1</span></div>{svg}<div class="tip" data-tip></div><p class="maphint" data-maphint hidden>{t("Ctrl + molette pour zoomer · double-clic pour agrandir")}</p>
+<figcaption class="maplegend"><span class="only-light">{t("Un cercle par communauté, déplacé au plus près de son territoire pour rester lisible ; le chiffre est le degré d'autonomie. Frontières d'États affichées au zoom.")}</span><span class="only-dark">{t("Un point par communauté ; plus le point est clair, plus le degré d'autonomie calculé est élevé. Fond : côtes Natural Earth 1:110 m, frontières d'États affichées au zoom.")}</span><span>{t("Projection Equal Earth")}</span></figcaption></figure>
 
 {bloc_dossiers()}
 {bloc_stats(fiches)}
@@ -801,7 +808,7 @@ def index_html(fiches):
 <label>{t("Rechercher")}<input type="search" name="q" placeholder="{t("Nom, territoire, État…")}" autocomplete="off"></label>
 <label>{t("Famille")}<select name="fam"><option value="">{t("Toutes")}</option>{''.join(f'<option value="{k}">{e(n)}</option>' for k, n, _, _ in FAMILLES)}</select></label>
 <label>{t("Région")}<select name="region"><option value="">{t("Toutes")}</option>{opt(REGIONS)}</select></label>
-<label>{t("État")}<select name="etat"><option value="">{t("Tous")}</option>{''.join(f'<option value="{e(x)}">{e(x)}</option>' for x in sorted(etats, key=cle_tri))}</select></label>
+<label>{t("État")}<select name="etat"><option value="">{t("Tous")}</option>{''.join(f'<option value="{html.escape(x)}">{e(x)}</option>' for x in sorted(etats, key=cle_tri))}</select></label>
 <label>{t("Type")}<select name="type"><option value="">{t("Tous")}</option>{opt(TYPES)}</select></label>
 <label>{t("Droit inscrit")}<select name="droit"><option value="">{t("Aucun filtre")}</option>{''.join(f'<option value="{k}">{e(l)}</option>' for k, l, _ in DROITS)}</select></label>
 <label>{t("Reconnaissance")}<select name="niv"><option value="">{t("Tous niveaux")}</option>{opt(NIVEAUX)}</select></label>
@@ -817,7 +824,7 @@ def index_html(fiches):
     jl = {"@context": "https://schema.org", "@type": "WebSite", "name": "Communautés reconnues", "url": BASE + "/", "inLanguage": i18n.cur,
           "description": "Atlas des droits d'autonomie inscrits dans le droit national pour les peuples et communautés officiellement reconnus.",
           "author": {"@type": "Person", "name": "Cedric Mabilotte"}, "copyrightHolder": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL}
-    return page("/", "Communautés reconnues — qui décide ici ?", "Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d'autonomie dans le droit de leur État : douze droits examinés, textes et sources.",
+    return page("/", t("Communautés reconnues — qui décide ici ?"), t("Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d'autonomie dans le droit de leur État : douze droits examinés, textes et sources."),
                 body, jsonld=jl, scripts=("/assets/fp.js", "/assets/app.js", "/assets/map.js"))
 
 def comparer_html(fiches):
@@ -831,7 +838,7 @@ def comparer_html(fiches):
 <p class="lede prose">{t("Chaque ligne est une fiche, chaque colonne un droit. Cliquer sur l'intitulé d'une colonne trie les communautés selon ce droit ; cliquer sur une case ouvre le droit dans la fiche.")}</p></header>
 <form class="filters cmpf" role="search" onsubmit="return false"><label>{t("Rechercher")}<input type="search" data-cq placeholder="{t("Nom, État…")}" autocomplete="off"></label><label>{t("Région")}<select data-cr><option value="">{t("Toutes")}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in REGIONS.items())}</select></label><span class="muted sans" data-cc aria-live="polite"></span></form>
 {legende_etats()}
-<div class="cmpwrap"><table class="cmp" data-cmp><caption class="visually-hidden">Valeur de chacun des douze droits, par communauté</caption>
+<div class="cmpwrap"><table class="cmp" data-cmp><caption class="visually-hidden">{t("Valeur de chacun des douze droits, par communauté")}</caption>
 <thead><tr><th scope="col" class="nm"><button type="button" data-col="name" style="writing-mode:horizontal-tb;transform:none">{t("Communauté")}</button></th>{head}<th scope="col"><button type="button" data-col="12">{t("Degré")}</button></th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 </div>"""
@@ -848,27 +855,27 @@ def cadre_html(fiches):
 <p class="lede prose">{t("Chaque fiche répond aux mêmes questions, dans le même ordre. Le cadre est publié pour qu'on puisse le discuter.")}</p></header>
 <div class="prose">
 <h2 id="entree">{t("Deux conditions pour entrer")}</h2>
-<p>La communauté est officiellement reconnue, à au moins un de ces niveaux&#8239;: par les Nations unies (liste des territoires non autonomes, mention nommée par un organe de l'ONU, accord conclu sous son égide, Convention 169 de l'OIT, Déclaration de 2007 appliquée par l'État)&#8239;; par un système régional (Cour ou Commission africaine, Cour ou Commission interaméricaine, Conseil de l'Europe)&#8239;; ou par son État seul, qui la nomme dans une constitution, une loi, une liste officielle, ou lui délimite un territoire ou une institution.</p>
-<p>Et au moins un texte de cet État lui accorde, en tant que groupe, un droit de la grille ci-dessous. Une autonomie administrative sans groupe désigné n'entre pas. Un État souverain n'entre pas. Un groupe reconnu sans aucun droit collectif n'entre pas&#8239;: c'est le cas des Aïnous du Japon.</p>
-<p>Chaque fiche indique le niveau de reconnaissance le plus élevé&#8239;: {cnt('niveau_reconnaissance','onu')} communautés par les Nations unies, {cnt('niveau_reconnaissance','regional')} par un système régional, {cnt('niveau_reconnaissance','national')} par leur État seulement.</p>
+<p>{t("La communauté est officiellement reconnue, à au moins un de ces niveaux : par les Nations unies (liste des territoires non autonomes, mention nommée par un organe de l'ONU, accord conclu sous son égide, Convention 169 de l'OIT, Déclaration de 2007 appliquée par l'État) ; par un système régional (Cour ou Commission africaine, Cour ou Commission interaméricaine, Conseil de l'Europe) ; ou par son État seul, qui la nomme dans une constitution, une loi, une liste officielle, ou lui délimite un territoire ou une institution.")}</p>
+<p>{t("Et au moins un texte de cet État lui accorde, en tant que groupe, un droit de la grille ci-dessous. Une autonomie administrative sans groupe désigné n'entre pas. Un État souverain n'entre pas. Un groupe reconnu sans aucun droit collectif n'entre pas : c'est le cas des Aïnous du Japon.")}</p>
+<p>{t('Chaque fiche indique le niveau de reconnaissance le plus élevé : {a} communautés par les Nations unies, {b} par un système régional, {c} par leur État seulement.', a=cnt('niveau_reconnaissance','onu'), b=cnt('niveau_reconnaissance','regional'), c=cnt('niveau_reconnaissance','national'))}</p>
 </div>
 <h2 id="chiffres">{t("Trois chiffres, avec leur périmètre")}</h2>
-<p class="prose">Chaque fiche donne la population, le nombre de lieux concernés (communes, réserves, villages, terres titrées, conseils…) et la surface du territoire. Chaque chiffre porte son année, sa source et son périmètre&#8239;: qui ou quoi est compté. Un chiffre sans source n'est pas affiché. Deux chiffres ne se comparent qu'après lecture de leurs périmètres&#8239;: la population d'une région autonome n'est pas celle d'un peuple.</p>
+<p class="prose">{t("Chaque fiche donne la population, le nombre de lieux concernés (communes, réserves, villages, terres titrées, conseils…) et la surface du territoire. Chaque chiffre porte son année, sa source et son périmètre : qui ou quoi est compté. Un chiffre sans source n'est pas affiché. Deux chiffres ne se comparent qu'après lecture de leurs périmètres : la population d'une région autonome n'est pas celle d'un peuple.")}</p>
 <h2 id="types">{t("Sept types de communautés")}</h2>
-<p class="prose">Un type principal par fiche, d'autres possibles. Le type reprend le vocabulaire de l'instrument qui fonde la reconnaissance&#8239;: un même peuple peut relever de plusieurs.</p>
-<table class="plain"><thead><tr><th>Type</th><th>Fiches</th></tr></thead><tbody>{types}</tbody></table>
+<p class="prose">{t("Un type principal par fiche, d'autres possibles. Le type reprend le vocabulaire de l'instrument qui fonde la reconnaissance : un même peuple peut relever de plusieurs.")}</p>
+<table class="plain"><thead><tr><th>{t("Type")}</th><th>{t("Fiches")}</th></tr></thead><tbody>{types}</tbody></table>
 <h2 id="onu">{t("La reconnaissance aux Nations unies n'a pas toujours la même force")}</h2>
-<table class="plain"><thead><tr><th>Mécanisme</th><th>Force</th></tr></thead><tbody>{meca}</tbody></table>
+<table class="plain"><thead><tr><th>{t("Mécanisme")}</th><th>{t("Force")}</th></tr></thead><tbody>{meca}</tbody></table>
 <h2 id="grille">{t("Douze droits")}</h2>
-<table class="plain"><thead><tr><th>Droit</th><th>Question posée</th></tr></thead><tbody>{droits}</tbody></table>
+<table class="plain"><thead><tr><th>{t("Droit")}</th><th>{t("Question posée")}</th></tr></thead><tbody>{droits}</tbody></table>
 <h3>{t("Cinq valeurs")}</h3>
 <table class="plain"><tbody>{vals}</tbody></table>
 <h2 id="degre">{t("Le degré d'autonomie se calcule")}</h2>
-<p class="prose">Personne ne fixe le degré à la main. Le programme de génération du site l'établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas&#8239;: la première condition remplie donne le degré. Seules les valeurs «&#8239;inscrit dans un texte&#8239;» et «&#8239;partiel&#8239;» comptent.</p>
-<table class="plain"><thead><tr><th></th><th>Degré</th><th>Condition</th><th>Fiches</th></tr></thead><tbody>{degres}</tbody></table>
-<p class="prose muted">Le degré mesure ce que disent les textes. Ce qui se passe réellement est noté à part, dans la rubrique «&#8239;Ce qui s'applique réellement&#8239;» de chaque fiche, avec sa source.</p>
+<p class="prose">{t("Personne ne fixe le degré à la main. Le programme de génération du site l'établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.")}</p>
+<table class="plain"><thead><tr><th></th><th>{t("Degré")}</th><th>{t("Condition")}</th><th>{t("Fiches")}</th></tr></thead><tbody>{degres}</tbody></table>
+<p class="prose muted">{t("Le degré mesure ce que disent les textes. Ce qui se passe réellement est noté à part, dans la rubrique « Ce qui s'applique réellement » de chaque fiche, avec sa source.")}</p>
 <h2 id="base">{t("Territoire ou personnes")}</h2>
-<p class="prose">Certaines autonomies s'attachent à un territoire, d'autres aux personnes, où qu'elles vivent&#8239;: les parlements sámi sont élus sur une liste électorale propre, les communautés nationales italienne et hongroise de Slovénie se gouvernent elles-mêmes sur une zone de peuplement. La fiche l'indique sous «&#8239;Base&#8239;», indépendamment du degré.</p>
+<p class="prose">{t("Certaines autonomies s'attachent à un territoire, d'autres aux personnes, où qu'elles vivent : les parlements sámi sont élus sur une liste électorale propre, les communautés nationales italienne et hongroise de Slovénie se gouvernent elles-mêmes sur une zone de peuplement. La fiche l'indique sous « Base », indépendamment du degré.")}</p>
 </div>"""
     return page("/cadre/", t("Le cadre de description"), t("Les deux conditions d'entrée, les sept types de communautés, les douze droits et la règle de calcul du degré d'autonomie."), body)
 
@@ -952,8 +959,8 @@ def export_csv(fiches):
     return buf.getvalue()
 
 def page404():
-    return page("/404.html", "Page introuvable", "Cette adresse ne correspond à aucune page.",
-                '<div class="wrap" style="padding:64px 0"><p class="kicker">Erreur 404</p><h1>Cette page n\'existe pas</h1><p class="prose">L\'adresse a pu changer. <a href="/">Retour à l’atlas</a>.</p></div>')
+    return page("/404.html", t("Page introuvable"), t("Cette adresse ne correspond à aucune page."),
+                f'<div class="wrap" style="padding:64px 0"><p class="kicker">{t("Erreur 404")}</p><h1>{t("Cette page n\'existe pas")}</h1><p class="prose">{t("L\'adresse a pu changer.")} <a href="/">{t("Retour à l’atlas")}</a>.</p></div>')
 
 # ---------------------------------------------------------------- garde-fous
 def verifier_liens(out):

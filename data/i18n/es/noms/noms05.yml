@@ -1,0 +1,248 @@
+guernesey:
+  nom: Guernesey
+  titre: Guernesey
+  territoire: Isla de Guernesey, con Herm, Jethou y Lihou (bailiazgo de Guernesey; Alderney y Sark tienen sus propias fichas)
+guna-yala-panama:
+  nom: Guna de Guna Yala
+  titre: Guna de Guna Yala
+  territoire: Comarca Kuna Yala (Guna Yala), costa caribeña de Panamá
+guna-madungandi-panama:
+  nom: Guna de la comarca Madungandí
+  titre: Guna de la comarca Madungandí
+  territoire: Comarca Kuna de Madungandí (provincia de Panamá, distrito de Chepo, alto Bayano)
+guna-wargandi-panama:
+  nom: Guna de la comarca Wargandí
+  titre: Guna de la comarca Wargandí
+  territoire: Comarca Kuna de Wargandí (provincia de Darién, alta cuenca del Chucunaque)
+gwichin-tno:
+  nom: Gwich'in de los Territorios del Noroeste
+  titre: Gwich'in
+  territoire: 'Región designada de los Gwich''in (Gwich''in Settlement Area): Aklavik, Fort McPherson, Inuvik y Tsiigehtchic (Territorios del Noroeste)'
+villages-autochtones-nouveaux-territoires:
+  nom: Habitantes indígenas de los Nuevos Territorios (Hong Kong)
+  titre: Habitantes indígenas de los Nuevos Territorios (Hong Kong)
+  territoire: Nuevos Territorios, Región Administrativa Especial de Hong Kong
+tristan-da-cunha:
+  nom: Habitantes de Tristán da Cunha
+  titre: Habitantes de Tristán da Cunha
+  territoire: Tristán da Cunha (Santa Elena, Ascensión y Tristán da Cunha)
+zone-protegee-detroit-torres:
+  nom: Habitantes tradicionales de la zona protegida del estrecho de Torres
+  titre: Habitantes tradicionales de la zona protegida del estrecho de Torres
+  territoire: Zona protegida del estrecho de Torres (Torres Strait Protected Zone)
+hadzabe-tanzanie:
+  nom: Hadza
+  titre: Hadzabe
+  territoire: Valle de Yaeda y cuenca del lago Eyasi (norte de Tanzania)
+hakka-taiwan:
+  nom: Hakka de Taiwán
+  titre: Hakka de Taiwán
+  territoire: 70 cantones, ciudades y distritos de 11 ciudades y condados, sobre todo en Taoyuan, Hsinchu, Miaoli, Taichung, Kaohsiung, Pingtung, Hualien y Taitung
+hima-liban:
+  nom: Himas del Líbano
+  titre: Himas del Líbano
+  territoire: Áreas declaradas «hima» por consejos municipales o por qaimaqams del Líbano
+hui-ningxia:
+  nom: Hui de Ningxia
+  titre: Hui de Ningxia
+  territoire: Región Autónoma Hui de Ningxia
+nevis-saint-kitts:
+  nom: Isla de Nevis
+  titre: Isla de Nevis
+  territoire: Isla de Nevis, en la Federación de San Cristóbal y Nieves (Saint Kitts y Nevis), Antillas Menores; capital Charlestown
+iles-autonomes-comores:
+  nom: Islas autónomas de las Comoras
+  titre: Islas autónomas de las Comoras
+  territoire: Islas de Ngazidja (Gran Comora), Ndzuwani (Anjouan) y Mwali (Mohéli), en el canal de Mozambique; la Unión también reivindica Maoré (Mayotte), bajo administración francesa
+iles-baleares:
+  nom: Islas Baleares
+  titre: Islas Baleares
+  territoire: 'Comunidad autónoma de las Illes Balears: islas de Mallorca, Menorca, Ibiza, Formentera y Cabrera, islas menores adyacentes'
+iles-salish-islands-trust:
+  nom: Islas del mar de Salish (Islands Trust)
+  titre: Islas del mar de Salish (Islands Trust)
+  territoire: Islas del sur del estrecho de Georgia, de Howe Sound y del estrecho de Haro, entre la isla de Vancouver y el continente (Columbia Británica)
+amazighs-touaregs-toubous-libye:
+  nom: Amazigh, tuaregs y tubus de Libia
+  titre: Imazighen
+  territoire: Yebel Nafusa, Zuara, oasis de Gadamés y de Ghat, sur de Libia
+imraguen-banc-darguin:
+  nom: Imraguen del Banco de Arguin
+  titre: Imraguen del Banco de Arguin
+  territoire: Parque Nacional del Banco de Arguin (PNBA), litoral entre Mamghar y Agadir, wilaya de Dajlet Nuadibú
+institutions-culturelles-ouganda:
+  nom: Instituciones culturales de Uganda (reinos)
+  titre: Instituciones culturales de Uganda (reinos)
+  territoire: Uganda (zonas de lealtad de cada institución)
+ile-lord-howe:
+  nom: Isleños de la isla Lord Howe
+  titre: Isleños de la isla Lord Howe
+  territoire: Isla Lord Howe e islas vecinas, mar de Tasmania, a unos 600 km al este de la costa de Nueva Gales del Sur
+insulaires-detroit-torres:
+  nom: Isleños del estrecho de Torres
+  titre: Isleños del estrecho de Torres
+  territoire: Zenadth Kes (estrecho de Torres, Queensland)
+lakshadweep-tribus-repertoriees:
+  nom: Isleños de Lakshadweep
+  titre: Isleños de Lakshadweep
+  territoire: Territorio de la Unión de Lakshadweep (islas Laquedivas, Minicoy y Amindivi), mar Arábigo
+nunavut-inuit:
+  nom: Inuit de Nunavut
+  titre: Inuit
+  territoire: Nunavut
+inuvialuit:
+  nom: Inuvialuit de la región occidental del Ártico
+  titre: Inuvialuit
+  territoire: 'Región designada de los Inuvialuit (Inuvialuit Settlement Region): delta del Mackenzie, litoral del mar de Beaufort, islas Banks y Victoria (Territorios del Noroeste) y vertiente norte del Yukón'
+qoliqoli-fidji:
+  nom: Zonas de pesca consuetudinarias (qoliqoli) de Fiyi
+  titre: iQoliqoli
+  territoire: Zonas de pesca consuetudinarias marinas y de agua dulce registradas en Fiyi
+itaukei-fidji:
+  nom: iTaukei de Fiyi
+  titre: iTaukei
+  territoire: Islas Fiyi
+iwi-fleuve-waikato:
+  nom: Iwi del río Waikato
+  titre: Iwi del río Waikato
+  territoire: Río Waikato (desde las cataratas Huka hasta la desembocadura), río Waipā y sus cuencas (isla Norte, Nueva Zelanda)
+naskapis-kawawachikamach:
+  nom: Naskapis de Kawawachikamach
+  titre: Iyiyuch
+  territoire: Kawawachikamach (cerca de Schefferville, Quebec)
+jatun-ayllu-yura-bolivie:
+  nom: Jatun Ayllu Yura
+  titre: Jatun Ayllu Yura
+  territoire: Autonomía originaria del Jatun Ayllu Yura (territorio indígena originario campesino), provincia Antonio Quijarro, departamento de Potosí
+jersey:
+  nom: Jerseyanos
+  titre: Jerseyanos
+  territoire: Bailiazgo de Jersey (dependencia de la Corona)
+jlumaltik-candelaria:
+  nom: Jlumaltik Candelaria (tsotsil)
+  titre: Jlumaltik Candelaria
+  territoire: Comunidad y ejido (propiedad agraria colectiva) de La Candelaria, municipio de San Cristóbal de las Casas, estado de Chiapas
+jumma-chittagong-hill-tracts:
+  nom: Pueblos de los Chittagong Hill Tracts
+  titre: Jumma
+  territoire: Chittagong Hill Tracts (distritos de Rangamati, Khagrachari y Bandarban)
+justice-autochtone-san-luis-potosi:
+  nom: Justicia indígena y comunitaria de San Luis Potosí (nahuas, téenek, xi'iuy)
+  titre: Justicia indígena y comunitaria de San Luis Potosí (nahuas, téenek, xi'iuy)
+  territoire: Comunidades indígenas inscritas en el registro del estado de San Luis Potosí, sobre todo en la Huasteca Potosina (este del estado), y comunidades equiparables
+justice-maya-quintana-roo:
+  nom: Justicia indígena maya de Quintana Roo
+  titre: Justicia indígena maya de Quintana Roo
+  territoire: Comunidades de la Zona Maya del estado de Quintana Roo (centro del estado)
+juhoansi-nyae-nyae-namibie:
+  nom: Ju|'hoansi de Nyae Nyae
+  titre: Ju|'hoansi
+  territoire: Conservancy de Nyae Nyae (distrito de Tsumkwe, región de Otjozondjupa)
+kalaallit-groenland:
+  nom: Inuit de Groenlandia
+  titre: Kalaallit
+  territoire: Groenlandia (Kalaallit Nunaat)
+kalinago-dominique:
+  nom: Kalinago del territorio kalinago
+  titre: Kalinago
+  territoire: Territorio kalinago (antigua Reserva Caribe), parroquia de San David, costa atlántica de Dominica
+kanak-nouvelle-caledonie:
+  nom: Kanak de Nueva Caledonia
+  titre: Kanak de Nueva Caledonia
+  territoire: Nueva Caledonia (Kanaky)
+hawaii-kanaka-maoli:
+  nom: Hawaianos nativos
+  titre: Kānaka Maoli
+  territoire: Islas Hawái
+kanesatake-mohawks:
+  nom: Kanien'kehá:ka de Kanesatake
+  titre: Kanehsata'kehró:non
+  territoire: Territorio provisional de Kanesatake (Kanehsatà:ke), orilla norte del lago de las Dos Montañas, cerca de Oka (Quebec), y reserva Doncaster n.º 17 compartida con Kahnawake
+karbi-karbi-anglong:
+  nom: Karbi
+  titre: Karbi
+  territoire: Karbi Anglong y Karbi Anglong Occidental, Assam
+chypriotes-turcs:
+  nom: Comunidad turcochipriota
+  titre: Kıbrıslı Türkler
+  territoire: Chipre (toda la isla; la mayoría de la comunidad vive en el norte, fuera del control del Gobierno de la República)
+kereimba-iyaambae-bolivie:
+  nom: Guaraní de Kereimba Iyaambae
+  titre: Kereimba Iyaambae
+  territoire: Autonomía guaraní Kereimba Iyaambae (antiguo municipio de Gutiérrez), provincia Cordillera, departamento de Santa Cruz
+khantys-mansis-yougra:
+  nom: Jantis, mansis y nenets de Yugra
+  titre: Jantis, mansis y nenets de Yugra
+  territoire: Distrito autónomo de Janti-Mansi – Yugra
+khasi-khasi-hills:
+  nom: Khasi
+  titre: Khasi
+  territoire: Colinas Khasi, Meghalaya
+khomani-san-kalahari:
+  nom: ‡Khomani San del Kalahari
+  titre: ǂKhomani
+  territoire: Granjas restituidas al sur del parque transfronterizo Kgalagadi (distrito de ZF Mgcawu, Cabo Septentrional) y parque patrimonial !Ae!Hai Kalahari en el parque nacional Kalahari Gemsbok
+wreck-bay-jervis-bay:
+  nom: Comunidad aborigen de Wreck Bay (territorio de la bahía Jervis)
+  titre: Koori
+  territoire: Península de Bherwerre, territorio de la bahía Jervis
+kordofan-sud-nil-bleu-soudan:
+  nom: Kordofán del Sur (montes Nuba) y Nilo Azul
+  titre: Kordofán del Sur (montes Nuba) y Nilo Azul
+  territoire: Estados de Kordofán del Sur (montes Nuba) y del Nilo Azul, conocidos como las «Dos Áreas»
+slovenes-carinthie:
+  nom: Eslovenos de Carintia
+  titre: Koroški Slovenci
+  territoire: Carintia meridional (distritos de Hermagor, Klagenfurt-Land, Villach-Land y Völkermarkt)
+iles-cook:
+  nom: Pueblo de las Islas Cook
+  titre: Kūki ʻĀirani
+  territoire: Islas Cook
+kurdes-region-kurdistan-irak:
+  nom: Kurdos de la Región del Kurdistán
+  titre: Kurd
+  territoire: Región del Kurdistán
+kurdes-syrie:
+  nom: Kurdos de Siria
+  titre: Kurd
+  territoire: Norte y noreste de Siria (sobre todo las gobernaciones de Hasaka y Alepo)
+ladakh-conseils-collines:
+  nom: Ladakhis (consejos autónomos de Leh y Kargil)
+  titre: Ladakhis (consejos autónomos de Leh y Kargil)
+  territoire: Territorio de la Unión de Ladakh (distritos de Leh y Kargil)
+ladins-val-de-fassa:
+  nom: Ladinos del valle de Fassa
+  titre: Ladins de Fascia
+  territoire: Valle de Fassa, Comun General de Fascia (provincia autónoma de Trento)
+lai-mizoram:
+  nom: Lai
+  titre: Lai
+  territoire: Consejo autónomo de distrito lai, Lawngtlai, Mizoram
+lhaka-honhat-salta:
+  nom: Comunidades de la asociación Lhaka Honhat (Salta)
+  titre: Lhaka Honhat
+  territoire: Antiguos lotes fiscales 14 y 55 (matrículas catastrales 175 y 5557), departamento de Rivadavia, provincia de Salta, en la frontera con Paraguay y Bolivia
+lickanantay-chili:
+  nom: Lickanantay (atacameños) de Chile
+  titre: Lickanantay
+  territoire: Cuenca del salar de Atacama y pueblos del interior de la región de Antofagasta; área de desarrollo indígena Atacama La Grande (comuna de San Pedro de Atacama)
+livoniens-lettonie:
+  nom: Livonios
+  titre: Līvlizt
+  territoire: Costa livonia (Līvõd Rānda), norte de Curlandia
+lois-autochtones-enfance-famille:
+  nom: Leyes indígenas sobre la infancia y la familia
+  titre: Leyes indígenas sobre la infancia y la familia
+  territoire: Grupos, comunidades y pueblos de las Primeras Naciones e inuvialuit cuya ley sobre servicios a la infancia y la familia está en vigor, en seis provincias (Alberta, Columbia Británica, Manitoba, Ontario, Quebec, Saskatchewan) y dos territorios (Territorios del Noroeste, Yukón) de Canadá
+maasai-ngorongoro:
+  nom: Maasai del área de conservación de Ngorongoro
+  titre: Maasai del área de conservación de Ngorongoro
+  territoire: Área de conservación de Ngorongoro (Ngorongoro Conservation Area), distrito de Ngorongoro, región de Arusha
+madere:
+  nom: Madeirenses
+  titre: Madeirenses
+  territoire: 'Región autónoma de Madeira: islas de Madeira, Porto Santo, Desertas y Salvajes y sus islotes, con el mar circundante en los términos de la ley'
+groupes-ethniques-autriche-hongrois-tcheques-slovaques-roms:
+  nom: Húngaros, checos, eslovacos y romaníes de Austria
+  titre: Magyarok, Češi, Slováci, Roma
+  territoire: Burgenland (distritos de Oberpullendorf y Oberwart) y Viena

@@ -15,6 +15,12 @@ g.index_html(fiches); g.cadre_html(fiches); g.comparer_html(fiches); g.pays_inde
 g.dossiers_index_html(g.DOSSIERS)
 for f in fiches[:60]:
     g.fiche_html(f)
+g.page404()
+fpu = {f["uid"]: f for f in fiches}
+for nom, l in list(g.par_pays(fiches).items())[:3]:
+    g.pays_html(nom, l, fpu)
+for d in g.DOSSIERS:
+    g.dossier_html(d, fpu)
 for p in sorted(g.PAGES.glob("*.md")):
     g.md_page(p.stem, fiches)
 def chaines(o):
@@ -27,6 +33,7 @@ def chaines(o):
 const = set()
 for n in ("BASES", "COURT", "COURTS", "DEGRES", "DROITS", "EFFECT", "FAMILLES", "FORCE_TXT", "LBLS", "MECA", "MECA_REG", "NATURES", "NAV", "NIVEAUX", "REGIONS", "TYPES", "VALEURS", "VD"):
     const |= {x for x in chaines(getattr(g, n)) if len(x) > 1 and x not in ("contraignant", "déclaratif", "mention")}
+const |= {nom for _, nom, _ in g.V.FAM} | {"Principale", "Changer de thème clair ou sombre", "Communautés reconnues — mises à jour", "Zoom de la carte", "Zoomer", "Dézoomer", "Vue du monde entier", "Les sites de ce régime", "Qui agit", "Application", "Territoire", "Base", "Aussi", "Reconnaissance", "Mise à jour", "État", "États", "Sources"}
 cles = sorted(k for k in (i18n.VUS | const) if k not in noms and len(k) < 700 and k.strip())
 out = Path(g.ROOT / "_build" / "i18n"); out.mkdir(parents=True, exist_ok=True)
 manque = [k for k in cles if k not in i18n.UI]
