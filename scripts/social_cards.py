@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Vignettes de partage (JPEG) : 1200×630 (og:image) et 1080×1350 (portrait) pour chaque fiche.
 
-À lancer en local quand une fiche change (nécessite playwright + chromium) :
+Lancé par le workflow de publication (playwright + chromium) ; en local pour un aperçu :
     python3 scripts/social_cards.py [uid ...]
-Les JPEG vont dans assets/cards/ et sont versionnés.
+Les JPEG vont dans assets/cards/ ; ils ne sont plus versionnés (ignorés par git) et sont générés à la publication par le workflow.
 """
 import html, sys
 from pathlib import Path

@@ -22,6 +22,19 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml
+      - name: Vignettes de partage (cache selon les données et le gabarit)
+        id: cards
+        uses: actions/cache@v4
+        with:
+          path: assets/cards
+          key: cards-${{ hashFiles('data/communautes/**', 'data/dossiers/**', 'scripts/social_cards.py', 'scripts/visuel.py') }}
+      - name: Générer les vignettes
+        if: steps.cards.outputs.cache-hit != 'true'
+        continue-on-error: true      # sans vignettes, le site se publie quand même (le générateur le signale)
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+          python3 scripts/social_cards.py
       - name: Générer le site (garde-fous inclus)
         run: python3 scripts/generate_site.py
       - name: Aucun secret dans le site publié
