@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Génère communautes.actitude.org depuis data/communautes/*.yml vers site/.
+"""Génère peuples.actitude.org depuis data/communautes/*.yml vers site/.
 
 Seule dépendance : pyyaml. Les garde-fous font échouer la génération.
 """
@@ -17,7 +17,7 @@ DATA = Path(os.environ["ATLAS_DATA"]) if os.environ.get("ATLAS_DATA") else ROOT 
 PAGES = ROOT / "pages"
 ASSETS = ROOT / "assets"
 OUT = ROOT / "site"
-BASE = "https://communautes.actitude.org"
+BASE = "https://peuples.actitude.org"
 REPO = "https://github.com/CedricMabilotte/communautes-actitude-org"
 CONTACT = "contact@actitude.org"
 LICENCE_URL = "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr"
