@@ -30,7 +30,7 @@ jobs:
           key: cards-${{ hashFiles('data/communautes/**', 'data/dossiers/**', 'scripts/social_cards.py', 'scripts/visuel.py') }}
       - name: Générer les vignettes
         if: steps.cards.outputs.cache-hit != 'true'
-        continue-on-error: true      # sans vignettes, le site se publie quand même (le générateur le signale)
+        # pas de continue-on-error : le garde-fou de liens refuse un site sans vignettes, l'ancien reste en ligne
         run: |
           pip install playwright
           playwright install --with-deps chromium
