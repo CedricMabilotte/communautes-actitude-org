@@ -40,7 +40,7 @@ chronologie:
   - {annee: 2009, evenement: "Politique d'enregistrement des terres autochtones (avril) et sous-décret 83 (9 juin)."}
   - {annee: 2011, evenement: "Premiers titres fonciers collectifs."}
   - {annee: 2019, evenement: "Observations finales du CERD sur les peuples autochtones."}
-  - {annee: 2023, evenement: "Code de l'environnement et des ressources naturelles (promulgué le 29 juin 2023) : le texte emploie « communauté locale » sans mentionner les peuples autochtones ; il n'abroge pas la loi foncière de 2001."}
+  - {annee: 2023, evenement: "Code de l'environnement et des ressources naturelles (promulgué le 29 juin 2023) : le texte emploie « communauté locale » sans mentionner les peuples autochtones ; la liste, non exhaustive, des lois dont il met fin aux effets publiée par un cabinet (DFDL) ne mentionne pas la loi foncière de 2001 ; effet sur ses art. 23 à 28 non vérifié."}
   - {annee: 2025, evenement: "Rapport du Rapporteur spécial sur la situation des droits de l'homme au Cambodge consacré aux ressources naturelles (A/HRC/60/86) ; 48 communautés titrées en fin d'année selon l'IWGIA."}
 fiabilite:
   verifie: ["Art. 23 à 28 de la loi foncière (traduction du ministère de l'Aménagement du territoire, FAOLEX).", "Procédure en trois étapes du sous-décret 83 et chiffres de 2020 (HCDH Cambodge).", "CERD/C/KHM/CO/14-17, § 27-28 (adoptées le 9 décembre 2019).", "Vote du Cambodge sur la résolution 61/295 (A/61/PV.107).", "Population de 2019 (172 980) et 455 communautés recensées en novembre 2024 : synthèse du rapport national du ministère du Plan.", "A/HRC/60/86, § 44 et 50.", "Liste des lois abrogées par le code de l'environnement de 2023 (cabinet DFDL) : la loi foncière n'y figure pas."]

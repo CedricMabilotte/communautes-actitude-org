@@ -14,8 +14,8 @@ surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   Les Assyriens, Chaldéens et Syriaques sont des communautés chrétiennes de langue néo-araméenne (syriaque), présentes surtout dans la plaine de Ninive, à Bagdad et au Kurdistan irakien.
-  La Constitution irakienne de 2005 fait du syriaque une langue officielle dans les unités administratives où ses locuteurs forment une densité de population (art. 4) et garantit les droits administratifs, politiques, culturels et éducatifs des Chaldéens et des Assyriens (art. 125) ; aucune unité administrative propre n'a été créée.
-  La loi électorale réserve cinq sièges du Conseil des représentants aux chrétiens ; au Parlement de la région du Kurdistan, les sièges de minorités sont passés de 11 à 5 en 2024 après une décision de la Cour suprême fédérale.
+  La Constitution irakienne de 2005 fait du syriaque une langue officielle dans les unités administratives où ses locuteurs sont concentrés (« densité de population » selon le texte, art. 4) et garantit les droits administratifs, politiques, culturels et éducatifs des Chaldéens et des Assyriens (art. 125) ; aucune unité administrative propre n'a été créée.
+  La loi électorale réserve cinq sièges du Conseil des représentants aux chrétiens ; au Parlement de la région du Kurdistan, la Cour suprême fédérale a supprimé en février 2024 les 11 sièges de minorités ; la justice électorale en a ensuite attribué 5, en mai.
 reconnaissance_regionale: []
 reconnaissance_onu:
   - {mecanisme: "organe_traite", detail: "Le Comité pour l'élimination de la discrimination raciale nomme les Assyriens, Chaldéens et Syriaques parmi les groupes frappés par la violence armée et le déplacement, avec une baisse de population dans la plaine de Ninive (par. 17 d)), et juge le quota électoral insuffisant (par. 25-26).", annee: 2019, source: "https://docs.un.org/en/CERD/C/IRQ/CO/22-25"}

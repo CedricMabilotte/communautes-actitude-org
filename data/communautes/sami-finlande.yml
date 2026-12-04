@@ -8,7 +8,7 @@ coord: [68.9, 26.5]
 type: "peuple_autochtone"
 base: "mixte"
 types_secondaires: []
-population: {valeur: 9000, annee: 2016, perimetre: "Sámi vivant en Finlande (estimation citée par le Rapporteur spécial de l'ONU)", source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
+population: {valeur: 9000, annee: 2016, perimetre: "Sámi vivant en Finlande (estimation citée par le Rapporteur spécial de l'ONU, 2016) ; le Parlement sâme indique environ 10 000 Sámi, sans date", source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
 lieux: {valeur: 4, unite: "communes du foyer national sâme (Enontekiö, Inari, Utsjoki, et la partie de Sodankylä couverte par la coopérative d'éleveurs de rennes de Laponie, Lapin paliskunta)", annee: 2023, source: "https://www.metsa.fi/saamelaisten-kotiseutualue/"}
 surface_km2: {valeur: 29000, annee: 2023, perimetre: "terres et eaux d'État du foyer national sâme couvertes par le plan de ressources naturelles de Metsähallitus (office forestier de l'État) 2022-2027, soit 91 % de la surface du foyer national (environ 2,9 millions d'hectares)", source: "https://www.metsa.fi/saamelaisten-kotiseutualue/"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
@@ -19,7 +19,7 @@ reconnaissance_onu:
   - {mecanisme: "rapporteur_special", detail: "Rapport sur la situation du peuple sâme dans la région du Sápmi (A/HRC/33/42/Add.3), § 53 à 70.", annee: 2016, source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
 base_nationale:
   - {instrument: "Constitution de la Finlande (731/1999), art. 17 et 121", nature: "constitution", annee: 1999, source: "https://www.constituteproject.org/constitution/Finland_2011"}
-  - {instrument: "Loi sur le Parlement sâme (974/1995), réformée en 2025", nature: "loi", annee: 1995, source: "https://www.axl.cefan.ulaval.ca/europe/finlande_loi-sameP1995.htm"}
+  - {instrument: "Loi sur le Parlement sâme (974/1995), réformée par un amendement voté par le Parlement finlandais le 19 juin 2025 (la source citée est la traduction de l'ancien texte)", nature: "loi", annee: 1995, source: "https://www.axl.cefan.ulaval.ca/europe/finlande_loi-sameP1995.htm"}
   - {instrument: "Loi sur la langue sâme (1086/2003)", nature: "loi", annee: 2003, source: "https://www.axl.cefan.ulaval.ca/europe/finlande_loi-same2003.htm"}
   - {instrument: "Loi skolt (253/1995)", nature: "loi", annee: 1995, source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
   - {instrument: "Loi minière (621/2011)", nature: "loi", annee: 2011, source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
@@ -29,14 +29,14 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Dans le foyer national sâme, la Loi minière de 2011 impose d'évaluer l'effet des permis sur la culture sâme et interdit ceux qui la compromettent ; le Parlement sâme a un droit de recours, art. 38, 50 et 165 (Rapporteur spécial, 2016, § 62 à 64).", source: "https://documents.un.org/doc/undoc/gen/g16/175/50/pdf/g1617550.pdf"}
-  consentement: {valeur: "partiel", note: "Les autorités doivent négocier avec le Parlement sâme sur les mesures d'une grande portée qui touchent le statut des Sámi, Loi de 1995, art. 9 ; selon le Conseil sâme et l'IWGIA (2025), cette obligation ne lie pas la décision finale des autorités ; la réforme de 2025 précise les procédures de négociation.", source: "https://indigenousnavigator.org/files/media/document/The+State+Of+Sa%CC%81pmi+01_2025.pdf"}
+  consentement: {valeur: "partiel", note: "Les autorités doivent négocier avec le Parlement sâme sur les mesures d'une grande portée qui touchent le statut des Sámi, Loi de 1995, art. 9 ; selon le Conseil sâme et l'IWGIA (2025), cette obligation ne lie pas la décision finale des autorités ; la réforme votée le 19 juin 2025 améliore les procédures de coopération et de négociation dans l'esprit du consentement libre, préalable et éclairé (Parlement sâme, 19 juin 2025) ; son texte consolidé (art. 9) n'a pas été consulté.", source: "https://indigenousnavigator.org/files/media/document/The+State+Of+Sa%CC%81pmi+01_2025.pdf"}
   langue: {valeur: "partiel", note: "Tout Sámi peut employer sa langue devant les autorités du foyer national, Loi sur la langue sâme de 2003, art. 4 ; la loi protège le same du Nord, le same d'Inari et le same skolt.", source: "https://www.axl.cefan.ulaval.ca/europe/finlande_loi-same2003.htm"}
   education: {valeur: "partiel", note: "Les élèves sâmes du foyer national ont accès à l'enseignement de base en langue sâme, sans système scolaire distinct ; hors du foyer national, l'offre se limite à deux heures hebdomadaires (ECMI, 2016).", source: "https://www.ecmi.de/fileadmin/redakteure/publications/pdf/Working_Paper___92.pdf"}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Le Rapporteur spécial de l'ONU (2016, § 56 et 61) relève un pouvoir de décision limité du Parlement sâme, en particulier sur les terres, dont 90 % du foyer national sont des terres d'État au statut non réglé. Le Conseil sâme, l'IWGIA et l'Indigenous Navigator (2025) constatent que le Parlement sâme n'a pas de pouvoir de décision reconnu sur les terres, les eaux et les ressources, et qu'après négociation les autorités décident seules.", source: "https://indigenousnavigator.org/files/media/document/The+State+Of+Sa%CC%81pmi+01_2025.pdf"}
+effectivite: {valeur: "partielle", note: "Le Rapporteur spécial de l'ONU (2016, § 56 et 61) relève un pouvoir de décision limité du Parlement sâme, en particulier sur les terres, dont 90 % du foyer national sont des terres d'État au statut non réglé (§ 61, chiffre de 2016 ; le périmètre de surface retient 91 % des terres et eaux d'État selon le plan de Metsähallitus 2022-2027). Le Conseil sâme, l'IWGIA et l'Indigenous Navigator (2025) constatent que le Parlement sâme n'a pas de pouvoir de décision reconnu sur les terres, les eaux et les ressources, et qu'après négociation les autorités décident seules.", source: "https://indigenousnavigator.org/files/media/document/The+State+Of+Sa%CC%81pmi+01_2025.pdf"}
 chronologie:
   - {annee: 1995, evenement: "Loi sur le Parlement sâme et Loi skolt."}
   - {annee: 1999, evenement: "Constitution : art. 17 et 121 sur les Sámi."}

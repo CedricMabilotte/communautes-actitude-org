@@ -36,7 +36,7 @@ droits:
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
 effectivite: {valeur: "partielle", note: "Selon une étude du Legal Assistance Centre (Werner, 2021), en 2018 seuls 39 % des quelque 245 000 droits fonciers coutumiers existants étaient enregistrés ; des clôtures illégales subsistent malgré une décision de la Haute Cour de 2016, et des attributions doubles ont lieu là où les ressorts de plusieurs autorités traditionnelles se chevauchent. Le Rapporteur spécial de l'ONU relève en 2013 que la reconnaissance de plusieurs autorités traditionnelles a été refusée, dont celles de chefs himba et ovazemba et celle des Khwe, qui la demandent depuis 1997 (A/HRC/24/41/Add.1, par. 52 et 53).", source: "https://www.lac.org.na/projects/lead/Pdf/Land_Governance_on_Communal_Land.pdf"}
 chronologie:
-  - {annee: 1990, evenement: "Indépendance de la Namibie ; les terres communales reprennent pour l'essentiel le périmètre des anciens homelands."}
+  - {annee: 1990, evenement: "Indépendance de la Namibie ; les terres communales reprennent pour l'essentiel le périmètre des anciens homelands (A/HRC/24/41/Add.1, par. 54, d'après les art. 15 et 16 et l'annexe 1 de la loi de 2002)."}
   - {annee: 2000, evenement: "Loi n° 25 sur les autorités traditionnelles."}
   - {annee: 2002, evenement: "Loi n° 5 sur la réforme des terres communales : propriété de l'État en fiducie, attribution des droits coutumiers par les autorités traditionnelles, conseils fonciers communaux."}
   - {annee: 2013, evenement: "Rapport du Rapporteur spécial de l'ONU sur les droits des peuples autochtones consacré à la Namibie (A/HRC/24/41/Add.1)."}

@@ -34,7 +34,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Les Hadza ont perdu jusqu'à 90 % de leurs terres ancestrales ; les titres en couvrent environ 10 % (Cultural Survival, 2018). Les gouvernements de village et les Hadza emploient 33 gardes communautaires payés par la vente de crédits carbone. En 2024, la terre attribuée aux Hadza dans le village de Domanga (district de Mbulu) a été envahie par des agriculteurs venus de la région de Singida (IWGIA, 2025).", source: "https://iwgia.org/en/tanzania/5638-iw-2025-tanzania.html"}
+effectivite: {valeur: "partielle", note: "En 2018, selon Cultural Survival, les Hadza avaient perdu jusqu'à 90 % de leurs terres ancestrales et les titres de 2016 en couvraient environ 10 % ; les gouvernements de village et les Hadza employaient 33 gardes communautaires payés par la vente de crédits carbone (Cultural Survival, 2018). En 2024, la terre attribuée aux Hadza dans le village de Domanga (district de Mbulu) a été envahie par des agriculteurs venus de la région de Singida (IWGIA, 2025).", source: "https://iwgia.org/en/tanzania/5638-iw-2025-tanzania.html"}
 chronologie:
   - {annee: 1999, evenement: "Loi sur les terres villageoises."}
   - {annee: 2011, evenement: "Premiers certificats de droit coutumier d'occupation délivrés à des communautés hadza (villages de Mongo wa Mono et Domanga)."}

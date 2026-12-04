@@ -9,7 +9,7 @@ type: "communaute_locale"
 base: "territoriale"
 types_secondaires: []
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 42, unite: "groupes d'usagers titulaires d'un accord de gestion forestière collaborative en cours de validité (sur plus de 320 groupes recensés)", annee: 2018, source: "https://envalert.org/wp-content/uploads/2021/03/CFM-Review-Final-Version-29Apr19.pdf"}
+lieux: {valeur: 42, unite: "groupes d'usagers titulaires d'un accord de gestion forestière collaborative en cours de validité en septembre 2018 (sur plus de 320 groupes recensés ; données antérieures à la dissolution de la NFA en août 2025)", annee: 2018, source: "https://envalert.org/wp-content/uploads/2021/03/CFM-Review-Final-Version-29Apr19.pdf"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-

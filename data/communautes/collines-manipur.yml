@@ -8,7 +8,7 @@ coord: [24.8, 93.9]
 type: "peuple_tribal"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 1093532, annee: 2011, perimetre: "population des cinq districts de collines de 2011 (Senapati, Churachandpur, Ukhrul, Chandel, Tamenglong), toutes communautés", source: "https://manipur.gov.in/wp-content/uploads/2015/03/annexure-01-manipur-comprehensive.pdf"}
+population: {valeur: 1093532, annee: 2011, perimetre: "population des cinq districts de collines de 2011 (Senapati, Churachandpur, Ukhrul, Chandel, Tamenglong), toutes communautés ; le tableau du gouvernement du Manipur donne 354 972 pour Senapati, alors que le Registrar General (via citypopulation.de) donne 285 404 pour Senapati et 193 744 pour Kangpokpi, soit 479 148 pour l'ancien district : ce total de 1 093 532 est donc sous-estimé d'environ 124 000 habitants", source: "https://manipur.gov.in/wp-content/uploads/2015/03/annexure-01-manipur-comprehensive.pdf"}
 lieux: {valeur: 6, unite: "conseils de district autonomes, couvrant 10 des 16 districts", annee: 2021, source: "https://scroll.in/article/1013582/old-divides-have-surfaced-over-a-proposed-bill-in-manipur-as-elections-approach"}
 surface_km2: {valeur: 20089, annee: 2015, perimetre: "somme des superficies des cinq districts de collines du découpage de 2011 (Churachandpur 4 570, Chandel 3 313, Senapati 3 271, Tamenglong 4 391, Ukhrul 4 544 km²)", source: "https://manipur.gov.in/wp-content/uploads/2015/03/annexure-01-manipur-comprehensive.pdf"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
@@ -16,12 +16,12 @@ resume: >-
   Les collines du Manipur, qui couvrent environ 90 % de l'État, sont habitées par des tribus répertoriées naga, kuki-zo et d'autres groupes. L'article 371C de la Constitution (1971) crée un comité de l'Assemblée formé des députés élus dans les collines, qui examine les lois touchant ces zones. Une loi du Parlement de 1971 y institue six conseils de district autonomes élus, chargés notamment de l'attribution des terres, des forêts non classées et de la culture itinérante (jhum). Aucune élection n'a eu lieu depuis la fin des mandats en mai 2020. En septembre 2026, le gouvernement de l'État lie leur tenue à l'achèvement d'une délimitation des circonscriptions.
 reconnaissance_regionale: []
 reconnaissance_onu:
-  - {mecanisme: "organe_traite", detail: "Comité pour l'élimination de la discrimination raciale, CERD/C/IND/CO/19, § 12 (loi sur les pouvoirs spéciaux des forces armées au Manipur) et § 19 (barrages au Manipur sans consentement préalable des communautés tribales)", annee: 2007, source: "https://docs.un.org/fr/CERD/C/IND/CO/19"}
+  - {mecanisme: "organe_traite", detail: "Comité pour l'élimination de la discrimination raciale, CERD/C/IND/CO/19, § 12 (loi sur les pouvoirs spéciaux des forces armées au Manipur) et § 19 (barrages au Manipur sans consentement préalable des communautés tribales) ; ne mentionne pas les conseils de district", annee: 2007, source: "https://docs.un.org/fr/CERD/C/IND/CO/19"}
 base_nationale:
   - {instrument: "Constitution de l'Inde, art. 371C, inséré par le 27e amendement (1971)", nature: "constitution", annee: 1971, source: "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2024/07/20240716890312078.pdf"}
   - {instrument: "Manipur (Hill Areas) District Councils Act, 1971 (loi 76 de 1971), modifiée en 2000 et 2008", nature: "loi", annee: 1971, source: "https://indiankanoon.org/doc/1523562/"}
 droits:
-  autogouvernement: {valeur: "conteste", note: "Six conseils de district autonomes élus, loi de 1971 ; les mandats ont pris fin en mai 2020 et aucune élection n'a eu lieu depuis (délimitation inachevée, conflit de 2023).", source: "https://nenow.in/north-east-news/manipur/manipur-tribal-leaders-urge-cm-to-expedite-long-delayed-adc-elections.html"}
+  autogouvernement: {valeur: "conteste", note: "Six conseils de district autonomes élus (Manipur (Hill Areas) District Councils Act, 1971, art. 4 ; liste officielle des six conseils : département des affaires tribales et des collines du Manipur), pour cinq ans ; les mandats ont pris fin en mai 2020 et aucune élection n'a eu lieu depuis (délimitation inachevée, conflit de 2023).", source: "https://nenow.in/north-east-news/manipur/manipur-tribal-leaders-urge-cm-to-expedite-long-delayed-adc-elections.html"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le conseil attribue les terres pour l'agriculture, le pâturage, l'habitat ou le développement communautaire, loi de 1971, art. 29 (1) ; il ne peut que recommander des lois sur la désignation des chefs, l'héritage, le mariage et la coutume, art. 29 (2).", source: "https://indiankanoon.org/doc/1523562/"}
@@ -59,4 +59,5 @@ sources:
   - {titre: "Département des affaires tribales et des collines du Manipur — conseils de district autonomes", url: "https://dtahills.mn.gov.in/adc/"}
   - {titre: "All India Radio, fin de l'administration présidentielle au Manipur (4 février 2026)", url: "https://www.newsonair.gov.in/presidents-rule-revoked-in-manipur"}
   - {titre: "Northeast Today, élections des panchayats et des conseils après la délimitation (3 septembre 2026)", url: "https://northeasttoday.in/northeast/panchayat-adc-polls-to-be-held-after-delimitation-manipur-cm/"}
+  - {titre: "Manipur : districts et sous-divisions, recensement 2011 (Registrar General, limites de 2023) — City Population", url: "https://www.citypopulation.de/en/india/manipur/admin/"}
   - {titre: "Northeast Now, réunion du comité des zones de collines (19 septembre 2026)", url: "https://nenow.in/north-east-news/manipur/manipur-naga-kuki-zo-legislators-reunite-for-hill-areas-committee-meeting.html"}

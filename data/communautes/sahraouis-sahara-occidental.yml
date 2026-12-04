@@ -14,9 +14,9 @@ surface_km2: {valeur: 266000, annee: 2022, perimetre: "ensemble du territoire du
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   Le Sahara occidental figure sur la liste des territoires non autonomes (territoires dont la population ne s'administre pas encore pleinement elle-même) des Nations unies depuis 1963.
-  L'Espagne l'a administré jusqu'en 1975 ; le Maroc en contrôle depuis la majeure partie, à l'ouest du mur de sable, et le Front POLISARIO revendique l'indépendance.
+  L'Espagne l'a administré jusqu'en 1975 ; le Maroc en contrôle depuis lors la majeure partie, à l'ouest du mur de sable, et le Front POLISARIO revendique l'indépendance.
   Le référendum d'autodétermination prévu par le plan de règlement de 1988 et confié à la MINURSO en 1991 n'a pas eu lieu.
-  Depuis la résolution 2797 (2025) du Conseil de sécurité, les négociations se fondent sur le plan d'autonomie proposé par le Maroc en 2007 ; des réunions des quatre délégations (Maroc, Front POLISARIO, Algérie, Mauritanie) se sont tenues à Madrid et à Washington en février 2026.
+  Depuis la résolution 2797 (2025) du Conseil de sécurité, les négociations se fondent sur le plan d'autonomie proposé par le Maroc en 2007 ; des réunions des quatre délégations (Maroc, Front POLISARIO, Algérie, Mauritanie) se sont tenues à Madrid et à Washington en février 2026. Le mandat de la MINURSO a expiré le 31 octobre 2026 faute d'accord du Conseil de sécurité (veto russe sur un projet américain ; un projet russe de prorogation d'un an n'a pas réuni neuf voix) et sa liquidation a commencé le 1er novembre 2026 ; l'ONU se déclare prête à soutenir le dialogue (ONU Info, 1er novembre 2026). Suite non vérifiée.
 reconnaissance_regionale:
   - {mecanisme: "union_europeenne", detail: "Arrêts de la Cour de justice de l'Union européenne du 4 octobre 2024 (affaires jointes C-778/21 P et C-798/21 P, C-779/21 P et C-799/21 P) : le consentement du peuple du Sahara occidental est une condition de validité des accords UE-Maroc appliqués sur ce territoire non autonome.", annee: 2024, source: "https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-10/cp240170fr.pdf"}
 reconnaissance_onu:
@@ -55,6 +55,7 @@ fiabilite:
 sources:
   - {titre: "Résolution 690 (1991) du Conseil de sécurité", url: "https://docs.un.org/fr/S/RES/690(1991)"}
   - {titre: "Résolution 2797 (2025) du Conseil de sécurité", url: "https://docs.un.org/fr/S/RES/2797(2025)"}
+  - {titre: "UN News — Western Sahara: MINURSO mandate expires (1er novembre 2026)", url: "https://news.un.org/en/story/2026/11/1168717"}
   - {titre: "Sahara occidental — Document de travail du Secrétariat, A/AC.109/2026/17", url: "https://docs.un.org/fr/A/AC.109/2026/17"}
   - {titre: "CERD — Observations finales sur le Maroc, CERD/C/MAR/CO/19-21 (2023)", url: "https://docs.un.org/fr/CERD/C/MAR/CO/19-21"}
   - {titre: "MINURSO — Mandat", url: "https://minurso.unmissions.org/mandate"}

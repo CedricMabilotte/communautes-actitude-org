@@ -8,12 +8,12 @@ coord: [1.6, -59.0]
 type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 201, annee: 2012, perimetre: "résidents du village Konashen-Masakenari au recensement de 2012", source: "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Population_By_Village_2012.zip"}
+population: {valeur: 201, annee: 2012, perimetre: "résidents du village Konashen-Masakenari au recensement de 2012 (Kanashen s'écrit aussi Konashen ; Masakenari est le site où les habitants vivent depuis 2000)", source: "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Population_By_Village_2012.zip"}
 lieux: {valeur: 1, unite: "village amérindien titré (Kanashen)", annee: 2017, source: "https://faolex.fao.org/docs/pdf/guy172051.pdf"}
 surface_km2: {valeur: 6485.7, annee: 2017, perimetre: "aire protégée déclarée (648 567,2 ha), qui couvre la totalité des terres du village ; le Protected Areas Trust indique 625 000 ha", source: "https://faolex.fao.org/docs/pdf/guy172051.pdf"}
 villages: {valeur: 1, annee: 2012, perimetre: "localité recensée dans l'aire : Konashen-Masakenari", source: "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Population_By_Village_2012.zip"}
 resume: >-
-  Le village wai wai de Kanashen, dans le sud du Guyana, détient un titre collectif sur le bassin du haut Essequibo. En août 2017, un avis publié au Journal officiel en application de la loi sur les aires protégées de 2011 (Protected Areas Act, n° 14 de 2011) déclare la totalité de ces terres aire protégée amérindienne. L'avis précise que les terres sont détenues par le conseil de village au nom des Wai Wai du village et que ce conseil est la seule autorité de gestion de l'aire. Ce régime s'ajoute à celui de la loi amérindienne de 2006, qui régit tous les villages titrés (voir la fiche des villages amérindiens titrés du Guyana).
+  Le village wai wai de Kanashen, dans le sud du Guyana, détient un titre collectif sur le bassin du haut Essequibo. En août 2017, un avis publié au Journal officiel en application de la loi sur les aires protégées de 2011 (Protected Areas Act, n° 14 de 2011) déclare la totalité de ces terres aire protégée amérindienne. L'avis précise que les terres sont détenues par le conseil de village au nom des Wai Wai du village et que ce conseil est la seule autorité de gestion de l'aire. Ce régime s'ajoute à celui de la loi amérindienne de 2006, qui régit tous les villages titrés (voir la fiche « Villages amérindiens titrés du Guyana »).
 reconnaissance_regionale: []
 reconnaissance_onu:
   - {mecanisme: "registre_apac", detail: "La base mondiale des aires protégées (WDPA, PNUE-WCMC et UICN) enregistre l'aire avec le type de gouvernance « peuples autochtones », la propriété communale et le conseil de village de Kanashen comme autorité de gestion.", annee: 2026, source: "https://www.protectedplanet.net/41053"}
@@ -37,7 +37,7 @@ droits:
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
 effectivite: {valeur: "non_etablie", note: "La base mondiale des aires protégées indique un plan de gestion approuvé pour 2016-2020 et une évaluation de l'efficacité de gestion (METT) en 2017 ; selon la Commission des aires protégées, le conseil de village emploie un gestionnaire et des gardes financés par le fonds fiduciaire des aires protégées ; aucune source indépendante sur l'application du régime n'a été trouvée.", source: "https://www.protectedplanet.net/41053"}
 chronologie:
-  - {annee: 2000, evenement: "Une crue conduit les habitants à s'installer à Masakenari, à quelques kilomètres de l'ancien village d'Akotopono."}
+  - {annee: 2000, evenement: "Une crue conduit les habitants à s'installer à Masakenari, à quelques kilomètres de l'ancien village d'Akotopono (plan de gestion de l'aire, Commission des aires protégées)."}
   - {annee: 2004, evenement: "Le village de Kanashen reçoit un titre collectif sur ses terres, selon la Commission des aires protégées."}
   - {annee: 2006, evenement: "Loi amérindienne (Amerindian Act 2006) : régime des villages titrés et de leurs conseils."}
   - {annee: 2007, evenement: "Le village désigne ses terres zone de conservation communautaire (Community Owned Conservation Area) en vertu de la loi amérindienne de 2006, selon la Commission des aires protégées."}
@@ -54,5 +54,5 @@ sources:
   - {titre: "Kanashen Amerindian Protected Area — Protected Planet (WDPA, PNUE-WCMC et UICN)", url: "https://www.protectedplanet.net/41053"}
   - {titre: "Population by Village, recensement de 2012 — Statistics Guyana", url: "https://statisticsguyana.gov.gy/wp-content/uploads/2019/10/Population_By_Village_2012.zip"}
   - {titre: "Kanashen Amerindian Protected Area — Commission des aires protégées du Guyana", url: "https://www.pac.gov.gy/kanashen-amerindian-protected-area/"}
-  - {titre: "Kanashen — Wikipédia (en anglais)", url: "https://en.wikipedia.org/wiki/Kanashen"}
+  - {titre: "Kanashen Amerindian Protected Area, plan de gestion (annexe II, histoire de Kanashen) — Commission des aires protégées du Guyana", url: "https://www.pac.gov.gy/wp-content/uploads/2022/10/KAPA-Plan-B.pdf"}
   - {titre: "Vote sur la résolution 61/295 — Bibliothèque numérique de l'ONU", url: "https://digitallibrary.un.org/record/609197"}

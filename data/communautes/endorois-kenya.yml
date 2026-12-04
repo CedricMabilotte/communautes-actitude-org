@@ -10,10 +10,10 @@ base: "territoriale"
 types_secondaires: []
 population: {valeur: 45000, annee: 2019, perimetre: "personnes recensées comme Endorois au recensement kenyan de 2019, chiffre arrondi par défaut (« slightly more than 45,000 ») rapporté par un auteur endorois ; la requête devant la Commission africaine donnait environ 60 000", source: "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/impacts-climate-change-among-endorois-peoples-kenya"}
 lieux: {valeur: null, unite: "", annee: null, source: ""}
-surface_km2: {valeur: 107, annee: 2011, perimetre: "réserve nationale du lac Bogoria (10 700 ha), composante du bien du patrimoine mondial « Système des lacs du Kenya dans la vallée du Grand Rift » ; terres dont la décision 276/2003 demande la restitution", source: "https://whc.unesco.org/en/list/1060/"}
+surface_km2: {valeur: 107, annee: 2011, perimetre: "réserve nationale du lac Bogoria (10 700 ha), composante du bien du patrimoine mondial « Système des lacs du Kenya dans la vallée du Grand Rift » (année de l'inscription) ; ce n'est pas la surface revendiquée : la décision 276/2003 vise les terres ancestrales autour du lac Bogoria et la forêt de Mochongoi, sans surface chiffrée", source: "https://whc.unesco.org/en/list/1060/"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
-  Les Endorois sont une communauté pastorale de la région du lac Bogoria, dans la vallée du Rift ; le recensement de 2019 en compte un peu plus de 45 000, la requête déposée en leur nom environ 60 000.
+  Les Endorois sont une communauté pastorale de la région du lac Bogoria, dans la vallée du Rift ; un auteur endorois, citant le recensement de 2019, en compte un peu plus de 45 000, la requête déposée en leur nom environ 60 000.
   La création de la réserve de chasse du lac Hannington en 1973, puis de celle du lac Bogoria en 1978, les a privés de l'accès à ces terres.
   En 2009, la Commission africaine des droits de l'homme et des peuples a demandé au Kenya de reconnaître leur propriété et de leur restituer ces terres ; la décision n'est pas appliquée.
   En droit kenyan, ils relèvent des dispositions générales de la Constitution de 2010 sur les terres communautaires et les communautés marginalisées.
@@ -28,21 +28,21 @@ reconnaissance_onu:
   - {mecanisme: "rapporteur_special", detail: "Le Rapporteur spécial Albert K. Barume range la décision en faveur des Endorois parmi trois décisions régionales « still unimplemented » (non appliquées) (A/HRC/60/29, par. 39).", annee: 2025, source: "https://docs.un.org/en/A/HRC/60/29"}
 base_nationale:
   - {instrument: "Constitution du Kenya, art. 56, 63 et 260", nature: "constitution", annee: 2010, source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
-  - {instrument: "Community Land Act (loi sur les terres communautaires) n° 27 de 2016", nature: "loi", annee: 2016, source: "https://minorityrights.org/country/kenya/"}
+  - {instrument: "Community Land Act (loi sur les terres communautaires) n° 27 de 2016", nature: "loi", annee: 2016, source: "https://laikipia.org/wp-content/uploads/2023/11/CommunityLandAct_27of2016.pdf"}
 droits:
   autogouvernement: {valeur: "non_etabli", note: "", source: ""}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
-  terres: {valeur: "partiel", note: "Art. 63 de la Constitution de 2010 : les terres communautaires appartiennent aux communautés identifiées par l'ethnie ou la culture, y compris les terres ancestrales et les pâturages ; les terres publiques en sont exclues. Les terres du lac Bogoria restent une réserve ; la restitution demandée en 2009 n'a pas eu lieu.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
+  terres: {valeur: "partiel", note: "Art. 63 de la Constitution de 2010 : les terres communautaires appartiennent aux communautés identifiées par l'ethnie ou la culture, y compris les terres ancestrales et les pâturages ; les terres publiques en sont exclues. Disposition générale (catégorie constitutionnelle) : aucun instrument ne nomme les Endorois et aucun enregistrement de terres endorois n'a été trouvé. Les terres du lac Bogoria restent une réserve ; la restitution demandée en 2009 n'a pas eu lieu.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
-  representation: {valeur: "partiel", note: "Art. 56 de la Constitution de 2010 : programmes d'action positive pour la participation et la représentation des groupes marginalisés ; l'art. 260 inclut dans les « communautés marginalisées » les communautés pastorales. Aucun siège réservé.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
+  representation: {valeur: "partiel", note: "Art. 56 de la Constitution de 2010 : programmes d'action positive pour la participation et la représentation des groupes marginalisés ; l'art. 260 inclut dans les « communautés marginalisées » les communautés pastorales. Disposition générale pour les minorités et groupes marginalisés, sans lien nommé avec les Endorois. Aucun siège réservé.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "contestee", note: "Le CESCR relève en 2016 que le groupe de travail créé le 26 septembre 2014 pour appliquer la décision de la Commission africaine ne comprend pas d'Endorois ; le CERD signale en 2017 des attaques et expulsions ; le Rapporteur spécial note en 2025 que la décision n'est pas appliquée.", source: "https://docs.un.org/fr/E/C.12/KEN/CO/2-5"}
+effectivite: {valeur: "contestee", note: "Le CESCR relève en 2016 que le groupe de travail créé le 26 septembre 2014 pour appliquer la décision de la Commission africaine ne comprend pas d'Endorois ; le CERD signale en 2017 des attaques et expulsions ; le Rapporteur spécial note en 2025 que la décision n'est pas appliquée (CESCR, E/C.12/KEN/CO/2-5, par. 15-16 ; CERD, CERD/C/KEN/CO/5-7, par. 20 ; Rapporteur spécial, A/HRC/60/29, par. 39).", source: "https://docs.un.org/fr/E/C.12/KEN/CO/2-5"}
 chronologie:
   - {annee: 1973, evenement: "Création de la réserve de chasse du lac Hannington sur les terres endorois."}
   - {annee: 1978, evenement: "Nouveau classement en réserve de chasse du lac Bogoria."}
@@ -51,12 +51,12 @@ chronologie:
   - {annee: 2011, evenement: "Inscription de la réserve du lac Bogoria au patrimoine mondial de l'UNESCO, avec les lacs Nakuru et Elmenteita."}
   - {annee: 2014, evenement: "Création le 26 septembre d'un groupe de travail sur l'application de la décision."}
   - {annee: 2016, evenement: "Adoption de la loi sur les terres communautaires."}
-  - {annee: 2017, evenement: "Avis légal n° 265 : plus de 13 000 ha revendiqués par les Endorois classés en forêt de Mukutani (comté de Baringo), selon une tribune publiée en 2025."}
+  - {annee: 2017, evenement: "Avis légal n° 265 (27 octobre 2017) : déclaration de la forêt publique de Mukutani (comté de Baringo) ; plus de 13 000 ha revendiqués par les Endorois, selon une tribune publiée en 2025 (la pétition au Parlement ne nomme pas les Endorois)."}
   - {annee: 2017, evenement: "Le CERD signale des attaques et expulsions visant les Endorois et demande la reconnaissance juridique de leurs droits collectifs."}
   - {annee: 2025, evenement: "Le Rapporteur spécial de l'ONU constate que la décision de 2009 n'est pas appliquée (A/HRC/60/29)."}
 fiabilite:
   verifie: ["Recommandations de la décision 276/2003 (texte de la Commission africaine).", "Paragraphes sur les Endorois : CCPR 2012, CESCR 2016, CERD 2017, Rapporteurs spéciaux 2007 et 2025.", "Texte des art. 56, 63 et 260 de la Constitution de 2010.", "Surface de la réserve du lac Bogoria (UNESCO)."]
-  non_confirme: ["Aucun instrument national ne nomme les Endorois : la fiche repose sur des droits constitutionnels attribués à des catégories (communautés, communautés marginalisées).", "Le Kenya s'est abstenu lors du vote de la DNUDPA en 2007 (A/61/PV.107).", "Texte de la loi sur les terres communautaires non consulté (sites officiels inaccessibles) ; existence attestée par Minority Rights Group.", "Population : chiffre du recensement de 2019 lu chez un auteur endorois (Cultural Survival), site du Bureau national de la statistique inaccessible ; la requête devant la Commission africaine donnait environ 60 000, la décision cite aussi « 20 000 » pasteurs nomades représentés.", "Nombre de villages : non trouvé.", "Nombre de lieux : sans objet, aucun site enregistré sous un régime propre.", "Aucune information trouvée sur un enregistrement de terres endorois au titre de la loi de 2016.", "Classement de la forêt de Mukutani (2017) : connu par une tribune de presse, avis légal non consulté.", "Aucune évolution juridique postérieure à 2024 trouvée (loi, décision de justice, accord) ; recherche limitée."]
+  non_confirme: ["Aucun instrument national ne nomme les Endorois : la fiche repose sur des droits constitutionnels attribués à des catégories (communautés, communautés marginalisées).", "Le Kenya s'est abstenu lors du vote de la DNUDPA en 2007 (A/61/PV.107).", "Loi sur les terres communautaires (n° 27 de 2016, sanction du 31 août 2016, entrée en vigueur le 21 septembre 2016) : texte lu sur une copie hébergée par le comté de Laikipia, non sur le site Kenya Law ; existence aussi attestée par Minority Rights Group.", "Population : chiffre du recensement de 2019 lu chez un auteur endorois (Cultural Survival), site du Bureau national de la statistique inaccessible ; la requête devant la Commission africaine donnait environ 60 000, la décision cite aussi « 20 000 » pasteurs nomades représentés.", "Nombre de villages : non trouvé.", "Nombre de lieux : sans objet, aucun site enregistré sous un régime propre.", "Aucune information trouvée sur un enregistrement de terres endorois au titre de la loi de 2016.", "Classement de la forêt de Mukutani (2017) : connu par une tribune de presse, avis légal non consulté.", "Aucune évolution juridique postérieure à 2024 trouvée (loi, décision de justice, accord) ; recherche limitée."]
 sources:
   - {titre: "Constitution du Kenya (2010) — Constitute Project", url: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
   - {titre: "Commission africaine — Communication 276/03, Endorois c. Kenya", url: "https://www.hlrn.org/img/documents/achpr4627603eng.pdf"}
@@ -65,7 +65,9 @@ sources:
   - {titre: "Comité des droits de l'homme — Observations finales sur le Kenya, CCPR/C/KEN/CO/3 (2012)", url: "https://docs.un.org/fr/CCPR/C/KEN/CO/3"}
   - {titre: "Rapporteur spécial — Mission au Kenya, A/HRC/4/32/Add.3 (2007)", url: "https://docs.un.org/en/A/HRC/4/32/Add.3"}
   - {titre: "Rapporteur spécial — Reconnaissance des peuples autochtones, A/HRC/60/29 (2025)", url: "https://docs.un.org/en/A/HRC/60/29"}
+  - {titre: "Community Land Act, 2016 (n° 27) — texte hébergé par le comté de Laikipia", url: "https://laikipia.org/wp-content/uploads/2023/11/CommunityLandAct_27of2016.pdf"}
   - {titre: "Minority Rights Group — Kenya", url: "https://minorityrights.org/country/kenya/"}
   - {titre: "UNESCO — Système des lacs du Kenya dans la vallée du Grand Rift", url: "https://whc.unesco.org/en/list/1060/"}
   - {titre: "Cultural Survival — Impacts of Climate Change Among the Endorois Peoples in Kenya (2022)", url: "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/impacts-climate-change-among-endorois-peoples-kenya"}
+  - {titre: "Pétition au Parlement du Kenya — Declaration of Mukutani Forest as a public forest (Mzalendo)", url: "https://mzalendo.com/legislative-trends/petitions/33/"}
   - {titre: "The Standard — Creation of Mukutani Forest undermines rights of Endorois (2025)", url: "https://www.standardmedia.co.ke/opinion/article/2001510285/creation-of-mukutani-forest-undermines-rights-of-endorois"}

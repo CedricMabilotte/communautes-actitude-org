@@ -35,7 +35,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "effective", note: "Selon le gouvernement de l'État cité par Luces del Siglo (janvier 2026), 409 municipalités ont tenu leur élection en 2025, 5 élections ont été invalidées par l'IEEPCO et 4 municipalités n'ont pas voté ; un ouvrage collectif publié par le Tribunal électoral fédéral (2021) relève qu'en 2010, dans 50 municipalités, l'élection n'a pas eu lieu ou a été annulée et un administrateur municipal a été nommé.", source: "https://lucesdelsiglo.com/2026/01/06/408-municipios-renuevan-autoridades-indigenas-oaxaca/"}
+effectivite: {valeur: "effective", note: "Selon le gouvernement de l'État cité par Luces del Siglo (janvier 2026), 409 municipalités ont tenu leur élection par systèmes normatifs en 2025, dont 5 élections jugées non valides par l'IEEPCO (à répéter), et 4 municipalités n'ont pas organisé d'élection (le titre de l'article dit 408) ; un ouvrage collectif publié par le Tribunal électoral fédéral (2021) relève qu'en 2010, dans 50 municipalités, l'élection n'a pas eu lieu ou a été annulée et un administrateur municipal a été nommé.", source: "https://lucesdelsiglo.com/2026/01/06/408-municipios-renuevan-autoridades-indigenas-oaxaca/"}
 chronologie:
   - {annee: 1990, evenement: "La Constitution d'Oaxaca reconnaît les traditions et pratiques démocratiques des communautés."}
   - {annee: 1995, evenement: "Le Congrès d'Oaxaca approuve la réforme du code électoral (CIPPEO) qui encadre l'élection des conseils municipaux selon les usages et coutumes (30 août)."}

@@ -8,7 +8,7 @@ coord: [32.0, -6.5]
 type: "communaute_locale"
 base: "territoriale"
 types_secondaires: ["peuple_tribal"]
-population: {valeur: 4725000, annee: 2024, perimetre: "membres recensés (2,625 millions d'hommes et 2,1 millions de femmes) dans 76 % des collectivités, recensement en cours ; total partiel", source: "https://medias24.com/2024/01/30/terres-soulaliyates-76-des-communautes-recensees/"}
+population: {valeur: 4725000, annee: 2024, perimetre: "membres recensés (2,625 millions d'hommes et 2,1 millions de femmes) dans 76 % des collectivités, recensement en cours à fin janvier 2024 (bilan postérieur non trouvé) ; total partiel", source: "https://medias24.com/2024/01/30/terres-soulaliyates-76-des-communautes-recensees/"}
 lieux: {valeur: 4908, unite: "collectivités soulaliyates", annee: 2024, perimetre: "collectivités propriétaires de terres collectives, selon le ministre de l'Intérieur devant la Chambre des représentants le 29 janvier 2024 (la source écrit « communes soulaliyates »)", source: "https://medias24.com/2024/01/30/terres-soulaliyates-76-des-communautes-recensees/"}
 surface_km2: {valeur: 156000, annee: 2024, perimetre: "environ 15,6 millions d'hectares de terres collectives (agriculture, forêt, parcours)", source: "https://medias24.com/2024/01/30/terres-soulaliyates-76-des-communautes-recensees/"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
@@ -37,7 +37,7 @@ effectivite: {valeur: "partielle", note: "Une enquête de terrain menée de déc
 chronologie:
   - {annee: 1919, evenement: "Dahir du 27 avril organisant la tutelle administrative des collectivités ethniques, abrogé en 2019."}
   - {annee: 2019, evenement: "Dahir du 9 août promulguant la loi n° 62-17 et la loi n° 63-17 sur la délimitation administrative des terres collectives."}
-  - {annee: 2022, evenement: "La Cour de cassation juge contraire à l'égalité entre les sexes la coutume qui prive les filles de la jouissance des terres collectives."}
+  - {annee: 2022, evenement: "La Cour de cassation juge contraire à l'égalité entre les sexes la coutume qui prive les filles de la jouissance des terres collectives (avis rendu en mars 2022, publié par Legal Agenda le 14 février 2023 et rapporté par Yabiladi le 16 février 2023)."}
   - {annee: 2023, evenement: "Traduction officielle française de la loi n° 62-17 au Bulletin officiel n° 7258 du 21 décembre."}
   - {annee: 2024, evenement: "Bilan du ministre de l'Intérieur devant la Chambre des représentants : 4 908 collectivités, 76 % recensées, 15,6 millions d'hectares."}
   - {annee: 2025, evenement: "Circulaire du ministre de l'Intérieur interdisant aux services communaux de légaliser les signatures de contrats portant sur des terres collectives occupées sans droit ; plus de 138 000 hectares occupés recensés."}

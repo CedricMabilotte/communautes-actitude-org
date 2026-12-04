@@ -30,10 +30,10 @@ droits:
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
-  representation: {valeur: "partiel", note: "Le décret fédéral 8.750 de 2016 (art. 4, § 2, IX) réserve un siège aux faxinalenses (un titulaire et deux suppléants élus sur appel public) au Conseil national des peuples et communautés traditionnels, organe consultatif.", source: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8750.htm"}
+  representation: {valeur: "partiel", note: "Le décret fédéral 8.750 de 2016 (art. 4, § 2, IX) réserve un siège aux faxinalenses (un titulaire et deux suppléants élus sur appel public) au Conseil national des peuples et communautés traditionnels, organe consultatif ; le décret, modifié en 2023 (décret 11.481), figure toujours parmi les textes en vigueur sur le portail de la Chambre des députés, qui ne signale aucune modification de ce paragraphe.", source: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/decreto/d8750.htm"}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Hauresko, Correia et Gomes (2017) décrivent la vente de terres, l'appropriation illégale (grilagem) et l'absence d'appui de l'État ; ils relèvent que le faxinal d'Anta Gorda (Prudentópolis), réglementé comme ARESUR en 1997, dispose ainsi d'« un instrument de plus » pour défendre son mode de vie.", source: "https://revista.fct.unesp.br/index.php/pegada/article/download/4728/3726"}
+effectivite: {valeur: "partielle", note: "En 2017, Hauresko, Correia et Gomes décrivent la vente de terres, l'appropriation illégale (grilagem) et l'absence d'appui de l'État ; ils relèvent que le faxinal d'Anta Gorda (Prudentópolis), réglementé comme ARESUR en 1997, dispose ainsi d'« un instrument de plus » pour défendre son mode de vie ; la situation depuis 2017 n'a pas été établie.", source: "https://revista.fct.unesp.br/index.php/pegada/article/download/4728/3726"}
 chronologie:
   - {annee: 1997, evenement: "Décret de l'État n° 3.446 du 14 août : création des ARESUR et inscription possible des faxinais au registre des unités de conservation (CEUC)."}
   - {annee: 1997, evenement: "Résolution n° 72 du secrétariat d'État à l'Environnement : le faxinal d'Anta Gorda (612 ha, dont 252 ha de criadouro comunitário) devient ARESUR."}

@@ -1,6 +1,6 @@
 uid: "basques-euskadi"
 nom: "Basques d'Euskadi"
-endonyme: "Euskal Herria / Euskaldunak"
+endonyme: "Euskadi (Euskal Herria dans l'art. 1 du Statut de 1979)"
 territoire: "Communauté autonome du Pays basque (Álava, Biscaye, Guipuscoa)"
 etats: ["Espagne"]
 region: "europe"
@@ -32,7 +32,7 @@ droits:
   representation: {valeur: "reconnu", note: "Le Parlement basque désigne les sénateurs qui représentent le Pays basque, Statut, art. 28 a ; la Constitution réserve à chaque communauté autonome un sénateur et un de plus par million d'habitants, désignés par son assemblée législative, art. 69.5.", source: "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"}
   statut_personnel: {valeur: "partiel", note: "La condition politique de Basque est attribuée aux personnes ayant leur domicile administratif dans une commune de la Communauté ; les résidents à l'étranger dont c'était le dernier domicile, et leurs descendants, ont sur demande les mêmes droits politiques s'ils conservent la nationalité espagnole, Statut, art. 7.", source: "https://www.boe.es/buscar/act.php?id=BOE-A-1979-30177"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "effective", note: "Le Comité d'experts indépendants de la Charte constate en 2024 un système de protection des langues régionales développé en Espagne, avec des lacunes dans la justice, l'administration de l'État et les services publics. Les juridictions de l'État encadrent l'usage de l'euskera : le Tribunal constitutionnel a annulé en 2023 l'article 6.2 de la loi 2/2016 sur les institutions locales d'Euskadi, et le Tribunal suprême a confirmé en 2025 l'annulation d'articles du décret 179/2019 qui donnaient priorité à l'euskera dans les institutions locales.", source: "https://www.coe.int/en/web/european-charter-regional-or-minority-languages/-/spain-s-system-to-protect-regional-and-minority-languages-is-well-developed-but-gaps-persist-in-justice-healthcare-and-public-administration-1"}
+effectivite: {valeur: "effective", note: "Le Comité d'experts indépendants de la Charte constate en 2024 un système de protection des langues régionales développé en Espagne, avec des lacunes dans la justice, l'administration de l'État et les services publics. Les juridictions de l'État encadrent l'usage de l'euskera : le Tribunal constitutionnel a annulé en 2023 l'article 6.2 de la loi 2/2016 sur les institutions locales d'Euskadi (elDiario.es, 6 juillet 2023, dans les sources), et le Tribunal suprême a confirmé en 2025 l'annulation d'articles du décret 179/2019 qui donnaient priorité à l'euskera dans les institutions locales (Orain, 16 juillet 2025, dans les sources) ; le rapport de 2024 du Conseil de l'Europe ne couvre pas ces décisions.", source: "https://www.coe.int/en/web/european-charter-regional-or-minority-languages/-/spain-s-system-to-protect-regional-and-minority-languages-is-well-developed-but-gaps-persist-in-justice-healthcare-and-public-administration-1"}
 chronologie:
   - {annee: 1979, evenement: "Loi organique 3/1979 portant Statut d'autonomie du Pays basque (18 décembre)."}
   - {annee: 1980, evenement: "Entrée en vigueur du Statut (11 janvier)."}

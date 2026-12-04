@@ -8,7 +8,7 @@ coord: [-23.0, -58.0]
 type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 140206, annee: 2022, perimetre: "population autochtone recensée au Paraguay (19 peuples), d'après le IVe recensement national des peuples autochtones", source: "https://iwgia.org/en/paraguay.html"}
+population: {valeur: 140206, annee: 2022, perimetre: "population autochtone recensée au Paraguay (19 peuples), d'après IWGIA, qui cite le IVe recensement national des peuples autochtones (2022) ; la somme des 19 peuples dans le dépliant de l'INE donne 136 302 personnes, écart non élucidé", source: "https://iwgia.org/en/paraguay.html"}
 lieux: {valeur: 557, unite: "communautés autochtones recensées, dont 494 dotées de la personnalité juridique", annee: 2022, source: "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/259/Web_Triptico%20censo%20indigena%20comunitario%20castellano.pdf"}
 surface_km2: {valeur: null, annee: null, perimetre: "surface des terres communautaires titrées ; non trouvée dans une source officielle ouverte", source: ""}
 villages: {valeur: 791, annee: 2022, perimetre: "557 communautés et 234 « aldeas o barrios » (hameaux ou quartiers) recensés, deux quartiers sans recensement communautaire compris", source: "https://www.ine.gov.py/Publicaciones/Biblioteca/documento/259/Web_Triptico%20censo%20indigena%20comunitario%20castellano.pdf"}
@@ -39,7 +39,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "partiel", note: "Les membres des peuples autochtones sont exemptés des services sociaux, civils ou militaires et des charges publiques fixées par la loi (Constitution, art. 67).", source: "https://www.constituteproject.org/constitution/Paraguay_2011?lang=es"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "En 2015, la Rapporteuse spéciale de l'ONU constate que le cadre constitutionnel ne s'est pas traduit en mesures effectives et relève un manquement généralisé au devoir de consulter. Selon le recensement de l'INE de 2022, 90 des 557 communautés recensées n'ont pas de terre propre et 61 des 467 qui en ont une n'ont pas de titre.", source: "https://documents.un.org/api/symbol/access?s=A/HRC/30/41/Add.1&l=es&t=pdf"}
+effectivite: {valeur: "partielle", note: "En 2015, la Rapporteuse spéciale de l'ONU constate que le cadre constitutionnel ne s'est pas traduit en mesures effectives et relève un manquement généralisé au devoir de consulter. Selon le recensement de l'INE de 2022, 90 des 557 communautés recensées n'ont pas de terre propre et 61 des 467 qui en ont une n'ont pas de titre (INE, IVe recensement des peuples autochtones, recensement communautaire 2022, dépliant).", source: "https://documents.un.org/api/symbol/access?s=A/HRC/30/41/Add.1&l=es&t=pdf"}
 chronologie:
   - {annee: 1981, evenement: "Loi 904/81, statut des communautés autochtones ; création de l'INDI."}
   - {annee: 1992, evenement: "Constitution : chapitre V sur les peuples autochtones (art. 62 à 67)."}
@@ -52,7 +52,7 @@ chronologie:
   - {annee: 2022, evenement: "IVe recensement des peuples autochtones : 557 communautés, 234 hameaux ou quartiers."}
 fiabilite:
   verifie: ["Texte des art. 63, 64, 66, 67, 77 et 140 de la Constitution (Constitute Project).", "Art. 5, 6, 7, 12, 14, 17 et 20 de la loi 904/81 (FAOLEX).", "Nombre de communautés, de hameaux ou quartiers, de communautés dotées de la personnalité juridique et de titres (INE, recensement communautaire 2022).", "Date de ratification de la Convention 169 (Collection des traités de l'ONU) et vote de la DNUDPA (Bibliothèque numérique de l'ONU).", "Dates et objet des trois arrêts de la Cour interaméricaine."]
-  non_confirme: ["Le total de 140 206 personnes vient d'IWGIA ; la somme des 19 peuples dans le dépliant de l'INE donne 136 302 personnes (périmètre différent non élucidé).", "Décret 1039/2018 (protocole de consultation et de consentement) et loi 3231/2007 (direction générale de l'éducation scolaire autochtone) : textes non ouverts, non utilisés dans la grille.", "Surface totale des terres communautaires titrées ; aucune liste officielle ouverte des communautés et de leurs titres."]
+  non_confirme: ["Le total de 140 206 personnes vient d'IWGIA ; la somme des 19 peuples dans le dépliant de l'INE donne 136 302 personnes (périmètre différent non élucidé).", "Décret 1039/2018 (protocole de consultation et de consentement) et loi 3231/2007 (direction générale de l'éducation scolaire autochtone) : textes non ouverts, non utilisés dans la grille.", "Texte du code de procédure pénale (loi 1286/98, art. 26) lu sur la copie publiée par Pensamiento Penal, non sur le texte officiel ; surface totale des terres communautaires titrées ; aucune liste officielle ouverte des communautés et de leurs titres."]
 sources:
   - {titre: "Constitution de la République du Paraguay (1992, rév. 2011) — Constitute Project", url: "https://www.constituteproject.org/constitution/Paraguay_2011?lang=es"}
   - {titre: "Loi 904/81, Estatuto de las Comunidades Indígenas — FAOLEX", url: "https://faolex.fao.org/docs/pdf/par46743.pdf"}

@@ -9,7 +9,7 @@ type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: ["communaute_locale"]
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 391, unite: "communautés autochtones inscrites au registre de l'État, réparties dans 24 municipalités", annee: 2015, source: "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/Actualizaci%C3%B3n_del_Registro_de_Comunidades_Ind%C3%ADgenas.pdf"}
+lieux: {valeur: 391, unite: "communautés autochtones inscrites au registre de l'État, réparties dans 24 municipalités selon le registre (22 noms de municipalités distincts lus dans son tableau)", annee: 2015, source: "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/Actualizaci%C3%B3n_del_Registro_de_Comunidades_Ind%C3%ADgenas.pdf"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: 974, annee: 2015, perimetre: "quartiers, annexes et hameaux (barrios, anexos, parajes) rattachés aux 391 communautés inscrites, sans compter le chef-lieu de chaque communauté", source: "https://d3dac9gdq8t83x.cloudfront.net/media/archivos/Actualizaci%C3%B3n_del_Registro_de_Comunidades_Ind%C3%ADgenas.pdf"}
 resume: >-

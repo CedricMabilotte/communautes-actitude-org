@@ -18,7 +18,7 @@ reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
   - {instrument: "Lord Howe Island Act 1953 (loi de Nouvelle-Galles du Sud n° 39 de 1953), modifié notamment en 1968, 1981-1982 et 2004", nature: "loi", annee: 1953, source: "https://www.lhib.nsw.gov.au/sites/default/files/2022-08/Information%2520Sheet%25201%2520-%2520History%2520of%2520the%2520Lord%2520Howe%2520Island%2520Act%25201953%5B1%5D.pdf"}
-  - {instrument: "Lord Howe Island Regulation 2014 (règlement d'application : élection des membres du Board, transfert et sous-location des baux perpétuels, loyers maximaux)", nature: "loi", annee: 2014, source: "https://www.lhib.nsw.gov.au/sites/default/files/2022-08/Information%2520Sheet%25201%2520-%2520History%2520of%2520the%2520Lord%2520Howe%2520Island%2520Act%25201953%5B1%5D.pdf"}
+  - {instrument: "Lord Howe Island Regulation 2014 (règlement d'application : élection des membres du Board, transfert et sous-location des baux perpétuels, loyers maximaux)", nature: "loi", annee: 2014, source: "https://legislation.nsw.gov.au/view/whole/html/inforce/2019-12-05/sl-2014-0497"}
 droits:
   autogouvernement: {valeur: "partiel", note: "Le Lord Howe Island Board compte 7 membres : 4 Islanders élus par les résidents et 3 membres nommés par le ministre (Lord Howe Island Act 1953, modifié en 2004) ; le Board est chargé de la garde, du contrôle et de la gestion de l'île, de ses affaires et de son commerce, et reste soumis en tout (hors rapports et recommandations) à la direction et au contrôle du ministre de l'Environnement de Nouvelle-Galles du Sud.", source: "https://www.lhib.nsw.gov.au/about"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}

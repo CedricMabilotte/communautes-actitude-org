@@ -32,7 +32,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "partiel", note: "Qualité de membre acquise de plein droit par les bourgeois ayants droit lors de la constitution, puis sur demande par filiation directe, adoption, mariage ou partenariat enregistré avec un membre ; elle est réservée aux citoyens liechtensteinois (Landesbürger) et se perd avec la citoyenneté (BüGG 1996, art. 3 et 4). Elle ne se confond pas avec le droit de cité communal : les étrangers naturalisés n'en sont pas membres de plein droit et ne peuvent être admis que si les statuts le prévoient (rapport de consultation du gouvernement, 25 mars 2025).", source: "https://www.gesetze.li/konso/pdf/1996.077"}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Cinq communes sur onze ont une coopérative selon l'Historisches Lexikon (état 2011) ; la loi prévoit que, sans règlement avant le 13 juin 2004, les biens deviennent patrimoine communal sans droit de jouissance (BüGG 1996, art. 30). À Mauren, la coopérative a été fondée le 22 juin 2004 après un vote partagé en 2001 et une décision de la commission de règlement de juillet 2003 ; selon le règlement de 2004, la commune y assure l'essentiel des tâches d'administration (site de la coopérative).", source: "https://historisches-lexikon.li/B%C3%BCrgergenossenschaft"}
+effectivite: {valeur: "partielle", note: "Cinq communes sur onze ont une coopérative selon l'Historisches Lexikon (état 2011) ; la loi prévoit que, sans règlement avant le 13 juin 2004, les biens deviennent patrimoine communal sans droit de jouissance (BüGG 1996, art. 30). À Mauren, la coopérative a été fondée le 22 juin 2004 après un vote partagé en 2001 (bourgeois favorables, résidents opposés) et une décision de la commission de règlement de juillet 2003 ; selon le règlement de 2004, la commune y assure l'essentiel des tâches d'administration (site de la coopérative).", source: "https://historisches-lexikon.li/B%C3%BCrgergenossenschaft"}
 chronologie:
   - {annee: 1849, evenement: "Première tentative de séparer les ayants droit au bien des bourgeois de la commune politique, sans suite."}
   - {annee: 1926, evenement: "Deuxième tentative, sans suite."}
@@ -45,7 +45,7 @@ chronologie:
   - {annee: 2025, evenement: "Rapport de consultation du gouvernement du 25 mars 2025 : la réforme du droit de cité communal n'a pas d'effet direct sur la qualité de membre des coopératives."}
 fiabilite:
   verifie:
-    - "Texte de la loi sur les coopératives bourgeoises, version consolidée au 1er septembre 2011 (gesetze.li), art. 1 à 32."
+    - "Texte de la loi sur les coopératives bourgeoises, version consolidée au 1er septembre 2011 (gesetze.li), art. 1 à 32 ; aucune modification postérieure à 2011 n'y est indiquée (vérifié en décembre 2026)."
     - "Renvoi de la loi sur les communes aux dispositions spéciales sur les coopératives bourgeoises (GemG 1996, art. 1 al. 3)."
     - "Liste des coopératives constituées (Balzers, Triesen, Eschen, Mauren jusqu'en 2004 ; Vaduz en 2010) : Historisches Lexikon, article de B. Marquardt, état 2011."
     - "Historique de la coopérative de Mauren, date de fondation (22 juin 2004) et prise en charge de l'administration par la commune : site de la coopérative."

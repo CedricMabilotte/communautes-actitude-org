@@ -36,7 +36,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Selon une étude du CIRAD, de l'IRD et de l'INRAN sur le marché rural de Ñinpelima (créé en 1993, commune de Torodi), les contrôles forestiers y étaient rares, le dépassement du quota était négocié entre SLG et services forestiers et la coupe de bois vert était tolérée ; le bois mort a disparu depuis 2004. La stratégie nationale pour la biodiversité de 2009 indique que le système contrôlé des zones aménagées ne fournit que 30 % du bois-énergie.", source: "https://hal.science/hal-00521897/document"}
+effectivite: {valeur: "partielle", note: "Selon une étude du CIRAD, de l'IRD et de l'INRAN présentée en 2010, portant sur un seul marché rural, celui de Ñinpelima (créé en 1993, commune de Torodi), les contrôles forestiers y étaient rares, le dépassement du quota était négocié entre SLG et services forestiers et la coupe de bois vert était tolérée ; le bois mort a disparu depuis 2004. La stratégie nationale pour la biodiversité de 2009 indique que le système contrôlé des zones aménagées ne fournit que 30 % du bois-énergie.", source: "https://hal.science/hal-00521897/document"}
 chronologie:
   - {annee: 1989, evenement: "Début de la réforme de l'exploitation commerciale du bois-énergie dans le cadre de la Stratégie énergie domestique (projet Énergie II)."}
   - {annee: 1992, evenement: "Ordonnance 92-037 et décret 92-279 du 21 août : création des marchés ruraux et des structures locales de gestion, partage de la taxe sur le transport du bois."}

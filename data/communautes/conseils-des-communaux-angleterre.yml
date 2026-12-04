@@ -9,7 +9,7 @@ type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 2, unite: "conseils des communaux établis par ordonnance (Brendon Commons, Bodmin Moor)", annee: 2026, source: "https://www.legislation.gov.uk/uksi?title=Commons%20Council%20Establishment"}
+lieux: {valeur: 2, unite: "conseils des communaux établis par ordonnance (Brendon Commons, S.I. 2013/2959 ; Bodmin Moor, S.I. 2015/1515), deux résultats de la recherche par titre sur legislation.gov.uk", annee: 2026, source: "https://www.legislation.gov.uk/uksi?title=Commons%20Council%20Establishment"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-

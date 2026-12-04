@@ -20,11 +20,11 @@ reconnaissance_onu:
   - {mecanisme: "organe_traite", detail: "Observations finales du CERD (CERD/C/THA/CO/4-8), § 23 à 25 : groupes ethniques et ethno-religieux des provinces frontalières du Sud, dont les Thaïlandais malais", annee: 2022, source: "https://docs.un.org/en/CERD/C/THA/CO/4-8"}
 base_nationale:
   - {instrument: "Loi sur l'application du droit islamique dans les provinces de Pattani, Narathiwat, Yala et Satun, B.E. 2489", nature: "loi", annee: 1946, source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
-  - {instrument: "Loi sur l'administration des organisations religieuses islamiques, B.E. 2540", nature: "loi", annee: 1997, source: "https://docs.un.org/en/CERD/C/THA/1-3"}
+  - {instrument: "Loi sur l'administration des organisations religieuses islamiques, B.E. 2540", nature: "loi", annee: 1997, source: "https://report.dopa.go.th/laws/document/2/247.pdf"}
 droits:
   autogouvernement: {valeur: "partiel", note: "Loi de 1997 sur l'administration des organisations islamiques (B.E. 2540) : dans chaque province comptant au moins trois mosquées enregistrées, un comité islamique de province de 9 à 13 membres est choisi par les imams de la province (art. 23) ; doté de la personnalité morale (art. 29), il supervise les comités des mosquées, certifie les mariages et divorces selon le droit islamique et concilie sur demande les litiges familiaux et successoraux (art. 26) ; la loi vaut pour tout le pays et le ministère de l'Intérieur publie la composition des comités.", source: "https://report.dopa.go.th/laws/document/2/247.pdf"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
-  justice_propre: {valeur: "partiel", note: "Un juge musulman (Dato' Yutitham) siège avec les juges civils des tribunaux de première instance des quatre provinces pour les affaires de famille et de succession entre musulmans ; sa décision sur le droit islamique est sans appel, loi de 1946. Les faits sont établis par les juges civils selon la procédure civile.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
+  justice_propre: {valeur: "partiel", note: "Un juge musulman (Dato' Yutitham) siège avec les juges civils des tribunaux de première instance des quatre provinces pour les affaires de famille et de succession entre musulmans ; sa décision sur le droit islamique est sans appel, loi de 1946 (d'après l'article de la revue Ahkam, 2023 ; texte de la loi non consulté). Les faits sont établis par les juges civils selon la procédure civile.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
@@ -34,7 +34,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "partiel", note: "Le droit islamique de la famille et des successions s'applique entre musulmans dans les provinces de Pattani, Narathiwat, Yala et Satun, loi de 1946 ; hors de ces matières, le Code civil et commercial s'applique.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Les juges musulmans siègent dans les tribunaux des quatre provinces, avec des pouvoirs limités par rapport aux juges civils ; l'essentiel des litiges familiaux est réglé par médiation au conseil islamique provincial, dont les décisions ne lient pas les parties (Pattani : 910 affaires résolues en 2019). Le CERD relève en 2022 l'état d'urgence en vigueur depuis 2005 et des discriminations envers les groupes ethno-religieux de la région.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
+effectivite: {valeur: "partielle", note: "Les juges musulmans siègent dans les tribunaux des quatre provinces, avec des pouvoirs limités par rapport aux juges civils ; l'essentiel des litiges familiaux est réglé par médiation au conseil islamique provincial, dont les décisions ne lient pas les parties (Pattani : 910 affaires résolues en 2019). Le CERD relève en 2022 un état d'urgence déclaré en 2005 et prorogé depuis, levé dans certains districts, et des discriminations envers les groupes ethno-religieux de la région.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
 chronologie:
   - {annee: 1946, evenement: "Loi sur l'application du droit islamique dans les provinces de Pattani, Narathiwat, Yala et Satun ; création des postes de juges musulmans."}
   - {annee: 1997, evenement: "Loi sur l'administration des organisations religieuses islamiques, qui encadre les conseils islamiques provinciaux."}
@@ -51,4 +51,5 @@ sources:
   - {titre: "CERD, observations finales sur la Thaïlande, CERD/C/THA/CO/4-8 (2022)", url: "https://docs.un.org/en/CERD/C/THA/CO/4-8"}
   - {titre: "Thaïlande, rapports périodiques 1 à 3 au CERD, CERD/C/THA/1-3 (2011)", url: "https://docs.un.org/en/CERD/C/THA/1-3"}
   - {titre: "Thaïlande, rapports périodiques 4 à 8 au CERD, CERD/C/THA/4-8 (2019)", url: "https://docs.un.org/en/CERD/C/THA/4-8"}
+  - {titre: "Administration of Islamic Organisations Act, B.E. 2540 (1997) — traduction non officielle, Département de l'administration provinciale", url: "https://report.dopa.go.th/laws/document/2/247.pdf"}
   - {titre: "Minority Rights Group, Patani Malay Muslims in Thailand", url: "https://minorityrights.org/communities/malay-muslims/"}

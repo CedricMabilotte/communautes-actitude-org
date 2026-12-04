@@ -35,7 +35,7 @@ droits:
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
 effectivite: {valeur: "partielle", note: "Selon l'encyclopédie Wikipédia en espagnol, qui reprend les relevés de l'Institut de statistique de Navarre, 89 concejos sont supprimés fin 1990 en application de la loi forale 6/1990 et 9 en 1991 ; leur nombre passe de 388 en 1991 à 345 au 1er janvier 2024. Le préambule de la loi forale 4/2019 crée une gestion partagée avec la commune pour les concejos dont les moyens ne permettent pas d'assurer seuls les tâches minimales, et ajoute comme cause d'extinction l'absence de candidats à deux élections successives.", source: "https://es.wikipedia.org/wiki/Concejo_(Navarra)"}
 chronologie:
-  - {annee: 882, evenement: "Selon la Communauté des Bardenas Reales, le roi Sancho García accorde à la vallée de Roncal ses droits de cojouissance sur les Bardenas."}
+  - {annee: 882, evenement: "Selon la tradition rapportée par la Communauté des Bardenas Reales (sans source historique datée lue), le roi Sancho García accorde à la vallée de Roncal ses droits de cojouissance sur les Bardenas."}
   - {annee: 1841, evenement: "Ley Paccionada (loi pactée) du 16 août, base des compétences de la Navarre en matière d'administration locale."}
   - {annee: 1982, evenement: "La LORAFNA attribue à la Navarre l'administration locale et le contrôle des communes, concejos et entités locales, art. 46."}
   - {annee: 1990, evenement: "Loi forale 6/1990 du 2 juillet, de l'administration locale de Navarre, en vigueur le 1er octobre."}

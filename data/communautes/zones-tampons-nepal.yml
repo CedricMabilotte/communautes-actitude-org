@@ -8,7 +8,7 @@ coord: [28.2, 84.0]
 type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
-population: {valeur: 1200000, annee: 2026, perimetre: "habitants des zones tampons (chiffre cité par Mongabay)", source: "https://news.mongabay.com/2026/03/in-nepal-calls-for-reform-grow-louder-in-buffer-zones/"}
+population: {valeur: 700000, annee: 2012, perimetre: "personnes associées aux 12 zones tampons déclarées en 2012 (« around 700,000 local people », Acharya et Dhakal 2012, repris par la stratégie nationale pour la biodiversité 2014-2020) ; Mongabay (mars 2026) cite 1,2 million d'habitants sans source officielle", source: "https://www.cbd.int/doc/world/np/np-nbsap-v2-en.pdf"}
 lieux: {valeur: 13, unite: "zones tampons déclarées", annee: 2020, source: "https://giwmscdnone.gov.np/media/pages/files/Final%20Report_GIS%20Database_v4olikj.pdf"}
 surface_km2: {valeur: 5687.78, annee: 2020, perimetre: "superficie totale des 13 zones tampons selon le Journal officiel du Népal (Nepal Gazette), compilée par le Département des parcs nationaux", source: "https://giwmscdnone.gov.np/media/pages/files/Final%20Report_GIS%20Database_v4olikj.pdf"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}

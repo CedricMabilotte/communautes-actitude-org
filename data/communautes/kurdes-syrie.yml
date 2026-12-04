@@ -17,7 +17,7 @@ resume: >-
   autorise son enseignement dans les écoles publiques et privées des zones où les Kurdes forment une part notable de la population, comme matière optionnelle ou dans le cadre d'activités culturelles et éducatives, accorde la nationalité syrienne
   aux personnes d'origine kurde privées de nationalité depuis le recensement de Hassaké de 1962 et fait de Norouz (21 mars) un jour férié.
   Une décision du ministre de l'Éducation du 27 août 2026 organise cet enseignement. L'Administration autonome du Nord et de l'Est de la Syrie, qui n'avait pas de base
-  dans le droit de l'État, est en cours d'intégration dans les institutions de l'État en application de l'accord du 29 janvier 2026 ; la dissolution des Forces démocratiques syriennes a été annoncée le 25 août 2026.
+  dans le droit de l'État, était en cours d'intégration dans les institutions de l'État fin août 2026, en application de l'accord du 29 janvier 2026 ; la dissolution des Forces démocratiques syriennes a été annoncée le 25 août 2026 (situation postérieure à septembre 2026 non vérifiée).
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
@@ -30,13 +30,13 @@ droits:
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
-  langue: {valeur: "partiel", note: "Décret n° 13 de 2026 : le kurde est reconnu « langue nationale » (le décret ne le déclare pas langue officielle) et peut être enseigné dans les écoles publiques et privées des zones où les Kurdes forment une part notable de la population, comme matière optionnelle ou dans le cadre d'activités culturelles et éducatives.", source: "https://sana.sy/en/politics/2290934/"}
+  langue: {valeur: "partiel", note: "Décret n° 13 de 2026 : le kurde est reconnu « langue nationale » (le décret ne le déclare pas langue officielle) et peut être enseigné dans les écoles publiques et privées des zones où les Kurdes forment une part notable de la population, comme matière optionnelle (« elective subject » dans le compte rendu de SANA) ou dans le cadre d'activités culturelles et éducatives ; le décret ne précise pas si l'enseignement est obligatoire pour les établissements de ces zones ni facultatif pour les élèves, et la décision du ministre du 27 août 2026 en fixe l'organisation (voir éducation).", source: "https://sana.sy/en/politics/2290934/"}
   education: {valeur: "partiel", note: "Décision du ministre de l'Éducation du 27 août 2026 : trois séances de kurde et une séance d'activités par semaine à tous les niveaux dans les écoles publiques et privées des zones concernées ; la première année, les élèves peuvent suivre les sciences sociales, l'histoire, la géographie et la philosophie en arabe ou en kurde ; programmes préparés par le Centre national de développement des programmes scolaires.", source: "https://english.enabbaladi.net/archives/2026/08/syria-allows-kurdish-classes-in-public-private-schools/"}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "non_etablie", note: "Fin septembre 2026, Enab Baladi décrit la préparation des programmes de kurde et le recrutement des enseignants par examens écrit et oral, sans indiquer que les cours ont commencé à la rentrée 2026-2027.", source: "https://english.enabbaladi.net/archives/2026/09/education-in-syria-challenges-beyond-school-doors/"}
+effectivite: {valeur: "non_etablie", note: "Fin septembre 2026, Enab Baladi décrit la préparation des programmes de kurde et le recrutement des enseignants par examens écrit et oral, sans indiquer que les cours ont commencé à la rentrée 2026-2027 ; aucune source postérieure à fin septembre 2026 n'a pu être ouverte.", source: "https://english.enabbaladi.net/archives/2026/09/education-in-syria-challenges-beyond-school-doors/"}
 chronologie:
   - {annee: 1962, evenement: "Recensement exceptionnel du gouvernorat de Hassaké (5 octobre, décret n° 93) : environ 120 000 Kurdes perdent la nationalité syrienne et sont inscrits comme « ajanib » (étrangers). Une partie de leurs descendants, absents des registres d'état civil, forme ensuite la catégorie des « maktoumin » (non enregistrés), sans papiers d'identité."}
   - {annee: 2011, evenement: "Le décret n° 49 ouvre la nationalité aux Kurdes inscrits comme « ajanib » à Hassaké ; environ 150 000 « maktoumin » en restent exclus."}

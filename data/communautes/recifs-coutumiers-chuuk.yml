@@ -9,7 +9,7 @@ type: "communaute_locale"
 types_secondaires: ["collectivite_autonome"]
 base: "territoriale"
 population: {valeur: 33885, annee: 2023, perimetre: "population de l'État de Chuuk au recensement de la population et de l'habitat de 2023", source: "https://stats.gov.fm/topics/social/population-statistics/"}
-lieux: {valeur: 39, unite: "municipalités", annee: 1989, source: "http://fsmlaw.org/chuuk/constitution/article13.htm"}
+lieux: {valeur: 39, unite: "municipalités (39 énumérées par le texte de 1989, art. XIII, s. 2 ; une source secondaire en compte 40, la législature pouvant admettre de nouvelles municipalités, s. 3)", annee: 1989, source: "http://fsmlaw.org/chuuk/constitution/article13.htm"}
 surface_km2: {valeur: 121.5, annee: null, perimetre: "superficie de l'État indiquée par la source, lagons non compris (le seul lagon du groupe central de Chuuk couvre 2 072 km² selon PacIOOS)", source: "https://en.wikipedia.org/wiki/Chuuk_State"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -34,7 +34,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "La Cour suprême de Chuuk applique l'article IV, s. 4 en restreignant sa portée : effet pour l'avenir seulement (Nimeisa v. Department of Public Works, 1993), exclusion des chenaux profonds, qui restent à l'État, et des estrans remblayés avant le 1er octobre 1989 (Sellem v. Maras, 1995). En 1994, sur 15 000 parcelles, 7 300 étaient déposées au bureau foncier et 4 300 avaient une propriété établie (F. X. Hezel, Micronesian Counselor no 16).", source: "http://fsmlaw.org/chuuk/constitution/article04.htm"}
+effectivite: {valeur: "partielle", note: "La Cour suprême de Chuuk applique l'article IV, s. 4 en restreignant sa portée : effet pour l'avenir seulement (Nimeisa v. Department of Public Works, 1993), exclusion des chenaux profonds, qui restent à l'État, et des estrans remblayés avant le 1er octobre 1989 (Sellem v. Maras, 1995). En 1994, sur 15 000 parcelles, 7 300 étaient déposées au bureau foncier et 4 300 avaient une propriété établie (F. X. Hezel, Micronesian Counselor no 16, octobre 1994) ; aucun état postérieur à 1995 n'a été trouvé. Les décisions de 1993 et 1995 sont citées d'après les annotations de l'article IV (FSM Legal Information System).", source: "http://fsmlaw.org/chuuk/constitution/article04.htm"}
 chronologie:
   - {annee: 1989, evenement: "Entrée en vigueur de la Constitution de l'État de Chuuk le 1er octobre (art. XV, s. 1)."}
   - {annee: 1990, evenement: "Fin de la tutelle de l'ONU pour les États fédérés de Micronésie (résolution 683 du Conseil de sécurité)."}

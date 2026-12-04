@@ -9,7 +9,7 @@ type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 2233, unite: "exploitations agricoles recensées gérées par un ente (comunanze, università, regole…) ou par une commune gérant des propriétés collectives", annee: 2010, source: "https://www.istat.it/wp-content/uploads/2024/02/1425-12_Vol_VI_Cens_Agricoltura_INT_CD_1_Trimboxes_ipp.pdf"}
+lieux: {valeur: 2233, unite: "exploitations agricoles recensées gérées par un ente (comunanze, università, regole…) ou par une commune gérant des propriétés collectives", perimetre: "chiffre de 2010 (6e recensement de l'agriculture) qui compte des exploitations et non des communautés ; l'Istat juge ces valeurs en partie surestimées (7e recensement, 2020), dont le chiffre correspondant n'a pas été relu", annee: 2010, source: "https://www.istat.it/wp-content/uploads/2024/02/1425-12_Vol_VI_Cens_Agricoltura_INT_CD_1_Trimboxes_ipp.pdf"}
 surface_km2: {valeur: 16688.5, annee: 2010, perimetre: "superficie totale de ces 2 233 exploitations (1 668 851,85 ha), 6e recensement général de l'agriculture, tableau 2.1 ; seules les terres à usage agricole ou forestier entrant dans le champ du recensement sont comptées", source: "https://www.istat.it/wp-content/uploads/2024/02/1425-12_Vol_VI_Cens_Agricoltura_INT_CD_1_Trimboxes_ipp.pdf"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -33,7 +33,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Une conférence tenue en juillet 2025 à Geraci Siculo (Sicile) relève que l'application de la loi n° 168 de 2017 se heurte au manque de connaissance juridique, à des difficultés de coordination et à un accès limité aux financements, et qu'une proposition de loi régionale en discussion vise à aligner le droit sicilien sur la loi nationale.", source: "https://www.iccaconsortium.org/2025/09/08/italy-recap-conference-collective-lands-biodiversity-territories-of-life/"}
+effectivite: {valeur: "partielle", note: "Une conférence tenue en juillet 2025 à Geraci Siculo (Sicile) relève que l'application de la loi n° 168 de 2017 se heurte au manque de connaissance juridique, à des difficultés de coordination et à un accès limité aux financements, et qu'une proposition de loi régionale en discussion (projet de loi n° 496 « Norme in materia di domini collettivi », examiné en commission en avril 2025 selon la note de lecture du service du budget de l'Assemblée régionale ; issue non trouvée à la date de vérification) vise à aligner le droit sicilien sur la loi nationale.", source: "https://www.iccaconsortium.org/2025/09/08/italy-recap-conference-collective-lands-biodiversity-territories-of-life/"}
 chronologie:
   - {annee: 1924, evenement: "Décret royal n° 751 du 22 mai sur la réorganisation des usi civici dans le Royaume."}
   - {annee: 1927, evenement: "Loi n° 1766 du 16 juin : constatation et liquidation des usi civici, terres des communes, universités et associations agraires ouvertes aux usages de tous les citoyens de la commune ou de la frazione (hameau rattaché à une commune) (art. 26), commissaires régionaux aux fonctions administratives et judiciaires (art. 27)."}
@@ -49,7 +49,7 @@ fiabilite:
     - "Chiffres du 6e recensement général de l'agriculture (Istat, 2010), tableaux 2.1 et 2.2, catégorie « Ente (comunanze, università, regole, ecc.) o Comune che gestisce proprietà collettive »."
   non_confirme:
     - "Nombre d'entités représentatives (regole, comunanze, partecipanze agrarie, università agrarie, ASBUC ou administrations séparées des biens d'usage civique) en activité : aucun registre national trouvé ; le chiffre de 2 233 compte des exploitations agricoles recensées, communes gestionnaires comprises, et non des communautés titulaires ; aucun tableau des sites n'est donc joint."
-    - "Surface totale grevée d'usi civici : le chiffre de l'Istat ne couvre que les terres entrant dans le champ du recensement agricole de 2010 ; aucune donnée nationale plus récente trouvée."
+    - "Surface totale grevée d'usi civici : le chiffre de l'Istat ne couvre que les terres entrant dans le champ du recensement agricole de 2010 ; le 7e recensement général de l'agriculture (2020) comporte une rilevazione séparée sur les propriétés collectives, déléguée aux Régions et complétée par une estimation statistique, dont les résultats chiffrés n'ont pas été relus ; l'Istat y juge les valeurs de 2010 en partie surestimées."
     - "Nombre d'habitants titulaires de droits : aucun chiffre trouvé."
     - "Acte qui a ajouté les alinéas 8-bis à 8-quater à l'article 3 et modifié l'article 2, alinéa 4, de la loi n° 168 de 2017 : non identifié sur une source ouverte."
     - "Inscription de domaines collectifs italiens au registre ICCA ou à la base WDPA : non vérifiée."
@@ -63,4 +63,6 @@ sources:
   - {titre: "Usi civici — Enciclopedia Treccani", url: "https://www.treccani.it/enciclopedia/usi-civici/"}
   - {titre: "The commons in Italy: valorizing them for the conservation of biodiversity — ICCA Consortium (2018)", url: "https://www.iccaconsortium.org/2018/12/13/the-commons-in-italy-valorizing-them-for-the-conservation-of-biodiversity/"}
   - {titre: "Italy: recap of the conference on collective lands, biodiversity and territories of life — ICCA Consortium (2025)", url: "https://www.iccaconsortium.org/2025/09/08/italy-recap-conference-collective-lands-biodiversity-territories-of-life/"}
+  - {titre: "Nota di lettura al ddl n. 496 (domini collettivi), Servizio Bilancio — Assemblea regionale siciliana (9 avril 2025)", url: "https://www.ars.sicilia.it/sites/default/files/downloads/2025-10/Documento%20n.%202_2025%20-%20Nota%20di%20lettura%20al%20ddl%20n.%20496%20%28domini%20collettivi%29.pdf"}
+  - {titre: "7° Censimento generale dell'Agricoltura : dalla progettazione alla raccolta dei dati (chap. 12, rilevazione delle proprietà collettive) — Istat", url: "https://www.istat.it/wp-content/uploads/2025/06/7%C2%B0-Censimento-generale-dellAgricoltura-Ebook.pdf"}
   - {titre: "Regole d'Ampezzo", url: "https://www.regole.it/"}

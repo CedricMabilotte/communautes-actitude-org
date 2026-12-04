@@ -13,7 +13,7 @@ lieux: {valeur: 19, unite: "municipalités (concelhos)", annee: 2026, source: "h
 surface_km2: {valeur: 2322, annee: 2026, perimetre: "superficie terrestre de la Région autonome", source: "https://srea.azores.gov.pt/area/territorio/"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
-  Archipel de l'Atlantique Nord, les Açores forment une Région autonome de la République portugaise en vertu des articles 6 et 225 à 234 de la Constitution de 1976. Le Statut politico-administratif (loi 39/80, révisée en 1987, 1998 et 2009) lui donne la personnalité juridique de droit public (statut de personne publique distincte de l'État) et institue une Assemblée législative élue, siégeant à Horta, et un Gouvernement régional. La Constitution fonde ce régime sur les « historiques aspirations autonomistes des populations insulaires » et précise qu'il n'affecte pas l'intégrité de la souveraineté de l'État. L'Union européenne reconnaît les Açores comme région ultrapériphérique (région de l'Union où les traités s'appliquent avec des adaptations).
+  Archipel de l'Atlantique Nord, les Açores forment une Région autonome de la République portugaise en vertu des articles 6 et 225 à 234 de la Constitution de 1976. Le Statut politico-administratif (loi 39/80, révisée en 1987, 1998 et 2009) lui donne la personnalité juridique de droit public (statut de personne publique distincte de l'État) et institue une Assemblée législative élue, siégeant à Horta, et un Gouvernement régional. La Constitution fonde ce régime sur les « aspirations autonomistes historiques des populations insulaires » et précise qu'il n'affecte pas l'intégrité de la souveraineté de l'État. L'Union européenne reconnaît les Açores comme région ultrapériphérique (région de l'Union où les traités s'appliquent avec des adaptations).
 reconnaissance_regionale:
   - {mecanisme: "union_europeenne", detail: "L'article 349 du Traité sur le fonctionnement de l'Union européenne nomme les Açores parmi les régions ultrapériphériques et permet au Conseil d'adopter des mesures spécifiques, notamment en matière douanière, commerciale et fiscale.", annee: 2009, source: "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:12016E349"}
 reconnaissance_onu: []
@@ -39,7 +39,8 @@ chronologie:
   - {annee: 1980, evenement: "Loi 39/80 du 5 août portant Statut politico-administratif de la Région autonome des Açores."}
   - {annee: 1987, evenement: "Loi 9/87 du 26 mars modifiant le Statut."}
   - {annee: 1998, evenement: "Loi 61/98 du 27 août modifiant le Statut."}
-  - {annee: 2009, evenement: "Loi 2/2009 du 12 janvier : troisième révision et renumérotation du Statut ; l'arrêt 403/2009 du Tribunal constitutionnel déclare plusieurs dispositions inconstitutionnelles avec force obligatoire générale. Entrée en vigueur de l'article 349 du TFUE, qui nomme les Açores parmi les régions ultrapériphériques."}
+  - {annee: 2009, evenement: "Loi 2/2009 du 12 janvier : troisième révision et renumérotation du Statut ; l'arrêt 403/2009 du Tribunal constitutionnel déclare plusieurs dispositions inconstitutionnelles avec force obligatoire générale."}
+  - {annee: 2009, evenement: "Entrée en vigueur de l'article 349 du TFUE (traité de Lisbonne, 1er décembre), qui nomme les Açores parmi les régions ultrapériphériques."}
   - {annee: 2024, evenement: "Élection de l'Assemblée législative régionale."}
   - {annee: 2026, evenement: "Loi organique 3/2026 du 10 septembre, dixième modification de la loi électorale de l'Assemblée législative."}
 fiabilite:

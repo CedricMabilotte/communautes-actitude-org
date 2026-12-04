@@ -9,7 +9,7 @@ type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 395, unite: "groupes de gestion forestière communautaire inscrits au registre du ministère de l'Économie verte et de l'Environnement avec le statut « Approved » (297) ou « Recognized » (98)", annee: 2026, source: "https://cfmg.mgee.gov.zm/api/cfmg"}
+lieux: {valeur: 395, unite: "groupes de gestion forestière communautaire inscrits au registre du ministère de l'Économie verte et de l'Environnement avec le statut « Approved » (297) ou « Recognized » (98), dont un doublon probable (Nzamane) ; le registre en ligne évolue : au 4 décembre 2026, il compte 453 lignes, dont 349 « Approved » et 96 « Recognized »", annee: 2026, source: "https://cfmg.mgee.gov.zm/api/cfmg"}
 surface_km2: {valeur: 96977, annee: 2026, perimetre: "somme des surfaces déclarées (champ SizeHa) des 387 groupes, sur 395, dont la surface figure au registre ; chevauchements éventuels non vérifiés", source: "https://cfmg.mgee.gov.zm/api/cfmg"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -32,7 +32,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Le registre du ministère inscrit 297 groupes au statut « Approved », dont des accords approuvés depuis 2018. Dans la province du Nord-Ouest, une évaluation publiée par la FAO et le programme ONU-REDD (2025) relève qu'au début de 2024 aucun des 127 groupes n'avait achevé la procédure en sept étapes, que 64 attendaient l'approbation de leur accord au-delà du délai légal de 60 jours, et que la plupart des groupes ont été lancés en vue de la finance carbone, les développeurs de projets carbone étant leur principale source d'appui financier et technique.", source: "https://www.fao.org/3/cd7952en/cd7952en.pdf"}
+effectivite: {valeur: "partielle", note: "Le registre du ministère inscrit 297 groupes au statut « Approved » (extraction de la fiche) ; le sens de ce statut n'est pas confirmé et il ne doit pas être assimilé à un accord de forêt communautaire approuvé. Dans la province du Nord-Ouest, une évaluation publiée par la FAO et le programme ONU-REDD (2025) relève qu'au début de 2024 aucun des 127 groupes n'avait achevé la procédure en sept étapes, que 64 attendaient l'approbation de leur accord au-delà du délai légal de 60 jours, et que la plupart des groupes ont été lancés en vue de la finance carbone, les développeurs de projets carbone étant leur principale source d'appui financier et technique.", source: "https://www.fao.org/3/cd7952en/cd7952en.pdf"}
 chronologie:
   - {annee: 2014, evenement: "Politique forestière nationale : elle prévoit de donner aux communautés locales et aux autorités coutumières un rôle dans la protection et la gestion des forêts."}
   - {annee: 2015, evenement: "Forests Act (Act No. 4 of 2015) : groupes de gestion forestière communautaire et accords de forêt communautaire (art. 29 à 35)."}

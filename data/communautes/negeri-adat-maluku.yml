@@ -9,7 +9,7 @@ type: "peuple_tribal"
 base: "territoriale"
 types_secondaires: ["communaute_locale"]
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 23, unite: "negeri désignés nommément par un règlement local consulté (22 dans la ville d'Ambon, 1 dans le district de Maluku Tengah) ; recensement provincial incomplet", annee: 2017, source: "https://peraturan.bpk.go.id/Details/120660/perda-kota-ambon-no-9-tahun-2017"}
+lieux: {valeur: 23, unite: "negeri désignés nommément par un règlement local consulté (22 dans la ville d'Ambon selon le règlement n° 9 de 2017, 1 dans le district de Maluku Tengah : Samasuru, règlement du district n° 10 de 2012) ; recensement provincial incomplet", annee: 2017, source: "https://peraturan.bpk.go.id/Details/120660/perda-kota-ambon-no-9-tahun-2017"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -37,7 +37,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Le registre des territoires coutumiers (BRWA, organisme non gouvernemental) indique pour les negeri Rutong et Hukurila (Ambon) un arrêté ministériel n° 263 de 2019 sur leur zone de gestion coutumière dans l'espace côtier et les petites îles et, pour Hukurila, un arrêté du ministre de l'Environnement et des Forêts de 2020 qui lui attribue une forêt coutumière d'environ 7 hectares ; aucun chiffre provincial des negeri désignées n'a été trouvé, et à Ambon les limites des territoires sont fixées par étapes (art. 4 du règlement n° 9 de 2017).", source: "https://brwa.id/profil/1876"}
+effectivite: {valeur: "partielle", note: "Le registre des territoires coutumiers (BRWA, organisme non gouvernemental) indique pour les negeri Rutong et Hukurila (Ambon) un arrêté ministériel n° 263 de 2019 sur leur zone de gestion coutumière dans l'espace côtier et les petites îles et, pour Hukurila, un arrêté du ministre de l'Environnement et des Forêts de 2020 (SK.7877/MENLHK-PSKL/PKTHA/PSL.1/12/2020 selon le registre) qui lui attribue une forêt coutumière d'environ 7 hectares ; aucun chiffre provincial des negeri désignées n'a été trouvé, et à Ambon les limites des territoires sont fixées par étapes (art. 4 du règlement n° 9 de 2017).", source: "https://brwa.id/profil/1876"}
 chronologie:
   - {annee: 1979, evenement: "La loi n° 5 de 1979 sur le gouvernement des villages convertit les negeri en villages administratifs (desa)."}
   - {annee: 2005, evenement: "Règlement provincial n° 14 de 2005 (18 août) : rétablissement des negeri comme communautés de droit coutumier."}

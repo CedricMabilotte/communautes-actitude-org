@@ -33,19 +33,19 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Huit TECAM constitués entre octobre 2025 et juillet 2026 ; en juillet 2026, la presse indique que la formalisation « avance lentement » et que le dossier de La Libertad (TECAM El Toro, Cesar), achevé devant l'Agence nationale des terres, reste bloqué par des obstacles administratifs.", source: "https://www.colombiainforma.info/caravana-humanitaria-recorrera-seis-departamentos-para-visibilizar-los-tecam/"}
+effectivite: {valeur: "partielle", note: "Huit TECAM constitués entre octobre 2025 et juillet 2026 (accords 531 à 601 de la liste du conseil de direction de l'Agence nationale des terres, dans sources, lue au 6 octobre 2026 : aucun accord de constitution après le 601 n'y figure, la liste s'arrêtant à l'accord 614) ; en juillet 2026, la presse indique que la formalisation « avance lentement » et que le dossier de La Libertad (TECAM El Toro, Cesar), achevé devant l'Agence nationale des terres, reste bloqué par des obstacles administratifs.", source: "https://www.colombiainforma.info/caravana-humanitaria-recorrera-seis-departamentos-para-visibilizar-los-tecam/"}
 chronologie:
   - {annee: 2023, evenement: "Acte législatif 01 (5 juillet) : la Constitution reconnaît le campesinado comme sujet de droits et ses formes de territorialité."}
   - {annee: 2023, evenement: "La loi 2294 (art. 359) charge le gouvernement de reconnaître et formaliser les territorialités paysannes, dont les TECAM."}
   - {annee: 2024, evenement: "Décret 780 du 24 juin : procédure de constitution des TECAM et plans de vie digne."}
   - {annee: 2025, evenement: "Accord 531 du 29 octobre : le conseil de direction de l'Agence nationale des terres constitue le TECAM Nuevo Amanecer (Cesar), premier du pays."}
-  - {annee: 2025, evenement: "L'Agence nationale des terres déclare recevable la demande du TECAM Tuta Xua (Sogamoso, Boyacá) en décembre."}
+  - {annee: 2025, evenement: "En décembre, l'Agence nationale des terres approuve la demande de formalisation du TECAM Tuta Xua (Sogamoso, Boyacá) et ouvre la procédure de délimitation et de constitution ; le TECAM n'est pas encore constitué à cette date (Colombia Informa, 17 décembre 2025)."}
   - {annee: 2025, evenement: "Accords 559 et 560 du 23 décembre : TECAM Ciénaga de la Zapatosa (Cesar) et Vida y Soberanía Popular (Arauca)."}
   - {annee: 2026, evenement: "Accords 568 et 569 du 25 février : TECAM Paz y Soberanía (Bolívar) et Del Piedemonte Araucano (Arauca)."}
   - {annee: 2026, evenement: "Accords 591 et 592 du 19 juin : TECAM Cacique Poima (Santander) et Cañón de los ríos Lagunilla y Azufrado (Tolima)."}
   - {annee: 2026, evenement: "Accord 601 du 16 juillet : TECAM Macizo Isnos (Huila)."}
   - {annee: 2026, evenement: "Juillet : une caravane humanitaire visite des TECAM en cours de constitution dans le Cesar et le Cauca (Paletará, Cajibío) ; la presse signale des dossiers bloqués."}
-  - {annee: 2026, evenement: "Août : Abelardo de la Espriella succède à Gustavo Petro à la présidence ; les organisations paysannes anticipent un contexte défavorable."}
+  - {annee: 2026, evenement: "Août : Abelardo de la Espriella succède à Gustavo Petro à la présidence ; selon un article du 6 août 2026 (Colombia Informa), le ministre de l'Agriculture prend ses fonctions à partir du 7 août et des dirigeants paysans anticipent un contexte défavorable."}
 fiabilite:
   verifie:
     - "Définition du TECAM, rôle autonome des formes organisationnelles paysannes et absence de titre collectif de propriété : décret 780 de 2024, art. 2.14.26.1.3."

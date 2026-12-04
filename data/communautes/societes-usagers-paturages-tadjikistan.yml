@@ -33,7 +33,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Selon le rapport d'achèvement de la Banque mondiale de 2018, le projet de gestion environnementale des terres a créé huit unions d'usagers des pâturages dans le cadre de la loi de 2013, aucune union formelle n'existant au début du projet ; à la clôture, une seule avait obtenu des droits sur des pâturages et d'autres négociaient des locations de longue durée avec les districts, l'absence de droits fonciers limitant la collecte des cotisations. En 2021, le projet de restauration des paysages de la Banque mondiale prévoyait de financer jusqu'à 70 plans de gestion des pâturages mis en œuvre par ces unions.", source: "https://documents.worldbank.org/curated/en/183461545337753103/pdf/icr00004451-12172018-636808536685094337.pdf"}
+effectivite: {valeur: "partielle", note: "Selon le rapport d'achèvement de la Banque mondiale de 2018, le projet de gestion environnementale des terres a créé en 2018, sous la loi de 2013 (abrogée en 2019), huit unions d'usagers des pâturages (forme que la loi de 2019 appelle sociétés d'usagers des pâturages, équivalence présumée), aucune union formelle n'existant au début du projet ; à la clôture, une seule avait obtenu des droits sur des pâturages et d'autres négociaient des locations de longue durée avec les districts, l'absence de droits fonciers limitant la collecte des cotisations. Selon le cadre de réinstallation du projet RESILAND CA+ de la Banque mondiale (2021), ce projet prévoyait de financer jusqu'à 70 plans de gestion des pâturages mis en œuvre par ces unions.", source: "https://documents.worldbank.org/curated/en/183461545337753103/pdf/icr00004451-12172018-636808536685094337.pdf"}
 chronologie:
   - {annee: 1994, evenement: "La Constitution fait de la terre la propriété exclusive de l'État (article 13)."}
   - {annee: 2013, evenement: "Loi n° 951 du 19 mars « sur les pâturages », qui prévoit les sociétés d'usagers des pâturages."}
@@ -49,6 +49,7 @@ fiabilite:
     - "Texte officiel publié au journal du Madjlisi Oli pour la loi n° 1618 : seule une copie russe hébergée par CAWater-Info a été lue."
     - "Nombre de sociétés d'usagers des pâturages enregistrées, de contrats de location signés et surface louée : aucune source trouvée ; pas de liste officielle des sites."
     - "Modifications de la loi n° 1618 après 2019 : non vérifiées."
+    - "Situation des sociétés d'usagers depuis 2021 : aucun document postérieur trouvé ; le constat de 2018 date de la loi de 2013."
     - "Le rapport de 2018 emploie tantôt « unions », tantôt « groupes » d'usagers des pâturages pour la même forme juridique."
     - "Population (membres des sociétés d'usagers des pâturages) : non trouvée."
     - "Nombre de villages concernés : non trouvé."

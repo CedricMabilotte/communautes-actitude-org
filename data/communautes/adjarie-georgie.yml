@@ -8,12 +8,12 @@ coord: [41.6, 42.0]
 type: "collectivite_autonome"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 413214, annee: 2026, perimetre: "population de la république autonome au 1er janvier 2026, publiée en milliers par l'office national de la statistique (Geostat)", source: "https://geostat.ge/media/78356/01-population-by-self-governed-unit.xlsx"}
-lieux: {valeur: 6, unite: "municipalités (ville de Batoumi et municipalités de Keda, Kobouleti, Khelvatchaouri, Chouakhevi et Khoulo)", annee: 2026, source: "https://geostat.ge/media/78356/01-population-by-self-governed-unit.xlsx"}
+population: {valeur: 413214, annee: 2026, perimetre: "population de la république autonome au 1er janvier 2026, publiée en milliers par l'office national de la statistique (Geostat)", source: "https://geostat.ge/media/83943/01-population-by-self-governed-unit.xlsx"}
+lieux: {valeur: 6, unite: "municipalités (ville de Batoumi et municipalités de Keda, Kobouleti, Khelvatchaouri, Chouakhevi et Khoulo)", annee: 2026, source: "https://geostat.ge/media/83943/01-population-by-self-governed-unit.xlsx"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
-  L'Adjarie est une république autonome de la Géorgie, située sur la mer Noire autour de Batoumi. Son autonomie remonte à 1921 : une république soviétique autonome est créée en juillet, et le traité de Kars d'octobre cède Batoumi à la Géorgie soviétique sous condition d'autonomie locale. Elle ne repose sur aucune désignation ethnique : elle a été accordée à une population géorgienne de tradition musulmane. Depuis 2017, la loi constitutionnelle n° 1325 « sur la République autonome d'Adjarie » encadre sa constitution propre, son Conseil suprême de 21 députés au plus qui vote des lois et le budget, et un gouvernement dont le président est proposé par le président de la Géorgie. La Constitution de la Géorgie de 2018 renvoie ses compétences à des lois constitutionnelles (art. 7) et donne au Conseil suprême l'initiative des lois au Parlement géorgien (art. 45).
+  L'Adjarie est une république autonome de la Géorgie, située sur la mer Noire autour de Batoumi. Son autonomie remonte à 1921 : une république soviétique autonome est créée en juillet, et le traité de Kars d'octobre cède Batoumi à la Géorgie soviétique sous condition d'autonomie locale. Elle ne repose sur aucune désignation ethnique : l'article VI du traité de Kars subordonne la cession de Batoumi à une autonomie administrative locale garantissant à chaque communauté ses droits culturels et religieux. Depuis 2017, la loi constitutionnelle n° 1325 « sur la République autonome d'Adjarie » encadre sa constitution propre, son Conseil suprême de 21 députés au plus qui vote des lois et le budget, et un gouvernement dont le président est proposé par le président de la Géorgie. La Constitution de la Géorgie de 2018 renvoie ses compétences à des lois constitutionnelles (art. 7) et donne au Conseil suprême l'initiative des lois au Parlement géorgien (art. 45).
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
@@ -48,7 +48,7 @@ sources:
   - {titre: "Loi « On the Status of the Autonomous Republic of Ajara », n° 305, 2004 (abrogée) — Matsne", url: "https://www.matsne.gov.ge/en/document/view/30442"}
   - {titre: "Constitution de la Géorgie (révision de 2018) — Constitute Project", url: "https://www.constituteproject.org/constitution/Georgia_2018"}
   - {titre: "Constitution de la Géorgie, version consolidée — Matsne", url: "https://www.matsne.gov.ge/en/document/view/30346"}
-  - {titre: "Geostat, Population as of 1 January by regions and self-governed units", url: "https://geostat.ge/media/78356/01-population-by-self-governed-unit.xlsx"}
+  - {titre: "Geostat, Population as of 1 January by regions and self-governed units", url: "https://geostat.ge/media/83943/01-population-by-self-governed-unit.xlsx"}
   - {titre: "Civil.ge, Final Results of Adjara Supreme Council Elections (2024)", url: "https://civil.ge/archives/636141"}
   - {titre: "Civil.ge, Supreme Council of Adjara Holds First Session, Opposition Does Not Enter (2024)", url: "https://civil.ge/archives/638034"}
   - {titre: "Civil.ge, GD Terminates Mandates of Six Opposition Deputies in Adjara Supreme Council (2025)", url: "https://civil.ge/archives/662163"}

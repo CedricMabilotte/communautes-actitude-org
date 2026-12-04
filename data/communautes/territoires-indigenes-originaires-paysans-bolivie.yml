@@ -9,7 +9,7 @@ type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 190, unite: "TIOC titrés (34 sur l'Altiplano, 101 dans les vallées interandines, 55 dans les basses terres), d'après le rapport 2011 de la Fondation Tierra", annee: 2011, source: "https://dia.upenn.edu/en/content/BOL0021Y/"}
+lieux: {valeur: 190, unite: "TIOC titrés (34 sur l'Altiplano, 101 dans les vallées interandines, 55 dans les basses terres), d'après le rapport 2011 de la Fondation Tierra ; décompte arrêté en 2011, antérieur aux titrages ultérieurs, donc non comparable à la surface 2024 ci-dessus", annee: 2011, source: "https://dia.upenn.edu/en/content/BOL0021Y/"}
 surface_km2: {valeur: 260103, annee: 2024, perimetre: "surface classée TIOC/TCO dans la structure de la propriété rurale à 2024 (graphique 14 : 26 010 254 ha, INRA, SIG, 2025) ; la surface assainie et titrée en TCO/TIOC de 1996 à 2024 est de 24 969 380 ha (figure 3.8 de « La Reforma Agraria en cifras »)", source: "https://www.inra.gob.bo/wp-content/uploads/2025/10/LIBRO-INRA-.pdf"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -35,7 +35,7 @@ droits:
   representation: {valeur: "reconnu", note: "La Constitution (art. 146.VII) réserve à la Chambre des députés des sièges élus dans des circonscriptions spéciales indigènes originaires paysannes, dans les départements où ces peuples sont minoritaires.", source: "https://www.constituteproject.org/constitution/Bolivia_2009.pdf?lang=es"}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Le Rapporteur spécial des Nations unies relève en 2009 des retards de titrage des TCO, des surfaces reconnues inférieures aux territoires traditionnels sur l'Altiplano et des appropriations illégales de TCO dans les basses terres (A/HRC/11/11, § 31 à 33) ; l'INRA compte fin 2024 environ 148 propriétés TCO/TIOC, près d'un demi-million d'hectares, encore en attente de titre.", source: "https://documents.un.org/api/symbol/access?s=A/HRC/11/11&l=fr&t=pdf"}
+effectivite: {valeur: "partielle", note: "Le Rapporteur spécial des Nations unies relevait en 2009 (constat non actualisé dans les sources consultées) des retards de titrage des TCO, des surfaces reconnues inférieures aux territoires traditionnels sur l'Altiplano et des appropriations illégales de TCO dans les basses terres (A/HRC/11/11, § 31 à 33) ; l'ouvrage « INRA en perspectiva » (2025, graphique 15) présente, d'après la fiche, environ 148 propriétés TCO/TIOC, près d'un demi-million d'hectares, encore en attente de titre à fin 2024 ; ce chiffre figure dans un graphique dont les valeurs n'ont pas pu être relues dans le texte.", source: "https://documents.un.org/api/symbol/access?s=A/HRC/11/11&l=fr&t=pdf"}
 chronologie:
   - {annee: 1990, evenement: "Marche pour le territoire et la dignité des peuples de l'Orient, du Chaco et de l'Amazonie ; l'État reconnaît les premiers territoires de peuples autochtones."}
   - {annee: 1996, evenement: "La loi 1715 (loi INRA) crée les terres communautaires d'origine et leur procédure de régularisation (saneamiento)."}

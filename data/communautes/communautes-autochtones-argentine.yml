@@ -9,7 +9,7 @@ type: "peuple_autochtone"
 base: "mixte"
 types_secondaires: []
 population: {valeur: 1306730, annee: 2022, perimetre: "personnes vivant en logement particulier qui se reconnaissent autochtones ou descendantes d'un peuple autochtone ou originaire, ensemble de l'Argentine (recensement de 2022, INDEC), soit 2,9 % de cette population", source: "https://www.indec.gob.ar/ftp/cuadros/poblacion/censo2022_poblacion_indigena.pdf"}
-lieux: {valeur: 1801, unite: "communautés autochtones dotées de la personnalité juridique (1 657) ou dont le relevé territorial est terminé (978), selon la liste officielle du ministère de l'Intérieur arrêtée en octobre 2025", annee: 2025, source: "http://datos.mininterior.gob.ar/dataset/6a702e6f-3292-44fe-804f-16b8dee008c1/resource/3c2137d5-46d3-40cf-9e01-ee406746b27a/download/listado-de-comunidades-indigenas-20251112.csv"}
+lieux: {valeur: 1801, unite: "communautés autochtones dotées de la personnalité juridique (1 657) ou dont le relevé territorial est terminé (978), selon la liste officielle du ministère de l'Intérieur (fichier daté du 12 novembre 2025 d'après son nom ; 1 801 lignes, 1 657 « inscripta », 978 relevés « culminado »)", annee: 2025, source: "http://datos.mininterior.gob.ar/dataset/6a702e6f-3292-44fe-804f-16b8dee008c1/resource/3c2137d5-46d3-40cf-9e01-ee406746b27a/download/listado-de-comunidades-indigenas-20251112.csv"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -18,12 +18,12 @@ reconnaissance_regionale:
   - {mecanisme: "cour_interamericaine", detail: "Arrêt Communautés autochtones membres de l'association Lhaka Honhat (Notre Terre) c. Argentine, du 6 février 2020 : violation du droit de propriété communautaire (art. 21 de la Convention américaine) sur les lots fiscaux 14 et 55 du département de Rivadavia (Salta), et obligation de délimiter, démarquer et titrer ces terres.", annee: 2020, source: "https://www.corteidh.or.cr/docs/casos/articulos/seriec_400_esp.pdf"}
 reconnaissance_onu:
   - {mecanisme: "oit_169", detail: "L'Argentine ratifie la Convention 169 de l'OIT en 2000, date rappelée par le Rapporteur spécial dans son rapport de 2012.", annee: 2000, source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
-  - {mecanisme: "dnudpa", detail: "L'Argentine vote pour la Déclaration des Nations unies sur les droits des peuples autochtones à l'Assemblée générale en 2007.", annee: 2007, source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
+  - {mecanisme: "dnudpa", detail: "L'Argentine vote pour la Déclaration des Nations unies sur les droits des peuples autochtones à l'Assemblée générale en 2007.", annee: 2007, source: "https://digitallibrary.un.org/record/609197"}
   - {mecanisme: "rapporteur_special", detail: "Rapport de James Anaya sur la situation des peuples autochtones en Argentine (A/HRC/21/47/Add.2), après une mission du 27 novembre au 7 décembre 2011 : relevé territorial, titres provinciaux, industries extractives, expulsions.", annee: 2012, source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
 base_nationale:
   - {instrument: "Constitution de la Nation argentine, réforme de 1994, art. 75, alinéa 17 (attributions du Congrès, exercées concurremment par les provinces)", nature: "constitution", annee: 1994, source: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm"}
   - {instrument: "Loi 23.302 de 1985 sur la politique autochtone et l'appui aux communautés aborigènes, art. 2, 5 à 7, 11 et 14", nature: "loi", annee: 1985, source: "https://www.argentina.gob.ar/normativa/nacional/norma-23790/texto"}
-  - {instrument: "Loi 26.160 de 2006 d'urgence en matière de possession et de propriété des terres des communautés autochtones, prorogée par les lois 26.554 (2009), 26.894 (2013) et 27.400 (2017), puis par le décret 805/2021 jusqu'au 23 novembre 2025 ; le décret 1083/2024 (Bulletin officiel du 10 décembre 2024) déclare finies l'urgence (art. 1) et la suspension des expulsions (art. 2)", nature: "loi", annee: 2006, source: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122499/texact.htm"}
+  - {instrument: "Loi 26.160 de 2006 d'urgence en matière de possession et de propriété des terres des communautés autochtones, prorogée par les lois 26.554 (2009), 26.894 (2013) et 27.400 (2017), puis par le décret 805/2021 jusqu'au 23 novembre 2025 ; le décret 1083/2024 (Bulletin officiel du 10 décembre 2024) déclare finies l'urgence et la suspension des expulsions (art. 2 du décret, d'après la note d'Infoleg)", nature: "loi", annee: 2006, source: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/122499/texact.htm"}
   - {instrument: "Loi 26.206 de 2006 sur l'éducation nationale, art. 52 à 54 (éducation interculturelle bilingue)", nature: "loi", annee: 2006, source: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/120000-124999/123542/norma.htm"}
   - {instrument: "Code civil et commercial de la Nation (loi 26.994 de 2014), art. 18", nature: "loi", annee: 2014, source: "https://servicios.infoleg.gob.ar/infolegInternet/anexos/235000-239999/235975/norma.htm"}
   - {instrument: "Cour suprême de justice de la Nation, Comunidad Indígena Hoktek T'Oi Pueblo Wichí, 8 septembre 2003 : l'art. 75, alinéa 17, s'applique directement, sans loi d'application", nature: "jurisprudence", annee: 2003, source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
@@ -40,7 +40,7 @@ droits:
   representation: {valeur: "partiel", note: "La loi 23.302 (art. 5, 1985) crée l'INAI comme organisme décentralisé « con participación indígena » ; en 2004, l'INAI crée le Conseil de participation autochtone (Consejo de Participación Indígena, CPI) pour associer les peuples autochtones à ses programmes. Aucun siège n'est réservé au Congrès.", source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "En 2012, le Rapporteur spécial constate un écart entre le cadre normatif et sa mise en œuvre : la plupart des communautés n'ont pas de reconnaissance légale de leurs terres conforme à leur occupation traditionnelle, le relevé de la loi 26.160 ne comporte pas de procédure de titrage et certaines provinces refusent de l'appliquer. En 2020, la Cour interaméricaine condamne l'Argentine pour l'absence de titre sur les lots 14 et 55 de Salta, réclamé depuis 1991.", source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
+effectivite: {valeur: "partielle", note: "En 2012, le Rapporteur spécial constate un écart entre le cadre normatif et sa mise en œuvre : la plupart des communautés n'ont pas de reconnaissance légale de leurs terres conforme à leur occupation traditionnelle, le relevé de la loi 26.160 ne comporte pas de procédure de titrage et certaines provinces refusent de l'appliquer. En 2020, la Cour interaméricaine (arrêt Lhaka Honhat, série C n° 400, dans sources) condamne l'Argentine pour l'absence de titre sur les lots 14 et 55 de Salta, réclamé depuis 1991. Depuis le décret 1083/2024 (Bulletin officiel du 10 décembre 2024), l'urgence territoriale et la suspension des expulsions de la loi 26.160 sont déclarées terminées ; les recours éventuels contre ce décret n'ont pas été vérifiés.", source: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
 chronologie:
   - {annee: 1985, evenement: "La loi 23.302 reconnaît la personnalité juridique des communautés et crée l'INAI."}
   - {annee: 1994, evenement: "La réforme constitutionnelle introduit l'art. 75, alinéa 17."}
@@ -61,7 +61,7 @@ fiabilite:
     - "Art. 1 à 4 de la loi 26.160, ses prorogations de 2009, 2013, 2017 et 2021, et la fin de l'urgence par le décret 1083/2024 (texte consolidé Infoleg)."
     - "Insuffisance des procédures de titrage constatée par la Cour interaméricaine (arrêt Lhaka Honhat, § 353 et 354)."
     - "1 306 730 personnes se reconnaissent autochtones au recensement de 2022 (INDEC)."
-    - "1 801 communautés, dont 1 657 inscrites et 978 au relevé terminé, rattachées à 38 peuples de référence (liste du ministère de l'Intérieur, octobre 2025)."
+    - "1 801 communautés, dont 1 657 inscrites et 978 au relevé terminé, rattachées à 38 peuples de référence (liste du ministère de l'Intérieur, fichier daté du 12 novembre 2025 d'après son nom)."
     - "Arrêt Lhaka Honhat du 6 février 2020 (Cour interaméricaine)."
   non_confirme:
     - "Recours en justice contre le décret 1083/2024 : non vérifié."
@@ -79,4 +79,5 @@ sources:
   - {titre: "Recensement 2022, population autochtone — INDEC", url: "https://www.indec.gob.ar/ftp/cuadros/poblacion/censo2022_poblacion_indigena.pdf"}
   - {titre: "Rapport du Rapporteur spécial sur la situation des peuples autochtones en Argentine, A/HRC/21/47/Add.2 (2012)", url: "https://documents.un.org/doc/undoc/gen/g12/149/48/pdf/g1214948.pdf"}
   - {titre: "Cour interaméricaine des droits de l'homme, Lhaka Honhat c. Argentine (2020)", url: "https://www.corteidh.or.cr/docs/casos/articulos/seriec_400_esp.pdf"}
+  - {titre: "Vote sur la résolution 61/295 — Bibliothèque numérique de l'ONU", url: "https://digitallibrary.un.org/record/609197"}
   - {titre: "IWGIA — Argentina", url: "https://iwgia.org/en/argentina.html"}

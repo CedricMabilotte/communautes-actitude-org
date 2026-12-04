@@ -39,7 +39,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Le Comité d'experts de la Charte européenne des langues relève en 2024 que l'aranais n'est pas du tout employé par l'administration de l'État et que les documents officiels catalans ne sont pas toujours publiés dans cette langue. Les transferts se poursuivent : gestion forestière en janvier 2026, nouveau modèle de financement en mai 2026, perception intégrale du fonds de la taxe touristique depuis novembre 2025.", source: "https://rm.coe.int/spainecrml6-en/1680b1b32d"}
+effectivite: {valeur: "partielle", note: "Le Comité d'experts de la Charte européenne des langues relève en 2024 que l'aranais n'est pas du tout employé par l'administration de l'État et que les documents officiels catalans ne sont pas toujours publiés dans cette langue. Les transferts se poursuivent : transfert de la gestion forestière au Conselh Generau annoncé en janvier 2026 (Segre) et nouveau modèle de financement de 42,7 millions d'euros adopté en mai 2026 (gouvernement de Catalogne, voir sources).", source: "https://rm.coe.int/spainecrml6-en/1680b1b32d"}
 chronologie:
   - {annee: 1979, evenement: "Le premier Statut d'autonomie de Catalogne prévoit l'enseignement et la protection du parler aranais et la reconnaissance de l'organisation propre du val d'Aran."}
   - {annee: 1990, evenement: "Loi catalane 16/1990 du régime spécial du val d'Aran : reconnaissance des terçons et du Conselh Generau."}
@@ -66,6 +66,7 @@ fiabilite:
     - "La disposition transitoire première de la loi 1/2015 demande à la loi électorale de Catalogne de garantir la représentation d'Aran au Parlement ; aucune source ouverte n'établit que cette garantie a été mise en œuvre."
     - "Liste complète des transferts de compétences effectués ; texte de l'acte formalisant le transfert forestier de janvier 2026 (source de presse seulement)."
     - "Nombre de locuteurs de l'aranais : pas de chiffre retenu faute de source primaire ouverte."
+    - "Perception intégrale du fonds de la taxe touristique par le Conselh Generau depuis novembre 2025 : affirmation retirée de l'effectivité faute de source lue."
 sources:
   - {titre: "Loi 1/2015 du 5 février du régime spécial d'Aran — BOE (texte consolidé)", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2015-2294"}
   - {titre: "Loi organique 6/2006 de réforme du Statut d'autonomie de Catalogne — BOE", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2006-13087"}

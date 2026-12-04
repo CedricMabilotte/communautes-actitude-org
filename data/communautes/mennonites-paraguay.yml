@@ -8,7 +8,7 @@ coord: [-22.3, -60.0]
 type: "minorite_nationale"
 base: "personnelle"
 types_secondaires: []
-population: {valeur: 38731, annee: 2022, perimetre: "personnes de culture mennonite (« kulturellen mennonitischen Hintergrund ») vivant dans les colonies et à Asunción, y compris hors appartenance à une Église ; statistique de l'ACOMEPA (association des colonies mennonites du Paraguay) publiée par Menno-Welt ; Menno 10 700, Fernheim 4 984, Sommerfeld 4 963, Bergthal 3 823", source: "https://www.menno-welt.net/neue-zahlen-in-paraguay-leben-38-731-mennoniten/"}
+population: {valeur: 38731, annee: 2022, perimetre: "personnes de culture mennonite (« kulturellen mennonitischen Hintergrund ») vivant dans les colonies et à Asunción, y compris hors appartenance à une Église ; statistique de l'ACOMEPA (association des colonies mennonites du Paraguay) publiée par Menno-Welt ; Menno 10 700, Fernheim 4 984, Sommerfeld 4 963, Bergthal 3 823 ; la somme des 21 lignes du tableau source (39 362) diffère du total annoncé (38 731), sans explication", source: "https://www.menno-welt.net/neue-zahlen-in-paraguay-leben-38-731-mennoniten/"}
 lieux: {valeur: 20, unite: "colonies (Siedlungen) listées par la statistique de l'ACOMEPA, les Mennonites d'Asunción étant comptés à part", annee: 2022, source: "https://www.menno-welt.net/neue-zahlen-in-paraguay-leben-38-731-mennoniten/"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: 100, annee: 2022, perimetre: "villages (aldeas) de la seule colonie Menno : « más de 100 aldeas »", source: "https://www.abc.com.py/edicion-impresa/suplementos/comercial/95-anos-colonia-menno/2022/06/27/la-ley-514-hizo-realidad-la-inmigracion-menonita/"}
@@ -58,3 +58,4 @@ sources:
   - {titre: "Paraguay — Global Anabaptist Mennonite Encyclopedia Online", url: "https://gameo.org/index.php?title=Paraguay"}
   - {titre: "¡Una ley histórica! Senadores conmemoraron los 102 años de la « Ley de los Menonitas » — RCC, 2023", url: "https://rcc.com.py/nacionales/una-ley-historica-senadores-conmemoraron-los-102-anos-de-la-ley-de-los-menonitas/"}
   - {titre: "Las colonias menonitas del Chaco paraguayo — Huella del Sur, 7 août 2026", url: "https://huelladelsur.ar/2026/08/07/las-colonias-menonitas-del-chaco-paraguayo-de-piadosos-colonos-a-participes-del-agro-negocio/"}
+  - {titre: "Constitution du Paraguay (art. 140) — Constitute Project", url: "https://www.constituteproject.org/constitution/Paraguay_2011"}

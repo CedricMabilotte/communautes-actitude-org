@@ -8,12 +8,12 @@ coord: [47.1, 9.5]
 type: "collectivite_autonome"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 41024, annee: 2025, perimetre: "population résidente permanente (ständige Bevölkerung) des 11 communes au 30 juin 2025, dont 26 599 personnes de nationalité liechtensteinoise, seules appelées à voter sur l'ouverture d'une procédure de sortie", source: "https://www.statistikportal.li/statistikportal/publications/211-bevoelkerungsstand/2025/01/1/211.2025.01.1_01_bevoelkerungsstand-2025juni-tab.xlsx"}
+population: {valeur: 41024, annee: 2025, perimetre: "population résidente permanente (ständige Bevölkerung) des 11 communes au 30 juin 2025, dont 26 599 personnes de nationalité liechtensteinoise (mineurs compris) ; seuls les électeurs liechtensteinois résidant dans la commune votent sur l'ouverture d'une procédure de sortie (art. 4 al. 2)", source: "https://www.statistikportal.li/statistikportal/publications/211-bevoelkerungsstand/2025/01/1/211.2025.01.1_01_bevoelkerungsstand-2025juni-tab.xlsx"}
 lieux: {valeur: 11, unite: "communes politiques (Gemeinden) titulaires du droit de sortie, énumérées à l'article 1 de la Constitution", annee: 2003, source: "https://www.gesetze.li/konso/pdf/1921.015"}
 surface_km2: {valeur: 160, annee: 2012, perimetre: "territoire de l'État, valeur arrondie donnée par le commentaire en ligne de la Constitution (« ca. 160 km2 »)", source: "https://verfassung.li/Art._1"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
-  Fiche agrégée : elle couvre les 11 communes politiques (Gemeinden) du Liechtenstein, dont la Constitution de 1921 fixe la liste (art. 1). Depuis la révision constitutionnelle de 2003 (LGBl. 2003 n° 186), l'article 4 al. 2 donne à chaque commune le droit de sortir de l'union de l'État (Staatsverband) : la majorité des citoyens liechtensteinois ayant le droit de vote et résidant dans la commune décide d'ouvrir la procédure, puis la sortie est réglée par une loi ou par un traité international ; dans le cas d'un traité, un second scrutin a lieu dans la commune après la négociation. Aucune commune n'a ouvert cette procédure selon les sources consultées. Les communes s'administrent elles-mêmes sous la surveillance de l'État selon la loi sur les communes de 1996 (Gemeindegesetz) : assemblée et conseil élus, règlements, centimes additionnels à l'impôt, droit de cité communal.
+  Fiche agrégée : elle couvre les 11 communes politiques (Gemeinden) du Liechtenstein, dont la Constitution de 1921 fixe la liste (art. 1). Depuis la révision constitutionnelle de 2003 (LGBl. 2003 n° 186), l'article 4 al. 2 donne à chaque commune le droit de sortir de l'union de l'État (Staatsverband) : la majorité des citoyens liechtensteinois ayant le droit de vote et résidant dans la commune décide d'ouvrir la procédure, puis la sortie est réglée par une loi ou par un traité international ; dans le cas d'un traité, un second scrutin a lieu dans la commune après la négociation. Aucune ouverture de cette procédure n'a été relevée dans les sources consultées, qui ne l'excluent pas expressément. Les communes s'administrent elles-mêmes sous la surveillance de l'État selon la loi sur les communes de 1996 (Gemeindegesetz) : assemblée et conseil élus, règlements, centimes additionnels à l'impôt, droit de cité communal.
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
@@ -34,7 +34,7 @@ droits:
   autodetermination_externe: {valeur: "partiel", note: "« Den einzelnen Gemeinden steht das Recht zu, aus dem Staatsverband auszutreten » (Constitution, art. 4 al. 2, révision de 2003) : la commune décide seule d'ouvrir la procédure ; la sortie exige ensuite une loi ou un traité, soumis à référendum et à la sanction du prince, si bien que la commune ne peut pas l'imposer (commentaire en ligne de la Constitution, art. 4, n° 71).", source: "https://verfassung.li/Art._4"}
 effectivite: {valeur: "non_etablie", note: "Aucune source consultée ne mentionne l'ouverture d'une procédure de sortie depuis 2003 ; le commentaire de la Constitution (état 2015) traite la sortie comme une hypothèse et relève que l'État ne peut pas être contraint d'y consentir.", source: "https://verfassung.li/Art._4"}
 chronologie:
-  - {annee: 1808, evenement: "Réorganisation du territoire en onze communes politiques."}
+  - {annee: 1808, evenement: "Réorganisation du territoire en onze communes politiques (Historisches Lexikon, article « Gemeinde »)."}
   - {annee: 1921, evenement: "Constitution du 5 octobre 1921 : l'article 110 garantit l'élection des organes communaux et l'administration autonome du patrimoine communal."}
   - {annee: 1996, evenement: "Loi sur les communes du 20 mars 1996 ; séparation des communes politiques et des coopératives bourgeoises (Bürgergenossenschaften)."}
   - {annee: 2002, evenement: "Initiative constitutionnelle de la maison princière du 2 août 2002, qui donne à l'article 4 al. 2 sa rédaction actuelle, remaniée par rapport aux propositions de 2000 et 2001."}
@@ -43,7 +43,7 @@ fiabilite:
   verifie:
     - "Texte de l'article 4 al. 1 et 2 de la Constitution, version consolidée au 1er janvier 2026, et sa modification par LGBl. 2003 n° 186 (gesetze.li)."
     - "Liste des 11 communes et des deux Landschaften (Constitution, art. 1 ; loi sur les communes, art. 2)."
-    - "Pouvoirs communaux : loi sur les communes de 1996, art. 4, 6, 9, 10 et 12 (gesetze.li, version du 29 avril 2020)."
+    - "Pouvoirs communaux : loi sur les communes de 1996, art. 4, 6, 9, 10 et 12 (gesetze.li, version consolidée du 29 avril 2020, toujours la version publiée à la relecture du 4 décembre 2026)."
     - "Droits d'initiative et de référendum des communes : Constitution, art. 48, 64, 66 et 66bis."
     - "Population résidente permanente par commune au 30 juin 2025 : Amt für Statistik, Bevölkerungsstand 2025, tableau 2.1.4."
     - "Superficies communales de 10 communes : Historisches Lexikon, articles par commune (état au 31 décembre 2011)."

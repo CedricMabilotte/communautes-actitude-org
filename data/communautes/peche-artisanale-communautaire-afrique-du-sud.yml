@@ -9,7 +9,7 @@ type: "communaute_locale"
 base: "territoriale"
 types_secondaires: []
 population: {valeur: null, annee: null, perimetre: "", source: ""}
-lieux: {valeur: 170, unite: "coopératives de pêche artisanale (« plus de 170 » selon WWF Afrique du Sud, qui les présente comme des entités juridiques titulaires de droits de pêche de 15 ans)", annee: 2026, source: "https://wwfafrica.awsassets.panda.org/downloads/ssfz-factsheet-draft-3_20may26.pdf"}
+lieux: {valeur: 170, unite: "coopératives de pêche artisanale (« plus de 170 » selon WWF Afrique du Sud, qui les présente comme des entités juridiques titulaires de droits de pêche de 15 ans ; chiffre non recoupé par les décomptes provinciaux)", annee: 2026, source: "https://wwfafrica.awsassets.panda.org/downloads/ssfz-factsheet-draft-3_20may26.pdf"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-

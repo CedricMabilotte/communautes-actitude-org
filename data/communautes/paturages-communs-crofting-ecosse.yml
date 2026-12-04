@@ -9,7 +9,7 @@ type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
 population: {valeur: 16527, annee: 2022, perimetre: "crofters inscrits au registre des crofts (Register of Crofts) de la Crofting Commission, tous crofts confondus (21 394 crofts) ; le nombre de crofters partageants des seuls pâturages communs n'est pas publié ; les membres des ménages ne sont pas comptés", source: "https://www.gov.scot/publications/economic-condition-crofting-2019-2022/"}
-lieux: {valeur: 1000, unite: "pâturages communs (« plus de 1 000 » selon la Crofting Commission)", annee: 2026, source: "https://www.crofting.scotland.gov.uk/common-grazings/"}
+lieux: {valeur: 1000, unite: "pâturages communs (« plus de 1 000 » selon la Crofting Commission ; 335 sont enregistrés au registre des crofts de Registers of Scotland, écart non expliqué par les sources)", annee: 2026, source: "https://www.crofting.scotland.gov.uk/common-grazings/"}
 surface_km2: {valeur: 5000, annee: 2026, perimetre: "pâturages communs ; la Crofting Commission indique « plus de 500 000 hectares », valeur minimale", source: "https://www.crofting.scotland.gov.uk/common-grazings/"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-

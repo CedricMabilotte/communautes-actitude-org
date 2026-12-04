@@ -16,7 +16,7 @@ resume: >-
   Les Druzes, qui se nomment « unitaires » (muwaḥḥidūn), vivent en Israël dans des localités de Galilée et du mont Carmel.
   L'État les reconnaît comme communauté religieuse distincte depuis 1957.
   La loi de 1962 sur les tribunaux religieux druzes leur donne des juridictions propres en matière de mariage et de divorce, qui appliquent depuis 1961 la loi libanaise sur le statut personnel druze, adoptée par la communauté.
-  Les quatre localités druzes du plateau du Golan, sous administration israélienne depuis 1967, relèvent d'un statut international distinct et ne sont pas traitées dans cette fiche.
+  Les quatre localités druzes du plateau du Golan, sous administration israélienne depuis 1967, relèvent d'un statut international distinct et ne sont pas traitées dans cette fiche, bien que le chiffre de population ci-dessous les comprenne.
 reconnaissance_regionale: []
 reconnaissance_onu:
   - {mecanisme: "organe_traite", detail: "Observations finales du Comité pour l'élimination de la discrimination raciale (CERD/C/ISR/CO/17-19, 27 janvier 2020), par. 4 e), 32-33 et 36 : programme de développement des localités druzes et tcherkesses, situation des femmes druzes, représentation dans le secteur public.", annee: 2020, source: "https://docs.un.org/en/CERD/C/ISR/CO/17-19"}
@@ -25,7 +25,7 @@ base_nationale:
   - {instrument: "Loi 5772-2012 sur l'extension de la représentation adéquate des membres de la communauté druze dans la fonction publique (amendements législatifs)", nature: "loi", annee: 2012, source: "https://docs.un.org/en/CERD/C/ISR/17-19"}
 droits:
   autogouvernement: {valeur: "partiel", note: "Loi de 1962 sur les tribunaux religieux druzes, art. 1 : le Conseil religieux druze est constitué par règlement pris en vertu de l'ordonnance sur les communautés religieuses (organisation) ; art. 11 : son président siège à la commission de nomination des juges druzes, présidée par le ministre de la Justice. Compétences limitées aux affaires religieuses.", source: "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
-  pouvoir_normatif: {valeur: "partiel", note: "Le 2 novembre 1961, la communauté adopte la loi libanaise sur le statut personnel druze comme loi personnelle des Druzes d'Israël ; les tribunaux druzes l'appliquent. Portée limitée au statut personnel.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
+  pouvoir_normatif: {valeur: "partiel", note: "Le 2 novembre 1961, le Conseil religieux druze d'Israël décide que la loi libanaise sur le statut personnel druze est la loi religieuse de la communauté (introduction à la Law of Domestic Relations, American Druze Heritage Foundation) ; les tribunaux druzes l'appliquent. Portée limitée au statut personnel.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
   justice_propre: {valeur: "partiel", note: "Tribunaux religieux druzes créés par la loi de 1962, réservés aux Druzes et seuls compétents pour leur mariage et leur divorce, ce qui relève du statut personnel ; ce sont des juridictions de l'État : leurs juges (qadi madhhab) sont nommés après avis d'une commission présidée par le ministre de la Justice, où siège le président du Conseil religieux druze (art. 11), et ils sont rattachés à ce ministère depuis 2001. La communauté ne désigne pas elle-même ses juges.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_applicable", note: "Fiche à base personnelle : le régime porte sur des personnes et des biens cultuels, sans territoire ni ressource naturelle.", source: ""}
@@ -33,17 +33,17 @@ droits:
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
-  representation: {valeur: "non_etabli", note: "Aucun siège réservé à la Knesset ni dans un organe de décision ; la loi 5772-2012 prévoit une action positive dans les recrutements des sociétés d'État de plus de 50 salariés et des municipalités comptant de 10 % à 50 % de Druzes, ce qui relève de l'emploi public.", source: "https://docs.un.org/en/CERD/C/ISR/17-19"}
+  representation: {valeur: "non_etabli", note: "Aucun siège réservé à la Knesset ni dans un organe de décision ; la loi 5772-2012 prévoit une action positive dans les recrutements des sociétés d'État de plus de 50 salariés et des municipalités comptant de 10 % à 50 % de Druzes, ce qui relève de l'emploi public ; le Comité pour l'élimination de la discrimination raciale salue ces initiatives et ne relève aucun siège garanti (observations finales CERD/C/ISR/CO/17-19, par. 36).", source: "https://docs.un.org/en/CERD/C/ISR/17-19"}
   statut_personnel: {valeur: "partiel", note: "Le mariage et le divorce des Druzes citoyens ou résidents relèvent de la compétence exclusive des tribunaux druzes (loi de 1962, art. 4). En 2019, Israël invoque devant le Comité des droits de l'homme « l'autonomie des communautés religieuses en matière de statut personnel » (CCPR/C/ISR/5, par. 21). Le régime se limite au statut personnel ; il ne crée ni nationalité ni droit de résidence propres.", source: "https://docs.un.org/en/CCPR/C/ISR/5"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "effective", note: "Les tribunaux druzes siègent depuis le 30 décembre 1963 ; en février 2026, quatre juges y siègent, deux en appel et deux en première instance, le poste de président du tribunal d'appel restant vacant depuis 1993.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
+effectivite: {valeur: "effective", note: "Selon l'encyclopédie hébraïque citée en source (qui renvoie au ministère de la Justice), les tribunaux druzes siègent depuis le 30 décembre 1963 et, en février 2026, quatre juges y siègent, deux en appel et deux en première instance, le poste de président du tribunal d'appel restant vacant depuis 1993.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
 chronologie:
   - {annee: 1956, evenement: "Service militaire obligatoire étendu aux hommes druzes."}
   - {annee: 1957, evenement: "Le gouvernement reconnaît les Druzes comme communauté religieuse distincte, à la demande de leurs chefs."}
   - {annee: 1961, evenement: "Création du Conseil religieux druze ; adoption, le 2 novembre, de la loi libanaise sur le statut personnel druze."}
   - {annee: 1962, evenement: "Loi sur les tribunaux religieux druzes."}
   - {annee: 1963, evenement: "Ouverture des tribunaux druzes à Haïfa (30 décembre)."}
-  - {annee: 1972, evenement: "Ouverture du tribunal druze de Mas'ade, sur le plateau du Golan."}
+  - {annee: 1972, evenement: "Ouverture du tribunal druze de Mas'ade, sur le plateau du Golan (hors du périmètre de cette fiche)."}
   - {annee: 1988, evenement: "Transfert des tribunaux druzes de Haïfa à Acre."}
   - {annee: 2001, evenement: "Les tribunaux druzes passent du ministère des Affaires religieuses au ministère de la Justice."}
   - {annee: 2012, evenement: "Loi sur l'extension de la représentation des Druzes dans la fonction publique."}
@@ -63,3 +63,4 @@ sources:
   - {titre: "Druzes en Israël — Wikipédia (hébreu)", url: "https://he.wikipedia.org/wiki/%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%9D_%D7%91%D7%99%D7%A9%D7%A8%D7%90%D7%9C"}
   - {titre: "Druze in Israel — Wikipédia (anglais)", url: "https://en.wikipedia.org/wiki/Druze_in_Israel"}
   - {titre: "Loi fondamentale : Israël, État-nation du peuple juif — Wikipédia (hébreu)", url: "https://he.wikipedia.org/wiki/%D7%97%D7%95%D7%A7_%D7%99%D7%A1%D7%95%D7%93:_%D7%99%D7%A9%D7%A8%D7%90%D7%9C_%E2%80%93_%D7%9E%D7%93%D7%99%D7%A0%D7%AA_%D7%94%D7%9C%D7%90%D7%95%D7%9D_%D7%A9%D7%9C_%D7%94%D7%A2%D7%9D_%D7%94%D7%99%D7%94%D7%95%D7%93%D7%99"}
+  - {titre: "Law of Domestic Relations (loi libanaise sur le statut personnel druze), introduction — American Druze Heritage Foundation", url: "https://americandruzeheritage.com/LDR-introduction.html"}
