@@ -59,7 +59,7 @@ Un régime national qui confère des droits de gestion ou d'autonomie à de nomb
 
 Chaque entrée : `{mecanisme, detail, annee, source}` — `source` est une URL onusienne (un.org, ohchr.org, ilo.org, undocs.org) chaque fois que possible.
 
-## 3. Grille des droits (`droits`) — 12 droits, valeur parmi `reconnu` / `partiel` / `conteste` / `non_etabli` / `non_applicable`
+## 3. Grille des droits (`droits`) — 13 droits, valeur parmi `reconnu` / `partiel` / `conteste` / `non_etabli` / `non_applicable`
 
 `reconnu` = inscrit dans un instrument juridique national en vigueur et appliqué ; `partiel` = inscrit avec limites fortes (portée, tutelle, domaines restreints) ; `conteste` = inscrit mais suspendu, révoqué, non appliqué ou attaqué en justice ; `non_etabli` = on n'a pas trouvé de source qui l'établisse (état honnête, pas un « non ») ; `non_applicable` = sans objet.
 

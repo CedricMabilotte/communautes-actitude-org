@@ -11,7 +11,7 @@ Créé par Cedric Mabilotte. Licence : CC BY-NC-SA 4.0 (voir `LICENCE`).
 | Chemin | Contenu |
 |---|---|
 | `data/communautes/*.yml` | une fiche par communauté (format : `docs/exemple-fiche.yml`) |
-| `docs/cadre.md` | le cadre de description : critère d'entrée, types, 12 droits, règle du degré |
+| `docs/cadre.md` | le cadre de description : critère d'entrée, types, 13 droits, règle du degré |
 | `pages/*.md` | pages éditoriales (méthode, droit de réponse, biais…) |
 | `data/dossiers/*.yml` | dossiers thématiques (format : `docs/format-dossier.yml`) |
 | `assets/` | CSS, JS, polices auto-hébergées, fond de carte, vignettes de partage |

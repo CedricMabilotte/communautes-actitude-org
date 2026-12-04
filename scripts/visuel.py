@@ -7,9 +7,8 @@ Les deux sont rendus dans la page ; la feuille de style montre celui du thème a
 import html, math
 
 import os
-# Scission consultation / consentement : rubrique `consultation` ajoutée avant `consentement`, derrière un drapeau
-# tant que les fiches ne sont pas migrées (ATLAS_CONSULTATION=1 pour l'activer ; défaut : 12 droits).
-CONSULT = os.environ.get("ATLAS_CONSULTATION") == "1"
+# Scission consultation / consentement (décision du 2026-12-04) : 13 droits, `consultation` placée avant `consentement`.
+CONSULT = True
 DKEYS = ["autogouvernement", "pouvoir_normatif", "justice_propre", "terres", "ressources", "consentement",
          "langue", "education", "fiscalite", "representation", "statut_personnel", "autodetermination_externe"]
 if CONSULT:
@@ -211,12 +210,12 @@ def big_dial(counts, n, short):
         parts.append(f'<circle cx="{cx}" cy="{cy}" r="{r:.1f}" fill="none" class="dring" stroke-width="1.6"/>')
     parts.append(f'<circle cx="{cx}" cy="{cy}" r="{rmax + .5}" fill="none" class="dstroke" stroke-width="1"/>')
     parts.append(f'<text class="dtot" x="{cx}" y="{cy - 4}" text-anchor="middle">{n} fiches</text>'
-                 f'<text class="dlab" x="{cx}" y="{cy + 18}" text-anchor="middle">12 droits</text>')
+                 f'<text class="dlab" x="{cx}" y="{cy + 18}" text-anchor="middle">13 droits</text>')
     for fi in range(4):
         a0 = fi * 90 + 3.5; a1 = fi * 90 + 90 - 3.5
         x0, y0 = _pt(cx, cy, r0 - 10, a0); x1, y1 = _pt(cx, cy, r0 - 10, a1)
         parts.append(f'<path d="M{x0:.1f},{y0:.1f}A{r0 - 10},{r0 - 10} 0 0 1 {x1:.1f},{y1:.1f}" fill="none" class="dacc" stroke-width="1.2"/>')
-    return (f'<svg class="bdial" viewBox="-40 0 {W + 80} {H}" role="img" aria-label="Cadran : pour chacun des douze droits, '
+    return (f'<svg class="bdial" viewBox="-40 0 {W + 80} {H}" role="img" aria-label="Cadran : pour chacun des treize droits, '
             f'la part des {n} fiches où il est inscrit dans un texte, puis partiel, puis remis en cause">{"".join(parts)}</svg>')
 
 

@@ -84,7 +84,7 @@ def card_land(d, landuri, portrait=False):
  <h1 style="font-size:{fs}px;margin-top:22px">{e(t)}</h1>
  <p class="ex" style="font-size:30px;margin-top:14px">{e(ex)}</p>
 </div>
-<p class="k" style="position:absolute;left:64px;top:408px;color:#595F52;font-size:20px">Les 12 droits</p>
+<p class="k" style="position:absolute;left:64px;top:408px;color:#595F52;font-size:20px">Les 13 droits</p>
 <div style="position:absolute;left:64px;top:436px">{cells(d)}</div>
 <div style="position:absolute;left:64px;top:502px;font:500 19px/1 J;color:#595F52">{legend(18)}</div>
 <div style="position:absolute;left:800px;top:64px;width:336px">
@@ -92,7 +92,7 @@ def card_land(d, landuri, portrait=False):
  <div class="lad" style="margin-top:44px">{ladder(d['degre'])}</div>
  <p class="dl"><b>{d['degre']}/5</b>{e(lbl)}</p>
 </div>
-<div class="foot" style="left:64px;right:64px;top:568px"><span>{foot_txt} · 12 droits examinés</span><b><span class="mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Communautés reconnues</b></div>"""
+<div class="foot" style="left:64px;right:64px;top:568px"><span>{foot_txt} · 13 droits examinés</span><b><span class="mark"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>Communautés reconnues</b></div>"""
         return doc(1200, 630, inner)
     fs = fit(t, 104, 14)
     big = "".join(f'<div style="display:flex;flex-direction:column;gap:8px;align-items:center">{V.pic(k, d["droits"][k]["valeur"], 84)}<span style="font:500 17px/1.1 J;color:#50555A;text-align:center;height:38px">{e(l)}</span></div>' for k, l, _ in g.DROITS)
@@ -152,7 +152,7 @@ def main():
             for dos in g.charger_dossiers({f["uid"] for f in fiches}):
                 sub = [x for x in fiches if x["uid"] in {c.get("atlas_uid") for c in dos.get("cas") or []}] or fiches
                 shot(card_generic(dos["titre"] if len(dos["titre"]) < 60 else dos["titre"].split(":")[0], f'Dossier thématique · {len(dos.get("cas") or [])} cas', sub, landuri), 1200, 630, CARDS / f"_dossier-{dos['slug']}.jpg")
-            shot(card_generic("Douze droits, côte à côte", "Tableau comparatif des droits d'autonomie de chaque communauté de l’atlas.", fiches, landuri), 1200, 630, CARDS / "_comparer.jpg")
+            shot(card_generic("Treize droits, côte à côte", "Tableau comparatif des droits d'autonomie de chaque communauté de l’atlas.", fiches, landuri), 1200, 630, CARDS / "_comparer.jpg")
         # Vignettes incrémentales : on ne refait que les fiches dont les données ou le gabarit ont changé.
         import hashlib, json as _json
         hfile = ROOT / "assets" / "cards-src" / "hashes.json"

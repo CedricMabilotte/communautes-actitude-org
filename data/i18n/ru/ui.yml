@@ -78,13 +78,13 @@ Deux conditions pour entrer: Два условия для включения
 Données ouvertes: Открытые данные
 Dossiers: Досье
 Dossiers thématiques: Тематические досье
-Douze droits: Двенадцать прав
-Douze droits, {n} communautés: 'Двенадцать прав, сообществ: {n}'
+Treize droits: Тринадцать прав
+Treize droits, {n} communautés: 'Тринадцать прав, сообществ: {n}'
 Droit de réponse: Право на ответ
 Droit inscrit: Закреплённое право
 Déclaration sur les droits des paysans: Декларация о правах крестьян
 Déclaration sur les droits des peuples autochtones: Декларация о правах коренных народов
-'Empreinte des 12 droits : {n} inscrits dans un texte, {p} partiels': 'Профиль 12 прав: закреплено в тексте — {n}, частично — {p}'
+'Empreinte des 13 droits : {n} inscrits dans un texte, {p} partiels': 'Профиль 13 прав: закреплено в тексте — {n}, частично — {p}'
 Engagement contraignant: Обязывающее обязательство
 Europe: Европа
 Faire ses propres règles: Создавать собственные правила
@@ -127,10 +127,10 @@ Le droit figure dans un texte en vigueur (constitution, loi, statut, accord) et 
 : 'Приоритет имеет французский текст: эта страница является переводом и может отличаться от оригинала. Примечания о правах, хронологии, источники и некоторые досье остаются на французском, пока не переведены.'
 Le texte existe mais il est suspendu, abrogé en partie, attaqué en justice ou pas mis en œuvre.: Текст существует, но приостановлен, частично отменён, оспаривается в суде или не выполняется.
 Les communautés par État: Сообщества по государствам
-Les deux conditions d'entrée, les sept types de communautés, les douze droits et la règle de calcul du degré d'autonomie.: Два условия включения, семь типов сообществ, двенадцать прав и правило расчёта степени автономии.
-Les douze droits: Двенадцать прав
-Les douze droits d'autonomie, côte à côte, pour toutes les communautés de l'atlas.: Двенадцать прав автономии бок о бок для всех сообществ атласа.
-Les douze droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.: Двенадцать прав, тексты, признание в ООН и то, что применяется на деле.
+Les deux conditions d'entrée, les sept types de communautés, les treize droits et la règle de calcul du degré d'autonomie.: Два условия включения, семь типов сообществ, тринадцать прав и правило расчёта степени автономии.
+Les treize droits: Тринадцать прав
+Les treize droits d'autonomie, côte à côte, pour toutes les communautés de l'atlas.: Тринадцать прав автономии бок о бок для всех сообществ атласа.
+Les treize droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.: Тринадцать прав, тексты, признание в ООН и то, что применяется на деле.
 ? Les fiches de l'atlas rangées par État. Une communauté présente dans plusieurs États apparaît sous chacun d'eux. Chaque trait coloré est une fiche, du degré le plus haut au plus bas.
 : Карточки атласа, сгруппированные по государствам. Сообщество, присутствующее в нескольких государствах, указано под каждым из них. Каждая цветная черта — одна карточка, от самой высокой степени к самой низкой.
 Les {n} fiches de l'atlas rangées par État et par région.: Карточки атласа ({n}), сгруппированные по государствам и регионам.
@@ -191,7 +191,7 @@ Statut d'autonomie: Статус автономии
 Statut ou citoyenneté propre: Собственный статус или гражданство
 Système régional: Региональная система
 Tableau comparatif: Сравнительная таблица
-Tableau comparatif des douze droits: Сравнительная таблица двенадцати прав
+Tableau comparatif des treize droits: Сравнительная таблица тринадцати прав
 Terres: Земли
 Terres et territoire: Земли и территория
 Territoire non autonome: Несамоуправляющаяся территория

@@ -43,8 +43,8 @@ Mise à jour: Last updated
 Monde: World
 Mécanisme: Mechanism
 Page introuvable: Page not found
-? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
-: 'No one sets the degree by hand. The site’s generation program derives it from the twelve values, using the following rule, read from top to bottom: the first condition met gives the degree. Only the values “written into a text” and “partial” count.'
+? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des treize valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
+: 'No one sets the degree by hand. The site’s generation program derives it from the thirteen values, using the following rule, read from top to bottom: the first condition met gives the degree. Only the values “written into a text” and “partial” count.'
 Principale: Main
 Projection Equal Earth: Equal Earth projection
 Question posée: Question asked
@@ -59,7 +59,7 @@ Textes de référence: Reference texts
 : 'One dot per community; the lighter the dot, the higher the calculated degree of autonomy. Background: Natural Earth 1:110m coastlines, State borders shown on zooming in.'
 ? 'Un type principal par fiche, d''autres possibles. Le type reprend le vocabulaire de l''instrument qui fonde la reconnaissance : un même peuple peut relever de plusieurs.'
 : 'One main type per entry, others possible. The type takes up the vocabulary of the instrument that grounds the recognition: one and the same people may fall under several.'
-Valeur de chacun des douze droits, par communauté: Value of each of the twelve rights, by community
+Valeur de chacun des treize droits, par communauté: Value of each of the thirteen rights, by community
 Vue du monde entier: View of the whole world
 Zoom de la carte: Map zoom
 Zoomer: Zoom in
@@ -68,8 +68,8 @@ Zoomer: Zoom in
 '{n} communautés de l''atlas en {nom} : droits d''autonomie inscrits dans le droit de l''État, textes et sources.': '{n} communities of the atlas in {nom}: autonomy rights written into State law, texts and sources.'
 ? 'Études thématiques : une question suivie à travers les communautés de l''atlas, avec les textes, les institutions et ce qui s''applique réellement.'
 : 'Thematic studies: one question followed across the communities of the atlas, with the texts, the institutions and what actually applies.'
-? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : douze droits examinés, textes et sources.'
-: 'A public atlas of officially recognised peoples and communities that hold autonomy rights under their State’s law: twelve rights examined, texts and sources.'
+? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : treize droits examinés, textes et sources.'
+: 'A public atlas of officially recognised peoples and communities that hold autonomy rights under their State’s law: thirteen rights examined, texts and sources.'
 '{n} cas': '{n} cases'
 degré {i}: degree {i}
 'degré {i} : {c}': 'degree {i}: {c}'

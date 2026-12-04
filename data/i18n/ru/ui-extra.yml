@@ -43,8 +43,8 @@ Mise à jour: Дата обновления
 Monde: Мир
 Mécanisme: Механизм
 Page introuvable: Страница не найдена
-? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
-: 'Никто не задаёт степень вручную. Программа генерации сайта выводит её из двенадцати значений по следующему правилу, читаемому сверху вниз: первое выполненное условие определяет степень. Учитываются только значения «закреплено в тексте» и «частично».'
+? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des treize valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
+: 'Никто не задаёт степень вручную. Программа генерации сайта выводит её из тринадцати значений по следующему правилу, читаемому сверху вниз: первое выполненное условие определяет степень. Учитываются только значения «закреплено в тексте» и «частично».'
 Principale: Основное
 Projection Equal Earth: Проекция Equal Earth
 Question posée: Поставленный вопрос
@@ -59,7 +59,7 @@ Textes de référence: Базовые тексты
 : 'Одна точка на общину; чем светлее точка, тем выше вычисленная степень автономии. Фон: береговые линии Natural Earth 1:110 м; границы государств показываются при увеличении.'
 ? 'Un type principal par fiche, d''autres possibles. Le type reprend le vocabulaire de l''instrument qui fonde la reconnaissance : un même peuple peut relever de plusieurs.'
 : 'Один основной тип на карточку, возможны и другие. Тип воспроизводит словарь документа, на котором основано признание: один и тот же народ может подпадать под несколько типов.'
-Valeur de chacun des douze droits, par communauté: Значение каждого из двенадцати прав по общинам
+Valeur de chacun des treize droits, par communauté: Значение каждого из тринадцати прав по общинам
 Vue du monde entier: Вид на весь мир
 Zoom de la carte: Масштаб карты
 Zoomer: Увеличить
@@ -68,8 +68,8 @@ Zoomer: Увеличить
 '{n} communautés de l''atlas en {nom} : droits d''autonomie inscrits dans le droit de l''État, textes et sources.': '{n} общин атласа в стране «{nom}»: права автономии, закреплённые в праве государства, тексты и источники.'
 ? 'Études thématiques : une question suivie à travers les communautés de l''atlas, avec les textes, les institutions et ce qui s''applique réellement.'
 : 'Тематические исследования: один вопрос, прослеженный по общинам атласа, с текстами, институтами и тем, что применяется на деле.'
-? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : douze droits examinés, textes et sources.'
-: 'Публичный атлас официально признанных народов и общин, обладающих правами автономии по праву своего государства: двенадцать рассмотренных прав, тексты и источники.'
+? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : treize droits examinés, textes et sources.'
+: 'Публичный атлас официально признанных народов и общин, обладающих правами автономии по праву своего государства: тринадцать рассмотренных прав, тексты и источники.'
 '{n} cas': 'Случаев: {n}'
 degré {i}: степень {i}
 'degré {i} : {c}': 'степень {i}: {c}'

@@ -200,9 +200,6 @@ def charger():
         if d["type"] not in TYPES: fail(f"{uid} : type inconnu {d['type']}")
         if d["region"] not in REGIONS: fail(f"{uid} : région inconnue")
         if d.get("base", "territoriale") not in BASES: fail(f"{uid} : base inconnue")
-        if V.CONSULT and "consultation" not in d["droits"] and "consentement" in d["droits"]:
-            # transition : tant que la fiche n'est pas migrée, la consultation reprend la valeur de l'ancienne rubrique
-            d["droits"]["consultation"] = dict(d["droits"]["consentement"])
         for k in DKEYS:
             r = d["droits"].get(k)
             if not r or r.get("valeur") not in VALEURS:
@@ -282,7 +279,7 @@ def fp(d, lg=False):
     v = vals_of(d)
     n = list(v.values()).count("reconnu"); p = list(v.values()).count("partiel")
     labels = {k: f"{tr(LBLS[k])} : {tr(VALEURS[v[k]])}" for k in DKEYS}
-    aria = t("Empreinte des 12 droits : {n} inscrits dans un texte, {p} partiels", n=n, p=p)
+    aria = t("Empreinte des 13 droits : {n} inscrits dans un texte, {p} partiels", n=n, p=p)
     if lg:
         return (f'<div class="bigfp" role="img" aria-label="{aria}"><span class="only-light">{V.matrix(v, labels, 40)}</span>'
                 f'<span class="only-dark">{V.fiche_dial(v, courts())}</span></div>')
@@ -631,7 +628,7 @@ def fiche_html(d):
 <dl class="facts">{facts}</dl></div>
 </header>
 
-<h2 id="droits">{t("Les douze droits")}</h2>
+<h2 id="droits">{t("Les treize droits")}</h2>
 {legende_etats()}
 {fp(d, lg=True)}
 <ul class="grid12" style="margin-top:20px">{''.join(items)}</ul>
@@ -663,7 +660,7 @@ def fiche_html(d):
           "copyrightHolder": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL,
           "isPartOf": {"@type": "WebSite", "name": "Communautés reconnues", "url": BASE + "/"},
           "about": {"@type": "Place", "name": d.get("territoire") or d["nom"], "geo": {"@type": "GeoCoordinates", "latitude": d["coord"][0], "longitude": d["coord"][1]}}}
-    desc = f'{d["nom"]} ({etl(d["etats"])}) : {tr(DEGRES[d["degre"]][1]).lower()}. ' + t("Les douze droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.")
+    desc = f'{d["nom"]} ({etl(d["etats"])}) : {tr(DEGRES[d["degre"]][1]).lower()}. ' + t("Les treize droits, les textes, la reconnaissance à l'ONU et ce qui s'applique réellement.")
     return page(f'/c/{d["uid"]}/', d["titre"], desc, body, og_img=f'/assets/cards/{d["uid"]}.jpg', og_type="article", jsonld=jl, scripts=("/assets/share.js",))
 
 def howto(fiches):
@@ -844,7 +841,7 @@ def index_html(fiches):
     jl = {"@context": "https://schema.org", "@type": "WebSite", "name": "Communautés reconnues", "url": BASE + "/", "inLanguage": i18n.cur,
           "description": "Atlas des droits d'autonomie inscrits dans le droit national pour les peuples et communautés officiellement reconnus.",
           "author": {"@type": "Person", "name": "Cedric Mabilotte"}, "copyrightHolder": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL}
-    return page("/", t("Communautés reconnues — qui décide ici ?"), t("Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d'autonomie dans le droit de leur État : douze droits examinés, textes et sources."),
+    return page("/", t("Communautés reconnues — qui décide ici ?"), t("Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d'autonomie dans le droit de leur État : treize droits examinés, textes et sources."),
                 body, jsonld=jl, scripts=("/assets/fp.js", "/assets/app.js", "/assets/map.js"))
 
 def comparer_html(fiches):
@@ -854,15 +851,15 @@ def comparer_html(fiches):
         cells = "".join(f'<td class="c" data-v="{VRANK[f["droits"][k]["valeur"]]}" data-k="{k}" data-x="{f["droits"][k]["valeur"]}"><a href="/c/{f["uid"]}/#d-{k}" title="{e(l)} : {e(VALEURS[f["droits"][k]["valeur"]])}"><span class="visually-hidden">{e(VALEURS[f["droits"][k]["valeur"]])}</span></a></td>' for k, l, _ in DROITS)
         rows.append(f'<tr data-region="{f["region"]}" data-q="{e(cle_tri(" ".join([f["titre"], f["nom"]] + f["etats"])))}"><th scope="row" class="nm"><a href="/c/{f["uid"]}/">{e(f["titre"])}</a></th>{cells}<td class="d" data-v="{f["degre"]}">{dg(f["degre"], label=False)}</td></tr>')
     body = f"""<div class="wrap">
-<header style="padding:44px 0 8px"><p class="kicker">{t("Tableau comparatif")}</p><h1>{t("Douze droits, {n} communautés", n=len(fiches))}</h1>
+<header style="padding:44px 0 8px"><p class="kicker">{t("Tableau comparatif")}</p><h1>{t("Treize droits, {n} communautés", n=len(fiches))}</h1>
 <p class="lede prose">{t("Chaque ligne est une fiche, chaque colonne un droit. Cliquer sur l'intitulé d'une colonne trie les communautés selon ce droit ; cliquer sur une case ouvre le droit dans la fiche.")}</p></header>
 <form class="filters cmpf" role="search" onsubmit="return false"><label>{t("Rechercher")}<input type="search" data-cq placeholder="{t("Nom, État…")}" autocomplete="off"></label><label>{t("Région")}<select data-cr><option value="">{t("Toutes")}</option>{''.join(f'<option value="{k}">{e(v)}</option>' for k, v in REGIONS.items())}</select></label><span class="muted sans" data-cc aria-live="polite"></span></form>
 {legende_etats()}
-<div class="cmpwrap"><table class="cmp" data-cmp><caption class="visually-hidden">{t("Valeur de chacun des douze droits, par communauté")}</caption>
+<div class="cmpwrap"><table class="cmp" data-cmp><caption class="visually-hidden">{t("Valeur de chacun des treize droits, par communauté")}</caption>
 <thead><tr><th scope="col" class="nm"><button type="button" data-col="name" style="writing-mode:horizontal-tb;transform:none">{t("Communauté")}</button></th>{head}<th scope="col"><button type="button" data-col="12">{t("Degré")}</button></th></tr></thead>
 <tbody>{''.join(rows)}</tbody></table></div>
 </div>"""
-    return page("/comparer/", t("Tableau comparatif des douze droits"), t("Les douze droits d'autonomie, côte à côte, pour toutes les communautés de l'atlas."), body, og_img="/assets/cards/_comparer.jpg", scripts=("/assets/fp.js", "/assets/compare.js"))
+    return page("/comparer/", t("Tableau comparatif des treize droits"), t("Les treize droits d'autonomie, côte à côte, pour toutes les communautés de l'atlas."), body, og_img="/assets/cards/_comparer.jpg", scripts=("/assets/fp.js", "/assets/compare.js"))
 
 def cadre_html(fiches):
     cnt = lambda key, val: sum(1 for f in fiches if f[key] == val)
@@ -886,18 +883,18 @@ def cadre_html(fiches):
 <table class="plain"><thead><tr><th>{t("Type")}</th><th>{t("Fiches")}</th></tr></thead><tbody>{types}</tbody></table>
 <h2 id="onu">{t("La reconnaissance aux Nations unies n'a pas toujours la même force")}</h2>
 <table class="plain"><thead><tr><th>{t("Mécanisme")}</th><th>{t("Force")}</th></tr></thead><tbody>{meca}</tbody></table>
-<h2 id="grille">{t("Douze droits")}</h2>
+<h2 id="grille">{t("Treize droits")}</h2>
 <table class="plain"><thead><tr><th>{t("Droit")}</th><th>{t("Question posée")}</th></tr></thead><tbody>{droits}</tbody></table>
 <h3>{t("Cinq valeurs")}</h3>
 <table class="plain"><tbody>{vals}</tbody></table>
 <h2 id="degre">{t("Le degré d'autonomie se calcule")}</h2>
-<p class="prose">{t("Personne ne fixe le degré à la main. Le programme de génération du site l'établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.")}</p>
+<p class="prose">{t("Personne ne fixe le degré à la main. Le programme de génération du site l'établit à partir des treize valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.")}</p>
 <table class="plain"><thead><tr><th></th><th>{t("Degré")}</th><th>{t("Condition")}</th><th>{t("Fiches")}</th></tr></thead><tbody>{degres}</tbody></table>
 <p class="prose muted">{t("Le degré mesure ce que disent les textes. Ce qui se passe réellement est noté à part, dans la rubrique « Ce qui s'applique réellement » de chaque fiche, avec sa source.")}</p>
 <h2 id="base">{t("Territoire ou personnes")}</h2>
 <p class="prose">{t("Certaines autonomies s'attachent à un territoire, d'autres aux personnes, où qu'elles vivent : les parlements sámi sont élus sur une liste électorale propre, les communautés nationales italienne et hongroise de Slovénie se gouvernent elles-mêmes sur une zone de peuplement. La fiche l'indique sous « Base », indépendamment du degré.")}</p>
 </div>"""
-    return page("/cadre/", t("Le cadre de description"), t("Les deux conditions d'entrée, les sept types de communautés, les douze droits et la règle de calcul du degré d'autonomie."), body)
+    return page("/cadre/", t("Le cadre de description"), t("Les deux conditions d'entrée, les sept types de communautés, les treize droits et la règle de calcul du degré d'autonomie."), body)
 
 VD = {"reconnu": "Le droit figure dans un texte en vigueur (constitution, loi, statut, accord) et il est appliqué par l'État.",
       "partiel": "Le droit figure dans un texte, avec des limites fortes : domaines restreints, tutelle de l'État, portée réduite.",

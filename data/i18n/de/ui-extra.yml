@@ -43,8 +43,8 @@ Mise à jour: Letzte Aktualisierung
 Monde: Welt
 Mécanisme: Mechanismus
 Page introuvable: Seite nicht gefunden
-? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des douze valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
-: 'Niemand legt den Grad von Hand fest. Das Programm zur Erzeugung der Website leitet ihn aus den zwölf Werten ab, nach folgender Regel, von oben nach unten gelesen: Die erste erfüllte Bedingung ergibt den Grad. Nur die Werte „in einem Text verankert“ und „teilweise“ zählen.'
+? 'Personne ne fixe le degré à la main. Le programme de génération du site l''établit à partir des treize valeurs, selon la règle suivante, lue de haut en bas : la première condition remplie donne le degré. Seules les valeurs « inscrit dans un texte » et « partiel » comptent.'
+: 'Niemand legt den Grad von Hand fest. Das Programm zur Erzeugung der Website leitet ihn aus den dreizehn Werten ab, nach folgender Regel, von oben nach unten gelesen: Die erste erfüllte Bedingung ergibt den Grad. Nur die Werte „in einem Text verankert“ und „teilweise“ zählen.'
 Principale: Hauptnavigation
 Projection Equal Earth: Equal-Earth-Projektion
 Question posée: Gestellte Frage
@@ -59,7 +59,7 @@ Textes de référence: Referenztexte
 : 'Ein Punkt pro Gemeinschaft; je heller der Punkt, desto höher der berechnete Autonomiegrad. Hintergrund: Küstenlinien von Natural Earth 1:110 m; Staatsgrenzen beim Hineinzoomen.'
 ? 'Un type principal par fiche, d''autres possibles. Le type reprend le vocabulaire de l''instrument qui fonde la reconnaissance : un même peuple peut relever de plusieurs.'
 : 'Ein Haupttyp pro Eintrag, weitere möglich. Der Typ übernimmt das Vokabular des Instruments, das die Anerkennung begründet: Ein und dasselbe Volk kann unter mehrere fallen.'
-Valeur de chacun des douze droits, par communauté: Wert jedes der zwölf Rechte, nach Gemeinschaft
+Valeur de chacun des treize droits, par communauté: Wert jedes der dreizehn Rechte, nach Gemeinschaft
 Vue du monde entier: Ansicht der ganzen Welt
 Zoom de la carte: Kartenzoom
 Zoomer: Hineinzoomen
@@ -68,8 +68,8 @@ Zoomer: Hineinzoomen
 '{n} communautés de l''atlas en {nom} : droits d''autonomie inscrits dans le droit de l''État, textes et sources.': '{n} Gemeinschaften des Atlas in {nom}: im Recht des Staates verankerte Autonomierechte, Texte und Quellen.'
 ? 'Études thématiques : une question suivie à travers les communautés de l''atlas, avec les textes, les institutions et ce qui s''applique réellement.'
 : 'Themenstudien: eine Frage, verfolgt durch die Gemeinschaften des Atlas, mit den Texten, den Institutionen und dem, was tatsächlich gilt.'
-? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : douze droits examinés, textes et sources.'
-: 'Öffentlicher Atlas der amtlich anerkannten Völker und Gemeinschaften, die nach dem Recht ihres Staates Autonomierechte besitzen: zwölf untersuchte Rechte, Texte und Quellen.'
+? 'Atlas public des peuples et communautés officiellement reconnus qui disposent de droits d''autonomie dans le droit de leur État : treize droits examinés, textes et sources.'
+: 'Öffentlicher Atlas der amtlich anerkannten Völker und Gemeinschaften, die nach dem Recht ihres Staates Autonomierechte besitzen: dreizehn untersuchte Rechte, Texte und Quellen.'
 '{n} cas': '{n} Fälle'
 degré {i}: Grad {i}
 'degré {i} : {c}': 'Grad {i}: {c}'
