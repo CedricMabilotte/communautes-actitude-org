@@ -70,7 +70,8 @@ Chaque entrée : `{mecanisme, detail, annee, source}` — `source` est une URL o
 | `justice_propre` | Justice propre | Existe-t-il une juridiction propre ou une reconnaissance de la justice coutumière ? |
 | `terres` | Terres et territoire | Propriété ou maîtrise collective des terres, inaliénabilité ? |
 | `ressources` | Ressources naturelles | Contrôle ou partage des ressources (sous-sol, eau, forêts, pêche) ? |
-| `consentement` | Consultation et consentement | Obligation de consulter / consentement libre, préalable et éclairé ? |
+| `consultation` | Être consulté | Obligation de consulter la communauté, ou son organe, avant une mesure ou un projet qui la touche ? |
+| `consentement` | Donner son accord | Accord libre, préalable et éclairé exigé avant la mesure, ou droit de veto ? |
 | `langue` | Langue | Langue officielle ou co-officielle sur le territoire ? |
 | `education` | Éducation | Système éducatif propre ou maîtrisé ? |
 | `fiscalite` | Fiscalité et budget | Pouvoir fiscal ou budget propre garanti ? |
@@ -89,7 +90,11 @@ Chaque droit : `{valeur, note, source}`. `note` = une phrase factuelle qui cite 
 ## 3 ter. Cas limites, rendus explicites (2026-12-04)
 Règles appliquées pendant le chantier qualité du 2026-12-04, jusqu'ici implicites. Chacune a été lue sur des cas réels ; les cas encore ouverts sont listés à la fin.
 **Appliquées**
-- **Consultation et consentement.** Une simple obligation de consulter donne `partiel`. `reconnu` exige un consentement ou un accord requis avant la mesure (ou un droit de veto). Une consultation réservée à un organe consultatif, sans effet juridique, reste `non_etabli`. La rubrique sera scindée en deux (décision du 2026-12-04, voir plus bas).
+- **Consultation (`consultation`).** `reconnu` : un texte oblige à consulter la communauté ou son organe sur les mesures et projets qui la touchent, en général. `partiel` : l'obligation est limitée à un secteur ou à des cas précis, ou elle passe par un organe consultatif de la communauté ou de la région, dont l'avis est rendu sans effet obligatoire. `conteste` : l'obligation est inscrite mais sa mise en œuvre est contestée. Un organe qui ne fait que donner un avis à l'État, sans lien avec la communauté, reste `non_etabli`.
+- **Consentement (`consentement`).** `reconnu` : un accord est requis avant la mesure, ou un droit de veto existe. `partiel` : l'accord est requis seulement pour un objet ou un cas limité (limites du territoire, un type de contrat, une réinstallation). Une consultation, même obligatoire, ne donne jamais de consentement.
+- **Le consentement inclut la consultation** (décision du 2026-12-04). Quand l'accord de la communauté est exigé, `consultation` reçoit la même valeur et cite le texte qui prévoit l'information ou la réunion préalable.
+- **Vetos sur le statut.** L'accord exigé pour modifier le statut d'autonomie (Catalogne, Åland, Navarre, Curaçao, minorités de Slovénie…) reste classé en `consentement`, sans remplir `consultation`. Cas à rouvrir : rubrique à part ou sortie du cadran.
+- **Avis d'organes institutionnels.** L'avis d'une assemblée ou d'un conseil de la communauté ou de la région (Sicile, Sardaigne, Jura bernois) compte comme `consultation`, au cas par cas.
 - **Droit inscrit mais non appliqué.** `conteste`, jamais `non_etabli` : le texte existe, c'est son application qui manque. Ne pas mêler les deux.
 - **Droit qui n'a pas d'objet dans le régime.** `non_applicable` quand le régime ne porte que sur une ressource ou un lieu (forêt communautaire, zone de pêche, réserve) et qu'un droit de la grille n'a pas de sens pour lui : langue, éducation, statut personnel, autodétermination externe. Ce n'est pas un jugement sur l'État : un régime de gestion forestière n'a pas à avoir de langue.
 - **Organe consultatif seul.** Il ne fait ni `autogouvernement` ni `pouvoir_normatif` (cf. §0).
@@ -99,7 +104,7 @@ Règles appliquées pendant le chantier qualité du 2026-12-04, jusqu'ici implic
 - **Datation de l'effectivité.** « État au <date> » ne s'écrit que sur une source datée ; sinon « au <date de la source> » ou « suite non vérifiée ».
 - **Champ `source`.** Une URL ou une liste d'URL (décision du 2026-12-04). Un fait qui s'appuie sur deux textes cite les deux.
 **Décidé, pas encore appliqué**
-- **Scission du consentement** (décision du 2026-12-04) : deux rubriques, consultation d'une part, consentement libre, préalable et éclairé d'autre part. Migration à faire par étapes : étude d'impact sur le degré calculé, les pictogrammes, les traductions, puis fiches.
+- **Scission du consentement** (décision du 2026-12-04) : en cours. Code prêt (drapeau `ATLAS_CONSULTATION=1`), échantillon de 39 fiches migré ; reste le reste des fiches, les traductions des libellés, puis la bascule du drapeau.
 **Ouverts (à arbitrer)**
 - Les « Sixth Schedule » indiennes : `pouvoir_normatif` et `justice_propre` « reconnu » pour tous les conseils, ou graduer.
 - L'éducation des communautés autonomes espagnoles (Aragon et sept autres fiches codées `reconnu`).
