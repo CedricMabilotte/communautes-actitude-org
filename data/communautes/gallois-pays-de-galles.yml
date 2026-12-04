@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "partiel", note: "Le Parlement du Royaume-Uni ne légifère pas normalement dans les matières dévolues sans le consentement du Senedd, Government of Wales Act 2006, s. 107, al. 6 (ajouté en 2017) ; disposition sans force obligatoire devant les tribunaux.", source: "https://www.legislation.gov.uk/ukpga/2006/32/section/107"}
   langue: {valeur: "reconnu", note: "Le gallois a un statut officiel au pays de Galles, Welsh Language (Wales) Measure 2011, s. 1 ; la loi crée un commissaire à la langue galloise (s. 1, al. 2, f).", source: "https://www.legislation.gov.uk/mwa/2011/1/section/1"}
   education: {valeur: "reconnu", note: "L'éducation ne figure pas parmi les matières réservées (compétences gardées par Londres), Government of Wales Act 2006, annexe 7A ; le Senedd a adopté le Welsh Language and Education (Wales) Act 2025, qui inscrit l'objectif d'au moins un million de locuteurs du gallois en 2050 (s. 1).", source: "https://www.legislation.gov.uk/ukpga/2006/32/schedule/7A"}

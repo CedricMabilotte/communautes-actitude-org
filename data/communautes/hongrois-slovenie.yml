@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "reconnu", note: "Les lois et actes qui concernent exclusivement l'exercice des droits constitutionnels et la situation des communautés nationales ne peuvent être adoptés sans le consentement de leurs représentants, Constitution, art. 64, dernier alinéa.", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}
   langue: {valeur: "reconnu", note: "Le hongrois est langue officielle dans les communes où vit la communauté hongroise, Constitution, art. 11.", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}
   education: {valeur: "partiel", note: "Droit à l'éducation dans sa langue et à créer des établissements, Constitution, art. 64, al. 1 ; en 2022-2023, neuf écoles maternelles, cinq écoles primaires et un lycée bilingues slovène-hongrois fonctionnent dans le Prekmurje (Institut d'études ethniques) ; aucun système scolaire dont la communauté fixe les programmes ou gère le réseau.", source: "https://inv.si/en/madzarska-narodna-skupnost/"}
