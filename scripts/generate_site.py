@@ -200,7 +200,7 @@ def charger():
             r = d["droits"].get(k)
             if not r or r.get("valeur") not in VALEURS:
                 fail(f"{uid} : droit {k} absent ou valeur invalide")
-            if r["valeur"] in ("reconnu", "partiel", "conteste") and not (r.get("note") and str(r.get("source", "")).startswith("http")):
+            if r["valeur"] in ("reconnu", "partiel", "conteste") and not (r.get("note") and any(str(u).startswith("http") for u in lst(r.get("source")))):
                 fail(f"{uid} : droit {k} = {r['valeur']} sans note ni source")
         if d["effectivite"].get("valeur") not in EFFECT: fail(f"{uid} : effectivité invalide")
         for r in d.get("reconnaissance_onu", []):
@@ -405,9 +405,16 @@ def chiffres_html(d):
         lab = c.get("unite") if unit else label
         per = c.get("perimetre") or ""
         yr = f" · {c['annee']}" if c.get("annee") else ""
-        src = f' · {link(c["source"], "source")}' if c.get("source") else ""
+        src = (" · " + " · ".join(link(u, "source") for u in lst(c.get("source")))) if c.get("source") else ""
         items.append(f'<div class="ch"><b>{fmt_num(c["valeur"])}</b><span>{e(lab)}{yr}{src}</span>{("<small>" + e(per) + "</small>") if per else ""}</div>')
     return '<div class="chiffres">' + "".join(items) + "</div>"
+
+def lst(s):
+    """Un champ `source` peut être une URL ou une liste d'URL."""
+    return [] if not s else (list(s) if isinstance(s, (list, tuple)) else [s])
+
+def dom_links(s, sep=" · "):
+    return sep.join(link(u, domain(u)) for u in lst(s))
 
 def link(url, text):
     return f'<a href="{e(url)}" rel="noopener">{e(text)}</a>'
@@ -568,22 +575,22 @@ def fiche_html(d):
     items = []
     for k, lbl, q in DROITS:
         r = d["droits"][k]
-        src = f'<p class="src">{link(r["source"], t("Source :") + " " + domain(r["source"]))}</p>' if r.get("source") else ""
+        src = f'<p class="src">{t("Source :")} {dom_links(r["source"])}</p>' if r.get("source") else ""
         note = f"<p>{e(r['note'])}</p>" if r.get("note") else f'<p class="muted">{e(q)}</p>'
         items.append(f'<li id="d-{k}"><span class="ico"><span class="only-light">{V.pic(k, r["valeur"], 32)}</span><span class="only-dark">{V.dial(vals_of(d), 36, only=DKEYS.index(k))}</span></span><div><h3>{e(lbl)}</h3><p class="val">{e(VALEURS[r["valeur"]])}</p>{note}{src}</div></li>')
     reg = "".join(
         f'<li><span class="tag">{t("Système régional")}</span><strong>{e(MECA_REG[r["mecanisme"]])}</strong>{" · " + str(r["annee"]) if r.get("annee") else ""}<br>{e(r.get("detail", ""))}'
-        f'{" — " + link(r["source"], domain(r["source"])) if r.get("source") else ""}</li>'
+        f'{" — " + dom_links(r["source"]) if r.get("source") else ""}</li>'
         for r in d.get("reconnaissance_regionale") or [])
     rec_vide = "" if (d.get("reconnaissance_onu") or d.get("reconnaissance_regionale")) else '<li class="muted">' + t("Reconnaissance par l'État seulement : voir les textes nationaux.") + '</li>'
     un = "".join(
         f'<li><span class="tag{" t-contraignant" if MECA[r["mecanisme"]][1] == "contraignant" else ""}">{e(FORCE_TXT[MECA[r["mecanisme"]][1]])}</span>'
         f'<strong>{e(MECA[r["mecanisme"]][0])}</strong>{" · " + str(r["annee"]) if r.get("annee") else ""}<br>{e(r.get("detail", ""))}'
-        f'{" — " + link(r["source"], domain(r["source"])) if r.get("source") else ""}</li>'
+        f'{" — " + dom_links(r["source"]) if r.get("source") else ""}</li>'
         for r in d.get("reconnaissance_onu") or [])
     nat = "".join(
         f'<li><span class="tag">{e(NATURES.get(b.get("nature"), b.get("nature", "")))}</span><strong>{e(b.get("instrument", ""))}</strong>'
-        f'{" · " + str(b["annee"]) if b.get("annee") else ""}{" — " + link(b["source"], domain(b["source"])) if b.get("source") else ""}</li>'
+        f'{" · " + str(b["annee"]) if b.get("annee") else ""}{" — " + dom_links(b["source"]) if b.get("source") else ""}</li>'
         for b in d.get("base_nationale") or [])
     chrono = "".join(f'<li><b>{e(c.get("annee"))}</b><span>{e(c.get("evenement"))}</span></li>' for c in sorted(d.get("chronologie") or [], key=lambda c: str(c.get("annee"))))
     fia = d.get("fiabilite") or {}
@@ -630,7 +637,7 @@ def fiche_html(d):
 {tableau_html({"titre": tr("Les sites de ce régime"), "fichier": d["uid"] + ".csv"}, "sites") if (ROOT / "data" / "tables" / (d["uid"] + ".csv")).exists() else ""}
 {dossiers_liens(d)}
 <h2 id="application">{t("Ce qui s'applique réellement")}</h2>
-<div class="box prose"><p class="kicker" style="margin:0 0 6px">{e(EFFECT[eff['valeur']])}</p><p style="margin:0">{e(eff.get('note', ''))}</p>{('<p class="src sans" style="font-size:.78rem;margin:8px 0 0">' + link(eff['source'], 'Source : ' + domain(eff['source'])) + '</p>') if eff.get('source') else ''}</div>
+<div class="box prose"><p class="kicker" style="margin:0 0 6px">{e(EFFECT[eff['valeur']])}</p><p style="margin:0">{e(eff.get('note', ''))}</p>{('<p class="src sans" style="font-size:.78rem;margin:8px 0 0">' + 'Source : ' + dom_links(eff['source']) + '</p>') if eff.get('source') else ''}</div>
 
 {('<h2 id="chronologie">' + t("Chronologie") + '</h2><ol class="tl">' + chrono + '</ol>') if chrono else ''}
 
