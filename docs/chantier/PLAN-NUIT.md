@@ -16,3 +16,9 @@ Branche de travail : qualite-fr (jamais main). Rien n'est publié, rien n'est su
 
 ## Garde-fous
 Pas de push vers main, pas de déploiement, pas d'écriture hors du dépôt, pas de suppression. vieuxpc ne déploie que main : ne pas y toucher. Aucune mention d'IA dans les contenus. Si un build échoue après une application, annuler ce commit (git revert) et classer le lot en arbitrage. Disque : arrêter si moins de 5 Go libres.
+
+## Latitude donnée par Cedric (2026-12-04, en cours de nuit)
+« N'hésite pas à adapter les itérations afin de garantir la qualité. Si tu dois prendre plus de temps sur une étape, ou refaire un passage, pas de problème, décide au mieux. » Midi est donc un objectif, pas une limite : la qualité prime. Toute modification du plan (étape allongée, passage refait, ordre changé) est notée ici avec sa raison.
+
+## Journal des adaptations
+- 2026-12-04 : les grains incluent maintenant reconnaissance_onu et reconnaissance_regionale (764 grains) après les lots 09 et 11. Un lexique des valeurs de la grille (reconnu, partiel, non_etabli, non_applicable, conteste, effective) sera rédigé avant A3, car les valeurs ne suivent pas de règle commune (consentement « partiel » alors que la note dit « aucun consentement »).

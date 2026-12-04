@@ -24,6 +24,11 @@ def grains(d):
     for i, b in enumerate(d.get("base_nationale") or []):
         if isinstance(b, dict):
             yield {"id": f"{u}/base_nationale/{i}", "type": "instrument", "texte": b.get("instrument"), "nature": b.get("nature"), "annee": b.get("annee"), "source": b.get("source")}
+    for champ in ("reconnaissance_onu", "reconnaissance_regionale"):
+        for i, r in enumerate(d.get(champ) or []):
+            if isinstance(r, dict):
+                yield {"id": f"{u}/{champ}/{i}", "type": "reconnaissance", "texte": json.dumps(r, ensure_ascii=False), "source": r.get("source") or r.get("url")}
+
 
 def main():
     os.makedirs("_build/grains", exist_ok=True)
