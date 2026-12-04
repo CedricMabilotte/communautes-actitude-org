@@ -6,10 +6,17 @@ Les deux sont rendus dans la page ; la feuille de style montre celui du thème a
 """
 import html, math
 
+import os
+# Scission consultation / consentement : rubrique `consultation` ajoutée avant `consentement`, derrière un drapeau
+# tant que les fiches ne sont pas migrées (ATLAS_CONSULTATION=1 pour l'activer ; défaut : 12 droits).
+CONSULT = os.environ.get("ATLAS_CONSULTATION") == "1"
 DKEYS = ["autogouvernement", "pouvoir_normatif", "justice_propre", "terres", "ressources", "consentement",
          "langue", "education", "fiscalite", "representation", "statut_personnel", "autodetermination_externe"]
-FAM = [("inst", "Institutions", DKEYS[0:3]), ("terr", "Territoire", DKEYS[3:6]),
-       ("comp", "Compétences", DKEYS[6:9]), ("etat", "Rapport à l'État", DKEYS[9:12])]
+if CONSULT:
+    DKEYS.insert(DKEYS.index("consentement"), "consultation")
+_c = 1 if CONSULT else 0
+FAM = [("inst", "Institutions", DKEYS[0:3]), ("terr", "Territoire", DKEYS[3:6 + _c]),
+       ("comp", "Compétences", DKEYS[6 + _c:9 + _c]), ("etat", "Rapport à l'État", DKEYS[9 + _c:12 + _c])]
 FAM_OF = {k: f for f, _, ks in FAM for k in ks}
 
 def e(s):
@@ -43,6 +50,8 @@ P = {
                     "M6.4,12.6H18.6V16.4L16.4,19.4H8.8L6.4,16.4Z"
                     "M6.4,15.6L2.9,11.4A1.3,1.3 0 0 1 4.9,9.8L7.6,12.9Z"
                     "M8.6,20.2H16.4V22.6H8.6Z",
+    # dialogue : deux bulles qui se répondent (consultation)
+    "consultation": "M1.5,3H13.5V11H7.5L4.2,14.2V11H1.5Z M10.5,12.4H22.5V20.4H19.8V23.6L16.5,20.4H10.5Z",
     # bulle : parole, deux lignes en réserve
     "langue": "M2,3.5H22V16.5H11.5L6,21.5V16.5H2Z M5.5,7.4V9H18.5V7.4Z M5.5,11V12.6H14V11Z",
     # livre : ouvert, pages en biais, tranche
@@ -115,8 +124,12 @@ def sector(cx, cy, r0, r1, a0, a1):
 
 
 def seg_angles(i, small=1.4, big=4.5):
-    a0 = i * 30 + (big if i % 3 == 0 else small)
-    a1 = (i + 1) * 30 - (big if i % 3 == 2 else small)
+    n = len(DKEYS)
+    st = 360 / n
+    deb = {sum(len(ks) for _, _, ks in FAM[:j]) for j in range(len(FAM))}
+    fin = {sum(len(ks) for _, _, ks in FAM[:j + 1]) - 1 for j in range(len(FAM))}
+    a0 = i * st + (big if i in deb else small)
+    a1 = (i + 1) * st - (big if i in fin else small)
     return a0, a1
 
 

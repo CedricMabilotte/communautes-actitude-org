@@ -38,6 +38,10 @@ DROITS = [
     ("statut_personnel", "Statut ou citoyenneté propre", "Citoyenneté locale, droit de domicile, statut civil coutumier."),
     ("autodetermination_externe", "Choisir son statut", "Un référendum d'indépendance ou un droit de sécession prévu par un texte."),
 ]
+if V.CONSULT:
+    DROITS.insert([d[0] for d in DROITS].index("consentement"),
+                  ("consultation", "Être consulté", "Une obligation de consulter la communauté avant une mesure ou un projet qui la touche."))
+    DROITS[[d[0] for d in DROITS].index("consentement")] = ("consentement", "Donner son accord", "Un accord libre, préalable et éclairé exigé avant la mesure ou le projet.")
 DKEYS = [d[0] for d in DROITS]
 VALEURS = {
     "reconnu": "Inscrit dans un texte",
@@ -196,6 +200,9 @@ def charger():
         if d["type"] not in TYPES: fail(f"{uid} : type inconnu {d['type']}")
         if d["region"] not in REGIONS: fail(f"{uid} : région inconnue")
         if d.get("base", "territoriale") not in BASES: fail(f"{uid} : base inconnue")
+        if V.CONSULT and "consultation" not in d["droits"] and "consentement" in d["droits"]:
+            # transition : tant que la fiche n'est pas migrée, la consultation reprend la valeur de l'ancienne rubrique
+            d["droits"]["consultation"] = dict(d["droits"]["consentement"])
         for k in DKEYS:
             r = d["droits"].get(k)
             if not r or r.get("valeur") not in VALEURS:
@@ -249,7 +256,7 @@ def land_svg_file():
 # ---------------------------------------------------------------- gabarits
 LBLS = {k: l for k, l, _ in DROITS}
 COURTS = {"autogouvernement": "Institutions", "pouvoir_normatif": "Règles", "justice_propre": "Justice", "terres": "Terres",
-          "ressources": "Ressources", "consentement": "Consentement", "langue": "Langue", "education": "Éducation",
+          "ressources": "Ressources", "consultation": "Consultation", "consentement": "Consentement", "langue": "Langue", "education": "Éducation",
           "fiscalite": "Impôt", "representation": "Sièges", "statut_personnel": "Statut", "autodetermination_externe": "Choisir son statut"}
 
 def vals_of(d):
