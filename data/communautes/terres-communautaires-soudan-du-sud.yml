@@ -33,7 +33,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Selon le profil foncier du Soudan du Sud publié par l'agence américaine de développement (USAID, 2013), le droit coutumier propre à chaque groupe régit l'usage des terres et des ressources, mais la loi ne fixe pas de procédure claire pour créer les autorités foncières de comté et les conseils fonciers de payam, et très peu ont été créés ; malgré les lacunes du cadre institutionnel et légal, des investisseurs étrangers ont acquis de grandes surfaces.", source: "https://www.land-links.org/country-profile/south-sudan/"}
+effectivite: {valeur: "partielle", note: "Selon le profil foncier du Soudan du Sud publié par l'agence américaine de développement (USAID, 2013), le droit coutumier propre à chaque groupe régit l'usage des terres et des ressources, mais la loi ne fixe pas de procédure claire pour créer les autorités foncières de comté et les conseils fonciers de payam, et très peu avaient été créés à cette date ; malgré les lacunes du cadre institutionnel et légal, des investisseurs étrangers avaient acquis de grandes surfaces. Ce profil précède la guerre civile de 2013-2018 et aucune source plus récente n'a été vérifiée.", source: "https://www.land-links.org/country-profile/south-sudan/"}
 chronologie:
   - {annee: 2005, evenement: "La Constitution intérimaire du Sud-Soudan, issue de l'accord de paix global, sert de base à la loi foncière."}
   - {annee: 2009, evenement: "Adoption de la loi foncière (Land Act, 2009) par l'Assemblée législative du Sud-Soudan, en février."}

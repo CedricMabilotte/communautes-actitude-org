@@ -8,7 +8,7 @@ coord: [46.3, -81.0]
 type: "peuple_autochtone"
 base: "mixte"
 types_secondaires: []
-population: {valeur: 70000, annee: 2026, perimetre: "population combinée approximative des citoyens des 39 premières nations membres de la Nation Anishinabek (organisation politique), au-delà des seules premières nations parties aux deux accords", source: "https://anishinabek.ca/about-us/"}
+population: {valeur: 70000, annee: null, perimetre: "population combinée approximative des citoyens des 39 premières nations membres de la Nation Anishinabek (organisation politique), au-delà des seules premières nations parties aux deux accords", source: "https://anishinabek.ca/about-us/"}
 lieux: {valeur: 23, unite: "premières nations participantes à l'accord sur l'éducation, dont 8 également parties à l'accord sur la gouvernance (annexes des lois de 2017 et de 2022)", annee: 2026, source: "https://laws-lois.justice.gc.ca/fra/lois/A-11.3/page-2.html"}
 surface_km2: {valeur: 1057, annee: 2026, perimetre: "superficie officielle cumulée des 34 réserves des 23 premières nations participantes à l'accord sur l'éducation (105 714,9 ha selon les profils des Premières Nations de Services aux Autochtones Canada ; réserve de Chippewa Island 30, partagée par trois premières nations, comptée une fois) ; seule la page de la bande n° 220 (Nipissing) est liée comme source, les profils des 22 autres premières nations ne sont pas listés ; les 8 premières nations parties à l'accord sur la gouvernance totalisent 374 km² (37 371,6 ha)", source: "https://fnp-ppn.aadnc-aandc.gc.ca/fnp/Main/Search/FNReserves.aspx?BAND_NUMBER=220&lang=eng"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}

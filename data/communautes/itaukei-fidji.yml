@@ -35,7 +35,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Environ 90 % des terres appartiennent aux propriétaires coutumiers, qui les louent le plus souvent par un système coordonné par l'État (rapport du gouvernement australien, mai 2022). Depuis la fin des années 1990, le non-renouvellement de baux agricoles par des propriétaires iTaukei a conduit à des expulsions de fermiers indo-fidjiens (Minority Rights Group, page mise à jour en 2026).", source: "https://www.dfat.gov.au/sites/default/files/country-information-report-fiji.pdf"}
+effectivite: {valeur: "partielle", note: "Environ 90 % des terres appartiennent aux propriétaires coutumiers, qui les louent le plus souvent par un système coordonné par l'État (rapport du gouvernement australien, mai 2022). Depuis la fin des années 1990, des propriétaires iTaukei retirent des baux ; le non-renouvellement de baux agricoles a donné lieu à des expulsions de fermiers indo-fidjiens (Minority Rights Group, page mise à jour en 2026).", source: "https://www.dfat.gov.au/sites/default/files/country-information-report-fiji.pdf"}
 chronologie:
   - {annee: 1874, evenement: "Fidji devient colonie britannique ; près de 83 % des terres sont reconnues aux groupes fonciers autochtones (Minority Rights Group)."}
   - {annee: 1940, evenement: "Création du Bureau fiduciaire des terres autochtones (aujourd'hui iTaukei Land Trust Board)."}

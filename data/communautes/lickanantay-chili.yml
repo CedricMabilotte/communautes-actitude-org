@@ -9,7 +9,7 @@ type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []
 population: {valeur: 27514, annee: 2024, perimetre: "personnes qui sont ou se considèrent comme appartenant au peuple atacameño ou lickanantay, région d'Antofagasta seulement (recensement de 2024, INE ; la synthèse ne donne pas le total national en clair)", source: "https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/sintesis_resultados_censo2024.pdf"}
-lieux: {valeur: 21, unite: "communautés lickanantay dont le Conseil des peuples atacameños coordonne les directions (aire de développement autochtone Atacama La Grande)", annee: 2015, source: "https://www.camara.cl/verDoc.aspx?prmID=70026&prmTIPO=DOCUMENTOCOMISION"}
+lieux: {valeur: 21, unite: "communautés lickanantay dont le Conseil des peuples atacameños coordonne les directions (aire de développement autochtone Atacama La Grande), selon un document de 2015 d'un auteur ; d'autres sources parlent de 18 communautés territoriales", annee: 2015, source: "https://www.camara.cl/verDoc.aspx?prmID=70026&prmTIPO=DOCUMENTOCOMISION"}
 surface_km2: {valeur: 23439, annee: 2023, perimetre: "surface de la commune de San Pedro de Atacama, sur le territoire de laquelle le décret n° 70 de 1997 délimite l'aire de développement autochtone Atacama La Grande (le décret ne donne pas de surface)", source: "https://www.bcn.cl/siit/reportescomunales/comunas_v.html?anno=2023&idcom=2203"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
@@ -35,7 +35,7 @@ droits:
   representation: {valeur: "partiel", note: "Le conseil national de la CONADI compte huit représentants autochtones, dont un atacameño, nommés par le président de la République sur proposition des communautés et associations autochtones pour quatre ans (art. 41 d de la loi 19.253). Aucun siège n'est réservé au Congrès.", source: "https://faolex.fao.org/docs/pdf/chi51605.pdf"}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "En 2009, le Rapporteur spécial de l'ONU fait état d'informations selon lesquelles le délai de trois ans fixé par la loi 19.253 pour restituer les terres patrimoniales atacameñas a expiré en 1996 et environ 400 000 ha ont été restitués sur plus de 3 000 000 ha recensés par le ministère des Biens nationaux ; il signale aussi des pertes de droits d'eau liées à des projets miniers dans le nord du pays.", source: "https://documents.un.org/doc/undoc/gen/g09/162/39/pdf/g0916239.pdf"}
+effectivite: {valeur: "partielle", note: "En 2009, le Rapporteur spécial de l'ONU fait état d'informations selon lesquelles le délai de trois ans fixé par la loi 19.253 pour restituer les terres patrimoniales atacameñas a expiré en 1996 et environ 400 000 ha ont été restitués sur plus de 3 000 000 ha recensés par le ministère des Biens nationaux ; il signale aussi des pertes de droits d'eau liées à des projets miniers dans le nord du pays. Situation à 2009 : aucune source plus récente sur les restitutions et les droits d'eau n'a été lue ici (la loi 21.273 de 2020 sur les eaux est en chronologie).", source: "https://documents.un.org/doc/undoc/gen/g09/162/39/pdf/g0916239.pdf"}
 chronologie:
   - {annee: 1990, evenement: "Décret suprême n° 50 créant la réserve nationale Los Flamencos, commune de San Pedro de Atacama."}
   - {annee: 1993, evenement: "Loi 19.253 (publiée le 5 octobre) : reconnaissance des communautés atacameñas, régime des terres et des eaux des art. 62 à 65, siège atacameño à la CONADI."}

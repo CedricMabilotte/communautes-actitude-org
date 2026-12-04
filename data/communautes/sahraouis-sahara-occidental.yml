@@ -8,7 +8,7 @@ coord: [24.5, -13.0]
 type: "peuple_territoire_non_autonome"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 600000, annee: 2024, perimetre: "habitants de la partie du territoire située à l'ouest du mur de sable, toutes origines confondues, selon le recensement marocain de septembre 2024 cité par l'ONU (environ 600 000) ; les réfugiés des camps de Tindouf ne sont pas comptés", source: "https://docs.un.org/fr/A/AC.109/2026/17"}
+population: {valeur: 600000, annee: 2024, perimetre: "habitants de la partie du territoire située à l'ouest du mur de sable, toutes origines confondues (population du territoire, non du peuple sahraoui), selon le recensement marocain de septembre 2024 cité par l'ONU (environ 600 000) ; les réfugiés des camps de Tindouf ne sont pas comptés", source: "https://docs.un.org/fr/A/AC.109/2026/17"}
 lieux: {valeur: null, unite: "", annee: null, source: ""}
 surface_km2: {valeur: 266000, annee: 2022, perimetre: "ensemble du territoire du Sahara occidental (ancienne Saguia el-Hamra et ancien Rio de Oro), des deux côtés du mur de sable", source: "https://unstats.un.org/unsd/demographic-social/products/dyb/documents/DYB2022/table03.pdf"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}
