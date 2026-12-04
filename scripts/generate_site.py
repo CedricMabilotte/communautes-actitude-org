@@ -301,8 +301,15 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
     title, desc = tr(title), tr(desc)
     L = i18n.cur
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}">' for l in i18n.LANGS) + f'<link rel="alternate" hreflang="x-default" href="{BASE}{path}">'
-    swl = "".join(f'<a lang="{l}" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}"{" aria-current=true" if l == L else ""}>{i18n.NOMS[l]}</a>' for l in i18n.LANGS)
-    switcher = f'<nav class="langs" aria-label="{e("Langue")}">{swl}</nav>'
+    CODES = {"fr": "FR", "en": "EN", "es": "ES", "ru": "RU", "de": "DE"}
+    swl = "".join(f'<li><a lang="{l}" hreflang="{l}" href="{BASE}{i18n.prefix(l)}{path}"{" aria-current=true" if l == L else ""}>{i18n.NOMS[l]}<small aria-hidden="true">{CODES[l]}</small></a></li>' for l in i18n.LANGS)
+    GLOBE = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9s1.3-6.4 3.9-9z"/></svg>'
+    CHEV = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>'
+    HALF = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path class="fill" d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor" stroke="none"/></svg>'
+    BARS = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>'
+    switcher = (f'<div class="tools"><button class="navtog" type="button" data-nav-toggle aria-expanded="false" aria-controls="nav-principal" aria-label="{e("Menu")}">{BARS}</button>'
+                f'<details class="lang"><summary aria-label="{CODES[L]} — {e("Langue")}, {i18n.NOMS[L]}">{GLOBE}<span class="code">{CODES[L]}</span>{CHEV}</summary><ul>{swl}</ul></details>'
+                f'<button class="theme" type="button" data-theme-toggle aria-label="{e("Changer de thème clair ou sombre")}" title="{e("Clair / sombre")}">{HALF}</button></div>')
     trad_note = ""  # bandeau « le français fait foi » retiré le 2026-12-03 (décision de Cedric)
     i18n_js = "" if L == "fr" else '<script>window.I18N=' + json.dumps({"fiche": t("fiche"), "fiches": t("fiches"), "sur": t("sur"), "plus": t("Afficher {n} de plus ({r} restantes)"), "deg": t("degré"), "copie": t("Lien copié"), "copier": t("Copier le lien :"), "lang": L}, ensure_ascii=False) + '</script>'
     nav = "".join(f'<a href="{h}"{" aria-current=page" if h == path else ""}>{e(t)}</a>' for h, t in NAV)
@@ -343,10 +350,10 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
 <a class="skip" href="#contenu">{t("Aller au contenu")}</a>
 <header class="top"><div class="wrap">
 <a class="brand" href="/"><span class="mark" aria-hidden="true">{"<i></i>" * 12}</span><span>{t("Communautés reconnues")}<small>{t("Atlas des autonomies")}</small></span></a>
-<nav class="nav" aria-label="{e("Principale")}">{nav}</nav>
-{switcher}<button class="theme" type="button" data-theme-toggle aria-label="{e("Changer de thème clair ou sombre")}">{t("Clair / sombre")}</button>
+<nav class="nav" id="nav-principal" aria-label="{e("Principale")}">{nav}</nav>
+{switcher}
 </div></header>
-<main id="contenu">
+<main id="contenu" tabindex="-1">
 {trad_note}{body}
 </main>
 <footer><div class="wrap">
@@ -355,6 +362,7 @@ def page(path, title, desc, body, *, og_img="/assets/cards/_accueil.jpg", og_typ
 <ul><li><a href="/droit-de-reponse/">{t("Droit de réponse")}</a></li><li><a href="/ce-que-le-cadre-ne-dit-pas/">{t("Ce que le cadre ne dit pas")}</a></li><li><a href="/donnees/">{t("Données ouvertes")}</a></li><li><a href="/flux.xml">{t("Flux des mises à jour")}</a></li></ul>
 <ul><li><a href="{REPO}">{t("Code source")}</a></li><li><a href="/mentions-legales/">{t("Mentions légales")}</a></li><li><a href="mailto:{CONTACT}">{CONTACT}</a></li></ul>
 </div></footer>
+<a href="#" class="totop" data-totop aria-label="{t("Haut de page")}" title="{t("Haut de page")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7"/></svg></a>
 <script src="/assets/theme.js" defer></script>{js}
 </body></html>"""
 
@@ -560,6 +568,19 @@ def dossier_html(d, fiches_par_uid):
           "author": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL, "url": f"{BASE}/dossiers/{d['slug']}/"}
     return page(f"/dossiers/{d['slug']}/", d["titre"], d.get("chapeau", ""), body, og_img=f"/assets/cards/_dossier-{d['slug']}.jpg", og_type="article", jsonld=jl)
 
+TOC_ESSAI = {"afar-ethiopie"}  # essai : sommaire d'ancres sur une seule fiche
+
+
+def sommaire(d, avec_chrono):
+    liens = [("droits", "Les treize droits"), ("onu", "Reconnaissance officielle"), ("textes", "Textes nationaux"),
+             ("application", "Ce qui s'applique réellement")]
+    if avec_chrono:
+        liens.append(("chronologie", "Chronologie"))
+    liens += [("fiabilite", "Fiabilité"), ("sources", "Sources")]
+    return '<nav class="toc" aria-label="' + t("Sur cette page") + '"><ul>' + "".join(
+        f'<li><a href="#{a}">{t(l)}</a></li>' for a, l in liens) + '</ul></nav>'
+
+
 def fiche_html(d):
     x, y = project(*d["coord"])
     px, py = 100 * x / MAP["W"], 100 * y / MAP["H"]
@@ -627,7 +648,7 @@ def fiche_html(d):
 <p style="margin:4px 0 0"><strong>{e(DEGRES[d['degre']][1])}</strong> — <span class="muted">{e(DEGRES[d['degre']][2])}</span> <a href="/cadre/#degre">{t("Règle de calcul")}</a></p>
 <dl class="facts">{facts}</dl></div>
 </header>
-
+{sommaire(d, bool(chrono)) if d["uid"] in TOC_ESSAI else ""}
 <h2 id="droits">{t("Les treize droits")}</h2>
 {legende_etats()}
 {fp(d, lg=True)}
