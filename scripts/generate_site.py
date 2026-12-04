@@ -568,7 +568,6 @@ def dossier_html(d, fiches_par_uid):
           "author": {"@type": "Person", "name": "Cedric Mabilotte"}, "license": LICENCE_URL, "url": f"{BASE}/dossiers/{d['slug']}/"}
     return page(f"/dossiers/{d['slug']}/", d["titre"], d.get("chapeau", ""), body, og_img=f"/assets/cards/_dossier-{d['slug']}.jpg", og_type="article", jsonld=jl)
 
-TOC_ESSAI = {"afar-ethiopie"}  # essai : sommaire d'ancres sur une seule fiche
 
 
 def sommaire(d, avec_chrono):
@@ -648,7 +647,7 @@ def fiche_html(d):
 <p style="margin:4px 0 0"><strong>{e(DEGRES[d['degre']][1])}</strong> — <span class="muted">{e(DEGRES[d['degre']][2])}</span> <a href="/cadre/#degre">{t("Règle de calcul")}</a></p>
 <dl class="facts">{facts}</dl></div>
 </header>
-{sommaire(d, bool(chrono)) if d["uid"] in TOC_ESSAI else ""}
+{sommaire(d, bool(chrono))}
 <h2 id="droits">{t("Les treize droits")}</h2>
 {legende_etats()}
 {fp(d, lg=True)}
