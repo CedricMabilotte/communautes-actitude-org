@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "conteste", note: "L'article 5 de la loi de 1961 institue une juridiction de droit local (tribunal pour les litiges entre personnes de statut coutumier) ; organisée par un arrêté de 1978, selon le rapport du Sénat de 2014-2015, elle n'avait jamais été constituée, faute de consensus local ; son état actuel n'a pas été vérifié. Les litiges fonciers sont tranchés en pratique par les autorités coutumières (chef de village, chef de district, conseil des ministres, roi).", source: "https://www.senat.fr/rap/r14-103/r14-103_mono.html"}
   terres: {valeur: "partiel", note: "L'Assemblée territoriale est compétente pour le régime local des droits et biens fonciers, mais n'a jamais exercé cette compétence ; l'essentiel des terres est divisé en propriétés familiales coutumières, perpétuelles et inaliénables, et la chefferie règle les litiges fonciers.", source: "https://www.senat.fr/rap/r14-103/r14-103_mono.html"}
   ressources: {valeur: "partiel", note: "L'Assemblée territoriale est compétente pour l'agriculture, la forêt, les eaux non maritimes et la pêche (liste limitative des compétences de l'Assemblée).", source: "https://www.senat.fr/rap/r14-103/r14-103_mono.html"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

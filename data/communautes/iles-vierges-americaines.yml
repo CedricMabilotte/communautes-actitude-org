@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "La législature peut créer une cour d'appel et des juridictions locales et leur attribuer compétence sur toutes les causes non réservées aux juridictions fédérales, le tribunal de district fédéral gardant une compétence concurrente (48 U.S.C. § 1611, version de 1984).", source: "https://www.law.cornell.edu/uscode/text/48/1611"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Les terres submergées jusqu'à trois milles marins sont transférées au gouvernement du territoire, à administrer « en fiducie au profit de sa population » ; l'État fédéral conserve notamment les gisements de pétrole, de gaz et de minéraux et les fonds du parc national (48 U.S.C. § 1705, 1974).", source: "https://www.law.cornell.edu/uscode/text/48/1705"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

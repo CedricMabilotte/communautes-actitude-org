@@ -30,6 +30,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le concessionnaire exploite à titre exclusif les biens et services couverts par la concession (Normes de 1998, art. 13 a) sur une unité de gestion délimitée, pour la durée fixée au contrat (art. 19 e), prorogeable à sa demande (art. 41, réécrit par l'accord interne 242/2019) ; l'unité ne peut faire l'objet d'aucun titre ni d'aucune procédure d'acquisition en propriété (art. 15 a) et reste sous l'administration du CONAP (art. 6 a).", source: "https://faolex.fao.org/docs/pdf/gua17249.pdf"}
   ressources: {valeur: "partiel", note: "Dans les unités attribuées à des communautés, l'exploitation des produits forestiers ligneux et non ligneux et l'usage agricole prévu au plan de gestion sont permis (Normes de 1998, art. 7), à titre exclusif (art. 13 a), sous réserve d'une certification forestière obtenue dans les trois ans (art. 14 k) ; le CONAP garde la main sur les services environnementaux et les ressources non renouvelables (art. 7).", source: "https://faolex.fao.org/docs/pdf/gua17249.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

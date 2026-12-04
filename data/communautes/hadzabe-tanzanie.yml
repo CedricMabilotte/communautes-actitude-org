@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Art. 22 de la loi de 1999 : un groupe reconnu par le droit coutumier peut obtenir un droit coutumier d'occupation ; art. 25 : certificat délivré par le conseil de village ; art. 27 : droit présumé à durée indéfinie. Les trois titres hadza de 2011 (23 000 hectares, villages de Mongo wa Mono et Domanga) comportent des zones d'habitat et de pâture et une zone réservée à la chasse et à la cueillette (Namati).", source: "https://www.lands.go.tz/uploads/documents/sw-1682059676-The%20Village%20Land%20Act%201999.%20Cap%20114.pdf"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

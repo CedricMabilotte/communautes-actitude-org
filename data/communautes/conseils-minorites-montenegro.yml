@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Le serbe, le bosniaque, l'albanais et le croate sont « en usage officiel » à côté du monténégrin, Constitution, art. 13 (Constitution du Monténégro, Constitute Project) ; procédure devant les autorités dans la langue minoritaire et noms de lieux traditionnels dans les zones où la minorité est nombreuse, art. 79, points 5 et 8 ; la loi impose l'usage officiel de la langue dans les communes comptant au moins 5 % de membres d'une minorité ; bulletins bilingues monténégrin-albanais à Tuzi et Ulcinj et dans une partie de Bar, Gusinje et Rožaje en 2023.", source: "https://odihr.osce.org/sites/default/files/f/documents/4/9/560256_1.pdf"}
   education: {valeur: "partiel", note: "Droit à l'enseignement dans sa langue et son alphabet dans les établissements publics, avec l'histoire et la culture de la minorité dans les programmes, Constitution, art. 79, point 4 ; l'albanais est langue d'enseignement dans les zones à majorité albanaise et à Podgorica (troisième avis du Comité consultatif, 2019, § 16). Le système scolaire reste public, sans gestion par les conseils.", source: "https://rm.coe.int/3eme-avis-montenegro-fr/168096951c"}

@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le bien commun (spoločná nehnuteľnosť) forme une seule chose immobilière, détenue en copropriété par parts ; la loi de 2013 le déclarait indivisible et interdisait de dissoudre la copropriété selon le droit commun (§ 8 al. 1, texte de 2013) ; depuis la loi 110/2018, la copropriété peut être dissoute selon la loi 330/1991 sur le remembrement (§ 8 al. 1 et note 11) ; les parts restent cessibles, avec offre préalable aux autres copropriétaires (§ 9 al. 8), sans part inférieure à 2 000 m² (§ 2 al. 3).", source: "https://static.slov-lex.sk/static/SK/ZZ/2013/97/20250601.html"}
   ressources: {valeur: "partiel", note: "La communauté exerce la production agricole et gère les forêts et les plans d'eau du bien commun (loi 97/2013, § 19 al. 1), dans le respect des lois sur les forêts, l'eau et la protection de la nature (§ 19 al. 2) ; l'assemblée décide de la gestion et de l'usage du bien commun, approuve les comptes et répartit les bénéfices entre les membres (§ 14 al. 7 f, g et h, § 20).", source: "https://static.slov-lex.sk/static/SK/ZZ/2013/97/20250601.html"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

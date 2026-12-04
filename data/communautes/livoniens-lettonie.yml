@@ -33,6 +33,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Loi sur la langue officielle de 1999 : l'État assure le maintien, la protection et le développement du live (art. 4) ; sur la Côte live, les noms de lieux, d'institutions, d'organisations et d'événements sont aussi créés et utilisés en live (art. 18, al. 4). Le live n'est pas langue officielle.", source: "https://likumi.lv/ta/en/en/id/14740"}
   education: {valeur: "non_etabli", note: "", source: ""}

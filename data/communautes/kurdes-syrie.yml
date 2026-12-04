@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Décret n° 13 de 2026 : le kurde est reconnu « langue nationale » (le décret ne le déclare pas langue officielle) et peut être enseigné dans les écoles publiques et privées des zones où les Kurdes forment une part notable de la population, comme matière optionnelle (« elective subject » dans le compte rendu de SANA) ou dans le cadre d'activités culturelles et éducatives ; le décret ne précise pas si l'enseignement est obligatoire pour les établissements de ces zones ni facultatif pour les élèves, et la décision du ministre du 27 août 2026 en fixe l'organisation (voir éducation).", source: "https://sana.sy/en/politics/2290934/"}
   education: {valeur: "partiel", note: "Décision du ministre de l'Éducation du 27 août 2026 : trois séances de kurde et une séance d'activités par semaine à tous les niveaux dans les écoles publiques et privées des zones concernées ; la première année, les élèves peuvent suivre les sciences sociales, l'histoire, la géographie et la philosophie en arabe ou en kurde ; programmes préparés par le Centre national de développement des programmes scolaires.", source: "https://english.enabbaladi.net/archives/2026/08/syria-allows-kurdish-classes-in-public-private-schools/"}

@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Droit d'achat prioritaire après enregistrement d'un intérêt communautaire sur une terre (Land Reform (Scotland) Act 2003, s. 37) ; droit d'achat des terres de croft par un organisme de communauté de crofters avec le consentement des ministres (s. 73) ; droit d'achat, sans accord du propriétaire, des terres abandonnées, négligées ou dont l'usage nuit au bien-être environnemental de la communauté (partie 3A, s. 97C, en vigueur depuis 2018) ; prix fixé à la valeur de marché par un évaluateur, sans inaliénabilité.", source: "https://www.legislation.gov.uk/asp/2003/2/part/3A"}
   ressources: {valeur: "partiel", note: "Le droit d'achat des communautés de crofters s'étend aux pêcheries de saumon et aux droits miniers, sauf le pétrole, le charbon, le gaz, l'or et l'argent, Land Reform (Scotland) Act 2003, s. 68(2)(d).", source: "https://www.gov.scot/publications/crofting-community-right-buy-under-part-3-land-reform-scotland/"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

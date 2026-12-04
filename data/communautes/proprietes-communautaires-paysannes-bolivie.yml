@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Le décret 29215 de 2007 reconnaît la résolution des conflits à l'intérieur des communautés paysannes ou entre elles, adoptée selon leurs us et coutumes (art. 3), et l'INRA avalise les accords de conciliation conclus dans les communautés selon leur normativité traditionnelle (art. 473.II) ; la compétence se limite aux conflits de possession et de propriété agraires.", source: "https://www.lexivox.org/norms/BO-DS-29215.html"}
   terres: {valeur: "reconnu", note: "La loi 1715 de 1996 (art. 41.I.6) définit les propriétés communaires, titrées collectivement aux communautés paysannes, comme inaliénables, indivisibles, irréversibles, collectives, insaisissables et imprescriptibles ; la Constitution de 2009 (art. 394.III) reprend ces caractères pour la propriété collective des communautés paysannes et l'exempte de l'impôt sur la propriété agraire.", source: "https://www.constituteproject.org/constitution/Bolivia_2009.pdf?lang=es"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

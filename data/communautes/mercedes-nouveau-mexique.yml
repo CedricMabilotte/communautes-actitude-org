@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "reconnu", note: "Le conseil « contrôle, entretient et gère » la merced et ses biens fonciers et fixe les conditions d'usage des terres communes (art. 49-1-3 A) ; toute vente ou hypothèque des terres communes exige une résolution du conseil, un bénéfice pour la merced et une ordonnance du tribunal de district qui la confirme ; les héritiers peuvent former opposition dans les trente jours puis faire appel (art. 49-1-11).", source: "https://codes.findlaw.com/nm/chapter-49-land-grants/nm-st-sect-49-1-11/"}
   ressources: {valeur: "partiel", note: "Le conseil fixe le nombre d'animaux admis au pâturage sur les terres communes et en autorise les autres usages (art. 49-1-3 D) ; il décide de l'usage des sols, des infrastructures locales et du développement économique des terres communes (art. 49-1-3 I) et réglemente l'usage des terres et des eaux communes de la merced (art. 49-1-3 H). Aucune disposition du chapitre 49 consultée ne lui attribue de droits d'eau ni le sous-sol.", source: "https://codes.findlaw.com/nm/chapter-49-land-grants/nm-st-sect-49-1-3/"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

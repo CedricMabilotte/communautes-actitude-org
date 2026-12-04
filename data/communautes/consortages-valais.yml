@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le but d'exploitation des alpages, forêts, fontaines et bisses ne peut être modifié et les biens sociaux ne peuvent être aliénés ou engagés de façon à entraver cette exploitation (LACC, art. 129) ; le partage et la vente des forêts des consortages exigent une autorisation forestière (loi sur les forêts de 2011, art. 28). Ce n'est pas une inaliénabilité absolue : l'assemblée générale peut décider la dissolution, le solde de la liquidation revient alors aux consorts (art. 128), et chaque consort dispose librement de sa part dans les limites de la loi et des statuts (art. 131).", source: "https://lex.vs.ch/app/fr/texts_of_law/211.1"}
   ressources: {valeur: "partiel", note: "Chaque consort a une part de jouissance des biens sociaux ; lorsque ces droits portent sur des droits d'alpage ou de bisse, le vote à l'assemblée est proportionnel aux parts, sauf disposition contraire des statuts (LACC, art. 130, al. 1 et 3). Les statuts peuvent réserver le droit de vote à certains consorts, les allodiateurs (consorts titulaires de tous les droits sociaux), les autres gardant un droit d'information sur la gestion (art. 130, al. 4).", source: "https://lex.vs.ch/app/fr/texts_of_law/211.1"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

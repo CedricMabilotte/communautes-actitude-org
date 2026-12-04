@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Les instances du dina rendent des décisions sur la base du dina homologué ; toute décision est susceptible d'appel devant le tribunal de première instance (CCPR/C/MDG/Q/4/Add.1, § 97, 2017) ; le Comité des droits de l'homme s'inquiète d'informations selon lesquelles les dina traiteraient de cas excédant leur compétence, limitée au champ civil (CCPR/C/MDG/CO/4, § 45, 2017).", source: "https://documents.un.org/api/symbol/access?s=CCPR/C/MDG/CO/4&l=fr&t=pdf"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

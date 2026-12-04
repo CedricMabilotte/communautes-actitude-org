@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La réserve mātaitai est une zone délimitée de pêche coutumière « développée et gérée par les tangata whenua » (peuple du lieu) par l'intermédiaire de leurs tangata kaitiaki (gardiens) ; la pêche commerciale y est exclue, sauf rétablissement par règlement (règlements de 1998 et 1999 sur la pêche coutumière) ; ces textes ne confèrent pas de propriété sur l'espace marin.", source: "https://www.mpi.govt.nz/fishing-aquaculture/maori-customary-fishing/managing-customary-fisheries"}
   ressources: {valeur: "partiel", note: "Les gardiens autorisent la récolte coutumière dans le rohe moana ; dans une réserve mātaitai, la pêche commerciale est exclue, sauf rétablissement par règlement (règlements de 1998 et 1999) ; les ss. 186A et 186B de la loi de 1996 permettent des fermetures temporaires de 24 mois au plus pour reconnaître les droits et pratiques de gestion coutumières des tangata whenua, avec leur soutien.", source: "https://www.mpi.govt.nz/fishing-aquaculture/maori-customary-fishing/managing-customary-fisheries"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

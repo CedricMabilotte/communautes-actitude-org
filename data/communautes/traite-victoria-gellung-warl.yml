@@ -27,7 +27,8 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
-  consentement: {valeur: "partiel", note: "Tout projet de loi est notifié à l'assemblée et accompagné d'une déclaration de compatibilité avec le traité qui indique si elle a été consultée (s. 65 et 66) ; ministres et autorités répondent par écrit en 60 jours à ses observations (s. 83 et 89) ; mais le défaut de consultation ou de réponse n'affecte la validité d'aucune loi ni décision (s. 68, 85 et 89(6)) et la loi ne donne aucun droit de veto.", source: "https://content.legislation.vic.gov.au/sites/default/files/2025-11/25-045aa-authorised.pdf"}
+  consultation: {valeur: "partiel", note: "Tout projet de loi est notifié à l'assemblée et accompagné d'une déclaration de compatibilité avec le traité qui indique si elle a été consultée (s. 65 et 66) ; ministres et autorités répondent par écrit en 60 jours à ses observations (s. 83 et 89) ; mais le défaut de consultation ou de réponse n'affecte la validité d'aucune loi ni décision (s. 68, 85 et 89(6)) et la loi ne donne aucun droit de veto.", source: "https://content.legislation.vic.gov.au/sites/default/files/2025-11/25-045aa-authorised.pdf"}
+  consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "partiel", note: "Crédits prélevés chaque année sur le fonds consolidé de l'État dans des plafonds fixés par la loi (3 millions de dollars australiens en 2025-2026, 72,179 millions en 2028-2029, puis + 2,5 % par an), et autonomie pour fixer ses priorités et répartir ses ressources (s. 143 et 144) ; aucun pouvoir fiscal propre.", source: "https://content.legislation.vic.gov.au/sites/default/files/2025-11/25-045aa-authorised.pdf"}

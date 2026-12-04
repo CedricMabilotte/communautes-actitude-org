@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Art. 4 de la Constitution de 2005 et art. 10 de la loi n° 7 de 2014 sur les langues officielles : le syriaque est langue officielle dans les unités administratives où ses locuteurs forment une densité de population.", source: "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf"}
   education: {valeur: "partiel", note: "Art. 8 de la loi n° 7 de 2014 sur les langues officielles : des écoles de tous niveaux enseignant en syriaque peuvent être ouvertes dans les établissements publics ; art. 12 : chaque composante peut créer des instituts et centres culturels pour sa langue.", source: "https://moj.gov.iq/upload/pdf/%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D9%84%D8%BA%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9.pdf"}

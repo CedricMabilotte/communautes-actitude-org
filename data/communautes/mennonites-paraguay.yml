@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "La loi 514 de 1921 (art. 1, point 2) reconnaît le droit d'enseigner et d'apprendre sans restriction la langue de la communauté, l'allemand, dans ses écoles ; la Constitution de 1992 (art. 140) fait du castillan et du guarani les langues officielles et range les langues des minorités dans le patrimoine culturel.", source: "https://menonitica.org/lex/gesetz-nr-514/"}
   education: {valeur: "partiel", note: "La loi 514 (art. 1, point 2) reconnaît le droit de fonder, d'administrer et d'entretenir des écoles et d'y enseigner l'allemand sans restriction. Aucun texte trouvé ne confie la fixation des programmes aux institutions de la communauté.", source: "https://menonitica.org/lex/gesetz-nr-514/"}

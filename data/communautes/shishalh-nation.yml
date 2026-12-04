@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le titre en fief simple des anciennes terres de réserve a été transféré à la Nation (art. 23 de la loi de 1986, aujourd'hui abrogé, dont l'art. 24 de la loi actuelle reprend l'effet) ; la Nation peut vendre ces terres, et une terre vendue cesse d'être terre shishalhe (art. 2(2)).", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
   ressources: {valeur: "partiel", note: "Le conseil légifère sur la conservation et la gestion des ressources naturelles, du poisson et du gibier de ses terres (art. 14(1) j et k) ; les minéraux restent soumis à l'accord Canada-Colombie-Britannique de 1943 (art. 24).", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "partiel", note: "Compétence législative sur l'éducation des membres sur les terres shishalhes (art. 14(1) g).", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}

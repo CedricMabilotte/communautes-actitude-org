@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Un commissaire par atoll, Tokélaouan nommé par le gouverneur général après consultation des anciens de l'île, compétent pour les litiges civils jusqu'à 1 000 dollars et les infractions punies d'au plus un an d'emprisonnement, qui peut discuter d'une affaire pénale avec le taupulega (Tokelau Amendment Act 1986, s. 5 à 7) ; appel devant la Haute Cour de Nouvelle-Zélande (s. 10). La coutume est une source du droit (Custom as a Source of Law Rules 2004, selon Angelo, 2009).", source: "https://faolex.fao.org/docs/pdf/tok151698.pdf"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

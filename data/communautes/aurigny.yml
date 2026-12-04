@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "La Cour d'Aurigny, composée de jurats (juges non professionnels issus de la population) nommés par le lieutenant-gouverneur, exerce les fonctions judiciaires de l'île, Government of Alderney Law, 2004, sections 2 et 5 ; compétence civile illimitée, peines pénales plafonnées à 12 mois d'emprisonnement, appel devant la Cour royale de Guernesey.", source: "https://courtofalderney.gg/article/158000/Criminal-Court"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "partiel", note: "Les lois de Guernesey s'appliquent à Aurigny comme législation de tout le bailliage avec le consentement des États d'Aurigny (note CBP-8611, 2025).", source: "https://researchbriefings.files.parliament.uk/documents/CBP-8611/CBP-8611.pdf"}
   consentement: {valeur: "partiel", note: "Les lois de Guernesey s'appliquent à Aurigny comme législation de tout le bailliage avec le consentement des États d'Aurigny (note CBP-8611, 2025) ; pour les services transférés, les États de délibération légifèrent pour Aurigny en vertu de l'Alderney (Application of Legislation) Law, 1948, annexe 1.", source: "https://researchbriefings.files.parliament.uk/documents/CBP-8611/CBP-8611.pdf"}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "L'éducation fait partie des services transférés à Guernesey par l'accord de 1948.", source: "https://alderney.gov.gg/Government"}

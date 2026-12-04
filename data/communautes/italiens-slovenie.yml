@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "reconnu", note: "Les lois et actes qui concernent exclusivement l'exercice des droits constitutionnels et la situation des communautés nationales sont soumis à l'accord de leurs représentants (voir consentement).", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}
   consentement: {valeur: "reconnu", note: "Les lois et actes qui concernent exclusivement l'exercice des droits constitutionnels et la situation des communautés nationales ne peuvent être adoptés sans le consentement de leurs représentants, Constitution, art. 64, dernier alinéa.", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}
   langue: {valeur: "reconnu", note: "L'italien est langue officielle dans les communes où vit la communauté italienne, Constitution, art. 11.", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}
   education: {valeur: "partiel", note: "Droit à l'éducation et à la scolarité dans sa langue et à créer des établissements, Constitution, art. 64, al. 1 ; aucun texte consulté ne confie aux communautés autogérées la fixation des programmes ou la gestion du réseau scolaire, d'où « partiel ».", source: "https://www.constituteproject.org/constitution/Slovenia_2021"}

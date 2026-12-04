@@ -30,6 +30,7 @@ droits:
   justice_propre: {valeur: "reconnu", note: "Pouvoir judiciaire exercé par un Tribunal Supremo (Cour suprême), tribunal de dernière instance à Porto Rico, et par les tribunaux créés par la loi en un système unifié (Constitution, art. V, § 1 à 3). Les juges sont nommés par le gouverneur avec l'avis et le consentement du Sénat de Porto Rico (art. V, § 8).", source: "https://welcome.topuertorico.org/constitu-es.shtml"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "La conservation, le développement et l'exploitation des ressources naturelles sont une politique publique de l'État libre associé (Constitution, art. VI, § 19).", source: "https://welcome.topuertorico.org/constitu-es.shtml"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "reconnu", note: "L'espagnol et l'anglais sont langues officielles du gouvernement de Porto Rico (Ley Núm. 1 de 1993, section 1) ; la loi rappelle que l'enseignement se fait en espagnol, l'anglais étant enseigné comme seconde langue.", source: "https://bvirtualogp.pr.gov/ogp/Bvirtual/leyesreferencia/PDF/2-ingles/1-1993.pdf"}
   education: {valeur: "reconnu", note: "La Constitution institue un système d'instruction publique gratuit et non confessionnel aux niveaux primaire et secondaire (art. II, § 5).", source: "https://welcome.topuertorico.org/constitu-es.shtml"}

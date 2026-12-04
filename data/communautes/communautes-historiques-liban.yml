@@ -31,6 +31,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Tribunaux ecclésiastiques (loi du 2 avril 1951) compétents en matière de mariage, de divorce, de garde et de pension alimentaire, sans compétence successorale ; tribunaux de la charia (loi islamique) sunnites et jaafarites (chiites) (loi du 16 juillet 1962), compétents aussi en matière successorale ; pourvoi devant l'assemblée plénière de la Cour de cassation. Les juges des tribunaux ecclésiastiques sont nommés et rémunérés par leurs communautés ; ceux des tribunaux de la charia sont des fonctionnaires de l'État (EuroMed Droits, 2018).", source: "https://iedja.org/lorganisation-juridictionnelle-du-liban/"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_applicable", note: "Fiche à base personnelle : le régime porte sur des personnes et des biens cultuels, sans territoire ni ressource naturelle.", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "partiel", note: "Constitution, art. 10 : le droit des communautés à avoir leurs propres écoles privées ne peut être atteint, sous réserve des règles générales de l'État sur l'instruction publique.", source: "https://www.constituteproject.org/constitution/Lebanon_2004?lang=en"}

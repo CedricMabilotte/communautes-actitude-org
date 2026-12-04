@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Les différends sur l'existence de l'institution, le choix du dirigeant ou la procédure d'intronisation sont d'abord tranchés par un conseil d'anciens ou de chefs de clan selon la coutume, puis par les tribunaux en cas d'échec (loi de 2011, art. 15).", source: "https://media.ulii.org/media/legislation/120725/source_file/52c88e9d97aca76b/2011-6.pdf"}
   terres: {valeur: "partiel", note: "L'institution détient des biens en fiducie (in trust, au nom et pour le compte) pour elle-même et la communauté (Constitution, art. 246(3)(a)) ; la loi de restitution de 1993 rend au royaume du Buganda le Bulange, le palais de Mengo et 350 milles carrés de terres officielles du Kabaka.", source: "https://www.cmi.no/publications/file/2176-kingship-in-uganda.pdf"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

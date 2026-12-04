@@ -29,7 +29,8 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
-  consentement: {valeur: "partiel", note: "Les organes de l'État, les titulaires de prérogatives publiques et les communes doivent recueillir l'avis préalable du Conseil avant d'adopter des textes généraux relatifs à la situation de la communauté rom, ZRomS-1 (2007), art. 12, al. 2 ; l'avis ne lie pas l'autorité.", source: "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2007-01-1762"}
+  consultation: {valeur: "partiel", note: "Les organes de l'État, les titulaires de prérogatives publiques et les communes doivent recueillir l'avis préalable du Conseil avant d'adopter des textes généraux relatifs à la situation de la communauté rom, ZRomS-1 (2007), art. 12, al. 2 ; l'avis ne lie pas l'autorité.", source: "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2007-01-1762"}
+  consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "partiel", note: "Le fonctionnement du Conseil est financé par le budget de l'État et les fonds communaux consacrés à la communauté rom sont couverts par le budget de l'État selon la loi sur le financement des communes, ZRomS-1 (2007), art. 13 à 15 ; aucun pouvoir fiscal.", source: "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2007-01-1762"}

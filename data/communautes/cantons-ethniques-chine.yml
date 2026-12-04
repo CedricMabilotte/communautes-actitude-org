@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Le canton gère et protège ses ressources naturelles et exploite en priorité celles qu'il peut mettre en valeur ; les entreprises qui exploitent ces ressources tiennent compte des intérêts du canton et de l'embauche de la population minoritaire locale, règlement de 1993, art. 12.", source: "https://xzfg.moj.gov.cn/front/law/detail?LawID=384"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Le gouvernement du canton utilise, dans l'exercice de ses fonctions, la langue et l'écriture d'usage courant dans la localité, règlement de 1993, art. 5 ; le texte ne désigne pas nommément la langue minoritaire et ne lui donne pas de statut officiel.", source: "https://xzfg.moj.gov.cn/front/law/detail?LawID=384"}
   education: {valeur: "partiel", note: "Les écoles primaires et secondaires du canton peuvent enseigner dans la langue minoritaire d'usage local, tout en diffusant le putonghua (chinois standard) ; les écoles qui enseignent dans la langue minoritaire peuvent recevoir un budget de fonctionnement et des effectifs supérieurs à ceux des écoles ordinaires, règlement de 1993, art. 14.", source: "https://xzfg.moj.gov.cn/front/law/detail?LawID=384"}

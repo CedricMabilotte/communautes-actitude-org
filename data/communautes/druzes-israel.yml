@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Tribunaux religieux druzes créés par la loi de 1962, réservés aux Druzes et seuls compétents pour leur mariage et leur divorce, ce qui relève du statut personnel ; ce sont des juridictions de l'État : leurs juges (qadi madhhab) sont nommés après avis d'une commission présidée par le ministre de la Justice, où siège le président du Conseil religieux druze (art. 11), et ils sont rattachés à ce ministère depuis 2001. La communauté ne désigne pas elle-même ses juges.", source: "https://he.wikipedia.org/wiki/%D7%91%D7%AA%D7%99_%D7%94%D7%93%D7%99%D7%9F_%D7%94%D7%93%D7%AA%D7%99%D7%99%D7%9D_%D7%94%D7%93%D7%A8%D7%95%D7%96%D7%99%D7%99%D7%9D"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_applicable", note: "Fiche à base personnelle : le régime porte sur des personnes et des biens cultuels, sans territoire ni ressource naturelle.", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

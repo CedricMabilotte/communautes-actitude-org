@@ -30,6 +30,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Protocole d'Abyei, sections 1.1.2 et 5.1 : le territoire est défini comme la zone des neuf chefferies ngok dinka transférées au Kordofan en 1905 ; sentence arbitrale de 2009, par. 770 : limites fixées (10°10' N, 27°50' E, 29°00' E), « revendication dominante légitime » des Ngok sur le territoire au sud de 10°10' N confirmée, droits secondaires d'usage des terres des Ngok et des Misseriya et droit de pâturage des Misseriya maintenus ; aucun titre foncier collectif n'est prévu.", source: "https://legal.un.org/riaa/cases/vol_XXX/145-416.pdf"}
   ressources: {valeur: "partiel", note: "Protocole d'Abyei, section 3.1.5 : deux pour cent des revenus pétroliers nets de la zone sont partagés « localement avec les Ngok Dinka » pendant la période intérimaire (2005-2011), et deux pour cent avec les Misseriya (section 3.1.6) ; l'accord du 20 juin 2011 (par. 41) maintient le Protocole jusqu'au règlement du statut final sans fixer de nouveau partage.", source: "https://www.peaceagreements.org/media/documents/ag583_55dc1c528ce29.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

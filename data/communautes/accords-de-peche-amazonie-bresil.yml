@@ -24,6 +24,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Les accords réglementés par l'IBAMA fixent l'accès et les formes d'usage des ressources de pêche d'un ensemble de lacs (engins interdits, périodes de fermeture, lacs affectés à la subsistance, à la pêche commerciale ou à la reproduction des animaux) ; la loi brésilienne traite les cours d'eau comme voies publiques, ce qui empêche de réserver la pêche aux seuls riverains.", source: "https://www.scielo.br/j/asoc/a/Xcr5CQ43KCYyCnhR4Gkrrxj/?lang=pt"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

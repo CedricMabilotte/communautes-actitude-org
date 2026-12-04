@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Toute la terre de l'île appartient à la Couronne et aucun titre de pleine propriété (freehold) ne peut y être créé ; le ministre ne peut accorder de bail perpétuel résidentiel qu'à un Islander, et un bail ne passe à un non-Islander que si le Board constate qu'aucun Islander n'est disposé à le reprendre (Lord Howe Island Act 1953, art. 23(4)) ; tout transfert est approuvé par le ministre sur recommandation du Board, et un transfert à un non-Islander exige aussi l'accord du gouverneur.", source: "https://www.lhib.nsw.gov.au/sites/default/files/2023-11/Information%20Sheet%203%20-%20Owning%20and%20Inheriting%20Land%20on%20Lord%20Howe%20Island.PDF"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

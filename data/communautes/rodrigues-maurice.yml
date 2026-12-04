@@ -30,6 +30,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Les terres et biens de l'État situés à Rodrigues ont été transférés à l'Assemblée régionale « au nom de la République de Maurice », sous réserve du State Lands Act (loi sur les terres domaniales) (loi n° 39 de 2001, s. 54) ; les terres domaniales et l'aménagement du territoire figurent dans la 4e annexe.", source: "https://mauritiuslii.org/akn/mu/act/2001/39/eng@2017-06-30"}
   ressources: {valeur: "partiel", note: "La 4e annexe de la loi n° 39 de 2001 confie à l'Assemblée la politique de la pêche, des forêts, des parcs marins et des ressources en eau à Rodrigues (s. 26), sans transfert de propriété des ressources.", source: "https://mauritiuslii.org/akn/mu/act/2001/39/eng@2017-06-30"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "partiel", note: "Une loi d'application du chapitre VIA ne peut être modifiée sans l'accord de l'Assemblée régionale, sauf vote final des deux tiers de tous les membres de l'Assemblée nationale (Constitution, art. 75E).", source: "https://www.constituteproject.org/constitution/Mauritius_2016"}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "partiel", note: "L'administration de l'éducation et la formation professionnelle figurent parmi les domaines de l'Assemblée régionale (loi n° 39 de 2001, s. 26 et 4e annexe).", source: "https://mauritiuslii.org/akn/mu/act/2001/39/eng@2017-06-30"}

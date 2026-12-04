@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le Revenue Order No. 1 du 17 mai 1917, loi antérieure maintenue par l'art. 371F (k), interdit aux Bhutia et aux Lepcha de vendre, hypothéquer ou sous-louer leurs terres à une personne qui n'est ni bhutia ni lepcha sans autorisation expresse du Durbar (gouvernement du royaume) ; la Haute Cour du Sikkim l'applique le 21 juin 2024. Restriction de cession entre individus, sans propriété collective.", source: "https://web.archive.org/web/20240611190337/https://hcs.gov.in/hcs/sites/default/files/rules/sikkimcodevol2.pdf"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Loi n° 5 de 1977 sur les langues officielles, art. 2 : le bhutia et le lepcha figurent parmi les langues employées pour tous les usages officiels de l'État, aux côtés du népali, du limbu et d'autres langues ajoutées depuis (dernier ajout en 2022) ; les notifications fixant les dates d'application n'ont pas été consultées.", source: "https://prsindia.org/files/bills_acts/acts_states/sikkim/1977/1977SK5.pdf"}
   education: {valeur: "non_etabli", note: "", source: ""}

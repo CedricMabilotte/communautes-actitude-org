@@ -29,7 +29,8 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Droit issu de traité, protégé par l'art. 35 de la Loi constitutionnelle de 1982, de pêcher, chasser et cueillir pour se procurer une subsistance convenable (Marshall, 17 septembre 1999, par. 7 et 61) ; limité au territoire traditionnel de chaque communauté et réglementable pour la conservation ou d'autres objectifs publics réels et impérieux, dont l'équité économique et régionale (Marshall, 17 novembre 1999, par. 17, 40 et 41).", source: "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/1739/index.do"}
-  consentement: {valeur: "partiel", note: "« Les peuples autochtones ont le droit d'être consultés à propos des restrictions à l'exercice des droits ancestraux ou issus de traités » (Marshall, 17 novembre 1999, sommaire et par. 43) ; il s'agit d'une obligation de consultation, non d'un consentement.", source: "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/1740/index.do"}
+  consultation: {valeur: "partiel", note: "« Les peuples autochtones ont le droit d'être consultés à propos des restrictions à l'exercice des droits ancestraux ou issus de traités » (Marshall, 17 novembre 1999, sommaire et par. 43) ; il s'agit d'une obligation de consultation, non d'un consentement.", source: "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/item/1740/index.do"}
+  consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}

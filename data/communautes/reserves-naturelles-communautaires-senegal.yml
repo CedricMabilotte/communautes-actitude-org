@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Les réserves naturelles communautaires font partie du domaine forestier protégé, dont la gestion est confiée aux collectivités territoriales (Code forestier 2018, art. 2, définition 16, et art. 9) ; les droits d'exploitation des forêts du domaine national appartiennent à l'État (art. 9) et les droits d'usage n'entraînent aucun droit de disposer des lieux (art. 29).", source: "https://faolex.fao.org/docs/pdf/Sen191599.pdf"}
   ressources: {valeur: "partiel", note: "Les populations riveraines disposent de droits d'usage (bois mort, fruits, gommes, miel, parcours du bétail, bois de construction, bois sacré pour le culte) (Code forestier 2018, art. 29) ; l'exploitation des forêts relevant des collectivités territoriales exige l'autorisation du conseil départemental après avis du conseil municipal (art. 13).", source: "https://faolex.fao.org/docs/pdf/Sen191599.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

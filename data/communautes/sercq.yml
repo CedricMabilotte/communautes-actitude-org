@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "La Cour du sénéchal, organisée par la Reform (Sark) Law, 2008, a une compétence civile illimitée et une compétence pénale limitée (un mois d'emprisonnement, amende de niveau 4) ; appel devant la Cour royale de Guernesey. Le sénéchal est nommé par le seigneur de Sercq avec l'approbation du lieutenant-gouverneur.", source: "https://www.guernseyroyalcourt.gg/article/4135/Court-of-the-Seneschal"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "partiel", note: "Le parlement de Guernesey légifère pour Sercq dans les matières autres que pénales avec le consentement des Chief Pleas (voir consentement).", source: "https://supremecourt.uk/uploads/uksc_2013_0155_judgment_fe5c3aa710.pdf"}
   consentement: {valeur: "partiel", note: "Selon la Cour suprême du Royaume-Uni (2014), le parlement de Guernesey légifère pour Sercq en matière pénale sans consentement des Chief Pleas et dans les autres matières avec leur consentement ; le Parlement britannique garde en droit un pouvoir de légiférer sans consentement.", source: "https://supremecourt.uk/uploads/uksc_2013_0155_judgment_fe5c3aa710.pdf"}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

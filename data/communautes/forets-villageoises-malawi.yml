@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Un comité foncier coutumier peut, sur l'avis du directeur des forêts, délimiter sur une terre coutumière non attribuée une aire forestière villageoise protégée et gérée « au profit de cette communauté villageoise » (Forestry Act 1997, s. 30) ; l'accord de gestion peut attribuer des parcelles à des personnes ou à des familles pour le reboisement et les leur retirer (s. 31(1)(c)) ; la loi ne confère pas de titre de propriété sur le sol.", source: "https://malawilii.org/akn/mw/act/1997/11/eng@2020-06-19"}
   ressources: {valeur: "partiel", note: "L'accord de gestion fixe l'usage et la destination des produits et des recettes (Forestry Act 1997, s. 31(1)(b)) ; toute cession de produits d'une aire forestière villageoise suit l'accord, et le bois excédant les besoins domestiques est cédé par le comité villageois au profit de la communauté (s. 50) ; la personne ou la communauté qui protège un arbre ou une forêt sur une terre qu'elle a le droit d'utiliser en acquiert la propriété avec un droit de récolte durable (s. 34(1)) ; la cogestion des réserves de l'État exclut l'extraction commerciale (s. 25(2)(a)).", source: "https://malawilii.org/akn/mw/act/1997/11/eng@2020-06-19"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

@@ -27,7 +27,8 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "La pêche et le ramassage professionnels dans la réserve sont réservés aux titulaires de permis inscrits à un recensement propre, approuvé et mis à jour par la Direction générale après avis de l'organe de gestion, et limités aux embarcations de 1,5 GT (jauge brute) au plus, sauf dérogations (décret 28/2009, art. 8 et 9) ; la récolte du naissain de moule passe par un accord entre les confréries et les concessionnaires de cultures (art. 4 d).", source: "https://www.xunta.gal/dog/Publicados/2009/20090217/AnuncioA442_es.html"}
-  consentement: {valeur: "partiel", note: "Le plan de gestion intégrale 2024-2026 d'Os Miñarzos prévoit que la proposition de plan est soumise aux professionnels recensés, par leurs associations ou en assemblée, avant l'avis de l'organe de gestion (point 4.2.1) ; aucune obligation légale de consentement n'a été trouvée.", source: "https://www.pescadegalicia.gal/reservas/2024/P.%20X.%20I.%20Minarzos.pdf"}
+  consultation: {valeur: "partiel", note: "Le plan de gestion intégrale 2024-2026 d'Os Miñarzos prévoit que la proposition de plan est soumise aux professionnels recensés, par leurs associations ou en assemblée, avant l'avis de l'organe de gestion (point 4.2.1) ; aucune obligation légale de consentement n'a été trouvée.", source: "https://www.pescadegalicia.gal/reservas/2024/P.%20X.%20I.%20Minarzos.pdf"}
+  consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}

@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La zone établie par transfert de gestion est une zone clairement délimitée dont l'État délègue la gestion des ressources aux membres des communautés de pêcheurs ; elle doit être couverte par un plan d'aménagement des pêcheries (arrêté n° 29211/2017, art. 1 et 2) et porte sur des ressources du domaine de l'État ou des collectivités territoriales (décret n° 2016-1352, art. 13) ; aucun texte ne confère de propriété.", source: "https://faolex.fao.org/docs/pdf/mad179721.pdf"}
   ressources: {valeur: "partiel", note: "Le Code de 2015 place les transferts de gestion des ressources halieutiques et des écosystèmes aquatiques aux communautés locales de base sous la compétence de l'autorité chargée de la pêche (art. 15) ; le groupement peut demander une APGL, sous forme de réserve de pêche ou de zone établie par transfert de gestion, et peut en consacrer une partie au paiement des services écosystémiques ou à l'écotourisme (arrêté n° 29211/2017, art. 5 et 8) ; aucun texte trouvé ne réserve l'accès à la zone aux seuls membres de la communauté.", source: "https://www.dcn-pac.mg/uploads/loi/5d836f7ded9833bafec7e9f6e7ad5b40.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

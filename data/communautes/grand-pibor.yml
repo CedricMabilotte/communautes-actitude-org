@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Des affaires sont jugées selon le droit coutumier murle (Murle Customary Law) ; en septembre 2026 le conseil des ministres de la zone a approuvé la création d'une cour d'appel coutumière des chefs murle, encore soumise au conseil législatif.", source: "https://www.eyeradio.org/article/pibor-council-approves-establishment-of-murle-customary-court-of-appeal"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le code forestier (art. L. 272-4 à L. 272-6) permet des droits d'usage collectifs, des concessions et des cessions de terres domaniales aux communautés ; les zones de droits d'usage ne transfèrent pas la propriété.", source: "https://www.senat.fr/rap/r19-337/r19-33719.html"}
   ressources: {valeur: "partiel", note: "Les droits d'usage collectifs portent sur les ressources de subsistance ; le Sénat relève en 2020 qu'une lecture restrictive de la « subsistance » empêche toute exploitation économique, même limitée.", source: "https://www.senat.fr/rap/r19-337/r19-33719.html"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

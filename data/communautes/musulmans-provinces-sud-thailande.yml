@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Un juge musulman (Dato' Yutitham) siège avec les juges civils des tribunaux de première instance des quatre provinces pour les affaires de famille et de succession entre musulmans ; sa décision sur le droit islamique est sans appel, loi de 1946 (d'après l'article de la revue Ahkam, 2023 ; texte de la loi non consulté). Les faits sont établis par les juges civils selon la procédure civile.", source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "Le groupe peut infliger une amende à l'usager qui agit contre le plan d'opération et recouvrer le montant du dommage (art. 21 (1) de la loi de 2019) ; s'il ne peut agir, il saisit le bureau forestier de division (art. 21 (2)).", source: "https://faolex.fao.org/docs/pdf/nep202856.pdf"}
   terres: {valeur: "partiel", note: "La forêt communautaire est une partie de la forêt nationale remise au groupe avec un certificat de transfert (art. 18 (1) et (3) de la loi de 2019) ; la propriété reste à l'État et l'agent forestier peut reprendre la forêt si le plan n'est pas appliqué, avec recours dans les 35 jours devant le directeur forestier provincial, dont la décision est définitive (art. 19), et nouvelle remise au groupe si la décision est annulée (art. 20).", source: "https://faolex.fao.org/docs/pdf/nep202856.pdf"}
   ressources: {valeur: "partiel", note: "Le groupe développe, protège, utilise et gère la forêt et fixe librement le prix des produits forestiers avant de les vendre (art. 18 (1) de la loi de 2019) ; il peut mener des entreprises forestières et de l'écotourisme prévues au plan (art. 18 (7) et 34), dans les limites du plan approuvé.", source: "https://faolex.fao.org/docs/pdf/nep202856.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

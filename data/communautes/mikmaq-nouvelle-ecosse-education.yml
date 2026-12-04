@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Les réserves sont détenues par la Couronne à l'usage et au profit des bandes, Loi sur les Indiens, art. 18(1) ; ce régime est commun à toutes les Premières Nations et n'est pas modifié par la loi sur l'éducation.", source: "https://laws-lois.justice.gc.ca/fra/lois/I-5/page-3.html"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "La Mi'kmaw Language Act de 2022 reconnaît le mi'kmaw comme langue d'origine de la province, art. 2 a), et crée un comité conjoint, dont quatre membres sont nommés par Mi'kmaw Kina'matnewey et un par chacune des 13 communautés mi'kmaq de la province, pour élaborer une stratégie de revitalisation, art. 5(1) et 5(6) ; le mi'kmaw n'y reçoit pas le statut de langue officielle.", source: "https://nslegislature.ca/sites/default/files/legc/statutes/mi'kmaw%20language.pdf"}
   education: {valeur: "partiel", note: "Chaque communauté offre aux résidents de sa réserve des programmes et services d'éducation primaire, élémentaire et secondaire, qui doivent être comparables à ceux des autres systèmes canadiens pour permettre le passage d'un système à l'autre, loi fédérale de 1998, art. 7 ; les articles 114 à 122 de la Loi sur les Indiens (écoles) cessent de s'appliquer, art. 11.", source: "https://laws-lois.justice.gc.ca/fra/lois/M-7.6/page-1.html"}

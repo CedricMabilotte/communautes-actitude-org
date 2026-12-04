@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "reconnu", note: "L'irlandais, langue nationale, est la première langue officielle de l'État, Constitution, art. 8 ; dans une zone Gaeltacht, une fois un arrêté sur les noms de lieux pris, seule la forme irlandaise du nom a valeur légale, Official Languages Act 2003, s. 33 (2) ; la section 18E insérée en 2021 charge le ministre de fixer par arrêté la date à laquelle l'irlandais devient langue de travail des bureaux publics situés dans ces aires et langue de tous leurs services ; le plan linguistique vise l'usage accru de l'irlandais dans la vie familiale, scolaire, publique et commerciale de l'aire, Gaeltacht Act 2012, s. 7 (6).", source: "https://www.irishstatutebook.ie/eli/cons/en/html"}
   education: {valeur: "non_etabli", note: "La loi sur l'éducation de 1998, s. 6 (j), donne au système éducatif national l'objectif de contribuer au maintien de l'irlandais comme langue première de la communauté dans les zones Gaeltacht ; il s'agit d'un objectif général du système national : les écoles y restent, sans institution scolaire propre aux aires ni maîtrise par la communauté.", source: "https://www.irishstatutebook.ie/eli/1998/act/51/section/6/enacted/en/html"}

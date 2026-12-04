@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "L'approbation de gestion porte sur la forêt domaniale et « n'est pas un droit de propriété sur la zone forestière » (règlement ministériel n° 9 de 2021, art. 7 (2)) ; elle est accordée pour 35 ans et peut être prolongée (art. 8 (1)) ; le titulaire ne peut ni la céder, ni donner la zone en garantie, ni la louer, ni l'utiliser à d'autres fins ; si la zone est déclarée projet stratégique national, le ministre modifie l'approbation (art. 97).", source: "https://pasal.id/peraturan/permen/permen-lhk-no-9-tahun-2021"}
   ressources: {valeur: "partiel", note: "Le titulaire a le droit de gérer et d'utiliser la zone selon les savoirs locaux (kearifan lokal), de tirer profit des ressources génétiques et de développer une économie fondée sur la forêt (règlement ministériel n° 9 de 2021, art. 90) ; il doit tenir le registre des produits forestiers et payer les recettes non fiscales dues à l'État (art. 93 (1) f et g) ; la plantation de palmiers à huile est interdite sur toute la zone, la coupe d'arbres et les engins mécaniques dans la partie classée forêt de protection.", source: "https://pasal.id/peraturan/permen/permen-lhk-no-9-tahun-2021"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

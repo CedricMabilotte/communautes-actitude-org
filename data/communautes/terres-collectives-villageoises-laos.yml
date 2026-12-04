@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Loi foncière de 2019, art. 81 : droit d'usage collectif des terres de l'État attribué aux villageois d'un ou de plusieurs villages, sans droit de cession, de vente, d'échange, de location, de concession, d'apport en coentreprise ni de garantie ; L'État reste propriétaire. L'instruction n° 564/NLMA de 2007, antérieure à la loi de 2019 et prise sous la loi foncière de 2003 que l'article 188 de la loi de 2019 remplace, prévoyait que les terres collectives sont gérées par l'État, attribuées pour un usage commun et interdites de vente, de cession, de location et de concession ; l'article 188 abroge seulement les dispositions contraires et son maintien en vigueur n'est pas vérifié.", source: "https://laolandinfo.org/wp-content/uploads/2021/05/Land-Law-2019_Eng-Unofficial-Translation.pdf"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

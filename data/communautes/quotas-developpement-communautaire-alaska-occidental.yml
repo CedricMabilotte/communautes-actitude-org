@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "reconnu", note: "La loi fixe la part du programme dans les captures autorisées de chaque pêcherie dirigée de la mer de Béring et des Aléoutiennes au niveau du 1er mars 2006, et à 10,7 % (prises dirigées et accessoires) pour les pêcheries autres que le flétan, la morue charbonnière, le lieu jaune et le crabe à compter du 1er janvier 2008 ; chaque entité récolte la même part qu'en 2006, avec les droits de transformation associés, et les cessions entre entités sont permises (16 U.S.C. § 1855 (i) (1) (B) et (C)) ; chaque entité peut placer jusqu'à 20 % de ses investissements annuels dans des projets sans lien avec la pêche situés dans sa région, le reste allant à des projets liés à la pêche ou conformes à ses pratiques antérieures au 1er mars 2006 (§ 1855 (i) (1) (E) (iii) et (iv)).", source: "https://www.law.cornell.edu/uscode/text/16/1855"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Le roumain est la seule langue officielle (Constitution, art. 13). L'article 120 al. 2 (révision de 2003) prévoit l'usage oral et écrit de la langue d'une minorité devant l'administration locale là où elle est « significative » ; le Code administratif de 2019 (art. 94) fixe ce seuil à plus de 20 % des habitants au dernier recensement. L'article 128 garantit l'usage de la langue maternelle devant les tribunaux.", source: "https://www.constituteproject.org/constitution/Romania_2003"}
   education: {valeur: "partiel", note: "Constitution, art. 32 al. 3 : le droit d'apprendre sa langue maternelle et d'être instruit dans cette langue est garanti, selon des modalités fixées par la loi ; le Comité consultatif de la Convention-cadre relève en 2023 un enseignement dans 12 langues minoritaires, avec un manque d'enseignants pour plusieurs d'entre elles.", source: "https://rm.coe.int/5th-op-romania-fr/1680ac3918"}

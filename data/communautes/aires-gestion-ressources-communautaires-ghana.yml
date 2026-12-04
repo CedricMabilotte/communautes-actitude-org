@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Le certificat de dévolution délivré par le ministre donne au comité exécutif de la CREMA le droit de gérer les ressources forestières et la faune dans les limites de la CREMA, selon un plan de gestion ; la Constitution de 1992 laisse la propriété du sol aux autorités coutumières (stools et skins, c'est-à-dire les chefferies) et le droit de gérer les ressources naturelles à l'État. La loi de 2023 (Act 1115, sections 16 à 18) donne une base législative au dispositif.", source: "https://pmc.ncbi.nlm.nih.gov/articles/PMC3720029/"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

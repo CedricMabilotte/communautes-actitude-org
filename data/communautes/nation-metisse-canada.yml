@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "R. c. Powley (2003) reconnaît aux membres de la communauté métisse de Sault Ste. Marie un droit ancestral collectif de chasser pour se nourrir, garanti par l'article 35 ; accords provinciaux de récolte : Manitoba–Manitoba Metis Federation (29 septembre 2012, carte de récolteur de la fédération acceptée comme preuve d'identité, zone désignée) et Ontario–Métis Nation of Ontario (accord-cadre du 3 mai 2018, cartes de récolteur de la Métis Nation of Ontario reconnues dans les zones de récolte identifiées) ; ces droits restent soumis aux mesures de conservation.", source: "https://www.metisnation.org/wp-content/uploads/2020/12/r-v-powley-2003-scc-43-1.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

@@ -32,6 +32,7 @@ droits:
   justice_propre: {valeur: "reconnu", note: "Loi fondamentale modifiée, art. 101 : les matières de statut personnel relèvent des tribunaux de la charia et des tribunaux religieux, « conformément à la loi » ; des tribunaux ecclésiastiques jugent le statut personnel des chrétiens (rapport CCPR/C/PSE/1, par. 275). Les juges des tribunaux du patriarcat grec orthodoxe de Jérusalem, compétent en Israël, en Jordanie et en Palestine, sont désignés par le patriarche et le Saint-Synode et rémunérés par le patriarcat (Engelcke, 2022).", source: "https://www.constituteproject.org/constitution/Palestine_2005"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_applicable", note: "Fiche à base personnelle : le régime porte sur des personnes et des biens cultuels, sans territoire ni ressource naturelle.", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "L'arabe est la langue officielle (Loi fondamentale, art. 4) ; aucun texte trouvé ne règle l'usage d'une langue propre aux Églises reconnues.", source: "https://www.constituteproject.org/constitution/Palestine_2005"}
   education: {valeur: "non_etabli", note: "", source: ""}

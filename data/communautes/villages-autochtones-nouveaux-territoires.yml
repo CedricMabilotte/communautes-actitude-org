@@ -32,6 +32,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La politique des petites maisons (1972) ouvre à chaque habitant autochtone, homme âgé d'au moins 18 ans descendant en ligne masculine d'un résident de 1898 d'un village reconnu, une seule concession dans sa vie pour bâtir une maison de trois étages au plus dans la zone de village ou ses abords ; le représentant des habitants autochtones ou le comité rural certifie le statut du demandeur. Le gouvernement indique que la Cour d'appel final a confirmé le 5 novembre 2021 que les trois formes de concession relèvent de l'art. 40 de la Loi fondamentale. Le droit est attribué à des individus et la maîtrise collective des terres de village n'est pas établie par les sources consultées ; la valeur « partiel » tient à la protection constitutionnelle d'un régime foncier propre au groupe : l'art. 40 de la Loi fondamentale protège les droits et intérêts traditionnels légaux des habitants autochtones, et l'art. 122 maintient inchangé le loyer foncier des terres rurales tenues par leurs descendants en ligne masculine.", source: "http://www.landsd.gov.hk/en/images/doc/NTSHP_E_text.pdf"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

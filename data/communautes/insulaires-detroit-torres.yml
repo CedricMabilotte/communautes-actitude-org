@@ -28,6 +28,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La décision Mabo (No 2) du 3 juin 1992, rendue à la demande d'habitants de l'île de Mer (Murray Island), reconnaît un titre autochtone limité ; le Native Title Act 1993 facilite sa reconnaissance (Archives nationales d'Australie). Détermination de titre sur la mer (affaire Akiba, 2013) non vérifiée.", source: "https://www.naa.gov.au/explore-collection/first-australians/eddie-koiki-mabo-and-mabo-case"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

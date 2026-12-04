@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Toute la terre du district est transférée au conseil à sa constitution, loi de 1997, art. 42 (1) ; le conseil décide de l'attribution et de l'usage des terres, art. 23 (i) ; le gouvernement garde le pouvoir d'exproprier pour un usage public ou la défense, art. 42 (3).", source: "https://faolex.fao.org/docs/pdf/IND227527.pdf"}
   ressources: {valeur: "partiel", note: "Gestion des forêts non délimitées et usage des canaux pour l'agriculture, loi de 1997, art. 23 (xi) et (xii).", source: "https://faolex.fao.org/docs/pdf/IND227527.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "reconnu", note: "Le bhoti et le purgi sont langues officielles avec l'anglais, le hindi et l'ourdou, Ladakh Official Languages Regulation 2025 ; le conseil a la charge de la promotion des langues et de la culture, loi de 1997, art. 23 (x).", source: "https://m.thewire.in/article/government/issue-of-statehood-and-sixth-schedule-unresolved-ladakh-leaders-as-union-govt-notifies-new-rules"}
   education: {valeur: "partiel", note: "Pouvoirs exécutifs du conseil en matière d'éducation et de formation professionnelle, loi de 1997, art. 23 (xvi) et (xx).", source: "https://faolex.fao.org/docs/pdf/IND227527.pdf"}

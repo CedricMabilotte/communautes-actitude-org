@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le sol des communaux d'État appartient à l'État ; le droit d'usage « appartient au village ou au hameau qui l'exerce depuis les temps anciens » (fjellova § 2). Les exploitants agricoles peuvent obtenir, en vertu de la fjellova, l'attribution de terres du communal pour un alpage (seter) ou un pâturage ; la loi restreint la disposition et la vente du sol (§ 12 et § 13).", source: "https://snl.no/statsallmenning"}
   ressources: {valeur: "partiel", note: "Les exploitations agricoles qui détiennent le plein droit de communal peuvent avoir un droit de pâturage, d'alpage, de chasse, de piégeage et de pêche ; les habitants permanents du village peuvent aussi avoir des droits propres, surtout de chasse et de pêche (fjellova § 2). Le droit au bois relève d'une autre loi, la statsallmenningsloven du 19 juin 1992 n° 60.", source: "https://snl.no/statsallmenning"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

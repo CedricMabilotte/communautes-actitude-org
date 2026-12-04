@@ -24,6 +24,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Les comités locaux exercent les pouvoirs du district régional sur l'extraction et le dépôt de sable, de gravier et de terre (Islands Trust Act, art. 29(1)(a)(ii)) ; l'Islands Trust Conservancy (organe de conservation du Trust) peut acquérir et détenir des terres pour l'objet du Trust (art. 41) ; la loi ne confère pas d'autre compétence sur les ressources naturelles.", source: "https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96239_01"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

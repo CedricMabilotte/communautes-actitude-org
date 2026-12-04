@@ -26,6 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Le TECAM délimite une aire géographique dont l'aménagement relève des organisations paysannes ; le décret précise qu'il ne constitue pas un titre collectif de propriété et n'a pas d'effet sur la propriété privée (décret 780 de 2024, art. 2.14.26.1.3).", source: "https://www.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=242896"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

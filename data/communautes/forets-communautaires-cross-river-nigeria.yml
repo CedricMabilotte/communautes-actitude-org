@@ -24,6 +24,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La loi définit la forêt communautaire comme une forêt sur des terres communautaires où les communautés exercent des droits d'usage exclusifs fondés sur le droit coutumier (loi n° 3 de 2010, section 105) ; la constitution d'une réserve forestière communautaire reste soumise à la loi foncière fédérale de 1978 (Land Use Act), qui régit la propriété du sol (section 26).", source: "https://faolex.fao.org/docs/pdf/nig151694.pdf"}
   ressources: {valeur: "partiel", note: "L'association gère les ressources de la forêt communautaire pour leur usage durable et le partage des bénéfices (loi n° 3 de 2010, sections 59 et 60) ; la politique forestière de 2019 prévoit le partage des revenus des forêts communautaires à 70 % pour la communauté et 30 % pour l'État (section 3.1.3.5).", source: "https://cdn.cdp.net/cdp-production/comfy/cms/files/files/000/006/631/original/ValidatedCROSSRIVERSTATEFORESTPOLICY2019_(2).pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}

@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La terre communale appartient à l'État, qui la détient en fiducie (trust, gestion pour le compte d'autrui) au profit des communautés traditionnelles ; aucun droit de pleine propriété (freehold) ne peut y être accordé ni acquis (art. 17 de la loi de 2002). La conservancy ne reçoit aucun titre foncier ; un bail ne peut y être accordé si l'usage prévu va à l'encontre du plan de gestion et d'utilisation du comité (art. 31 (4)).", source: "https://faolex.fao.org/docs/pdf/nam64022.pdf"}
   ressources: {valeur: "partiel", note: "Art. 24A (4) et (5) : le comité exerce, au nom de la communauté, des droits et des devoirs sur l'usage consommatif (chasse, prélèvement) et non consommatif (usages récréatifs, éducatifs, scientifiques, culturels) et la gestion durable du gibier ; les droits et devoirs d'un propriétaire ou d'un locataire de terres sur le gibier s'appliquent au comité (art. 24A (5)) ; le comité doit prévoir une répartition équitable des bénéfices (art. 24A (2) (c)). Les droits portent sur la faune, pas sur le sol ni le sous-sol.", source: "https://faolex.fao.org/docs/pdf/nam18004.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

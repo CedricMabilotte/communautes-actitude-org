@@ -25,6 +25,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "La ZOVIC est une partie du terroir de la communauté de base, « affectée par elle » à l'exploitation des ressources cynégétiques (code forestier de 2011, art. 103) ; le texte porte sur l'affectation et la gestion, non sur la propriété du sol.", source: "https://faolex.fao.org/docs/pdf/bkf106703.pdf"}
   ressources: {valeur: "partiel", note: "La communauté exploite la faune de la zone et peut en confier l'exploitation par amodiation (location d'un droit de chasse) à des professionnels de la faune (code forestier de 2011, art. 104) ; les espèces restent soumises aux listes de protection fixées par décret (art. 107 à 109).", source: "https://faolex.fao.org/docs/pdf/bkf106703.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

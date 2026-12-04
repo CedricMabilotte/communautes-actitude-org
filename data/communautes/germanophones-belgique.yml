@@ -24,6 +24,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "reconnu", note: "La région de langue allemande est une des quatre régions linguistiques, Constitution, art. 4 ; le parlement de la Communauté règle l'emploi des langues dans l'enseignement, art. 130 § 1, 5°.", source: "https://www.constituteproject.org/constitution/Belgium_2014"}
   education: {valeur: "reconnu", note: "L'enseignement relève du parlement de la Communauté, dans les limites de l'article 127 (âge de l'obligation scolaire, diplômes, pensions des enseignants restent fédéraux), Constitution, art. 130 § 1, 3°.", source: "https://www.constituteproject.org/constitution/Belgium_2014"}

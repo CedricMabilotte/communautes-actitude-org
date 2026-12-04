@@ -27,6 +27,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "Le statut (art. 60) attribue au gouvernement régional, qui les perçoit et les administre directement, 45 % des redevances d'hydrocarbures (regalías) qui forment les 11 % perçus par le département de Tarija et lui permet (art. 45) de participer à des entreprises d'industrialisation et de distribution d'hydrocarbures ; le sous-sol reste propriété de l'État.", source: "https://web.oep.org.bo/wp-content/uploads/2016/12/gran_chaco.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "Le statut (art. 3) établit dans la région l'« uso preferente » (usage préférentiel) du castillan, du guarani, du weenhayek et du tapiete, sans écarter les autres langues officielles de l'État.", source: "https://web.oep.org.bo/wp-content/uploads/2016/12/gran_chaco.pdf"}
   education: {valeur: "non_etabli", note: "", source: ""}

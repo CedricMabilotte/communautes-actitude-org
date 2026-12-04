@@ -38,6 +38,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "Art. 63 de la Constitution de 2010 : les terres communautaires appartiennent aux communautés identifiées par l'ethnie ou la culture, y compris les terres ancestrales et celles occupées traditionnellement par des chasseurs-cueilleurs. Aucun titre collectif ogiek n'a été délivré ; la Cour africaine l'a ordonné en 2022 et constate en 2025 qu'il ne l'est pas.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

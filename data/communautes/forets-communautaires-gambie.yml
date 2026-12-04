@@ -29,6 +29,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "L'accord définitif (CFMA) confère à la communauté la propriété de la forêt communautaire pour une durée indéterminée (loi forestière de 1998, art. 67, al. 5), mais le ministre peut retirer le statut si une évaluation conclut à une gestion non durable (art. 72), et un accord préliminaire non rempli fait retour à la forêt d'État sans indemnité (art. 63). Sous la loi forestière de 2018, l'ordre ministériel de 2024 pris en vertu de son article 34 (1) désigne 29 forêts communautaires ; le maintien des dispositions de 1998 citées ci-dessus sous la loi de 2018 n'est pas vérifié.", source: "https://faolex.fao.org/docs/pdf/gam19052.pdf"}
   ressources: {valeur: "partiel", note: "La forêt communautaire sert à la production de bois, de bois de feu et de produits forestiers non ligneux, au pâturage, à la protection et à la conservation (loi forestière de 1998, art. 9, al. 3) ; le comité est exempté des droits de licence et de permis pour les produits prélevés dans sa forêt (art. 90), mais l'exploitation commerciale suit le plan de gestion et exige un permis du service forestier (règlement forestier de 1998, art. 39).", source: "https://faolex.fao.org/docs/pdf/gam50110.pdf"}
+  consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}
