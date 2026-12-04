@@ -93,9 +93,15 @@ PUBLIC_KEYS = ["uid", "nom", "endonyme", "territoire", "etats", "region", "coord
 
 NNBSP = "\u202f"
 
+NBSP = "\u00a0"
 def typo(t):
     t = re.sub(r"[ \u00a0]([:;?!»])", NNBSP + r"\1", t)
-    return re.sub(r"«[ \u00a0]", "«" + NNBSP, t)
+    t = re.sub(r"«[ \u00a0]", "«" + NNBSP, t)
+    # espaces insécables : milliers, pourcentages, unités, n°, art., §
+    t = re.sub(r"(?<![\d.,])(\d{1,3}) (\d{3})(?!\d)", r"\1" + NNBSP + r"\2", t)
+    t = re.sub(r"(\d) (%|km²|km2|ha|km|hab\.|m²)(?![\w])", r"\1" + NBSP + r"\2", t)
+    t = re.sub(r"\b(n°|nos?|art\.|arts\.|§|§§) (?=\d)", lambda m: m.group(1) + NBSP, t)
+    return t
 
 def e(s):
     x = tr(str(s if s is not None else ""))
