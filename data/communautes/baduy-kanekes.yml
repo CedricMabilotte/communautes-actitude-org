@@ -1,7 +1,7 @@
 uid: "baduy-kanekes"
 nom: "Baduy (Urang Kanekes)"
 endonyme: "Urang Kanekes"
-territoire: "Village coutumier (desa adat) de Kanekes, district de Leuwidamar, kabupaten de Lebak, province de Banten"
+territoire: "Village coutumier (desa adat) de Kanekes, sous-district (kecamatan) de Leuwidamar, kabupaten (district) de Lebak, province de Banten"
 etats: ["Indonésie"]
 region: "asie"
 coord: [-6.6, 106.2]
@@ -13,7 +13,7 @@ lieux: {valeur: 1, unite: "village coutumier (desa adat Kanekes)", annee: 2023, 
 surface_km2: {valeur: 52.12, annee: 2023, perimetre: "territoire du village coutumier de Kanekes, sur lequel s'exerce le droit foncier coutumier (5 212,41 ha selon l'art. 2 du règlement du chef de district n° 38 de 2023)", source: "https://pasal.id/peraturan/perbup/perbup-kab-lebak-no-38-tahun-2023"}
 villages: {valeur: 67, annee: 2023, perimetre: "hameaux (kampung) énumérés par le règlement : 3 de Baduy Dalam (Cikeusik, Cikertawana, Cibeo) et 64 de Baduy Luar", source: "https://pasal.id/peraturan/perbup/perbup-kab-lebak-no-38-tahun-2023"}
 resume: >-
-  Les Baduy, qui se nomment Urang Kanekes, vivent dans le village de Kanekes, au sud de la province de Banten, sur l'île de Java. Le règlement régional du kabupaten (district) de Lebak n° 32 de 2001 protège leur droit foncier coutumier (hak ulayat). Le règlement régional n° 1 de 2015 sur les villages fait de Kanekes un village coutumier (desa adat), et le règlement du chef de district n° 38 de 2023 en organise le gouvernement : le chef du village (Jaro Pamarentah) est désigné par l'institution coutumière, le droit coutumier baduy s'applique sur un territoire de 5 212,41 hectares, et ce territoire est soumis au droit foncier coutumier. Le règlement n° 98 de 2023 charge le gouvernement du district d'inscrire cette terre coutumière (mesure, cartographie, inscription sur la liste foncière) en vue de la reconnaissance du droit foncier de la communauté.
+  Les Baduy, qui se nomment Urang Kanekes, vivent dans le village de Kanekes, au sud de la province de Banten, sur l'île de Java. Le règlement régional du kabupaten (district) de Lebak n° 32 de 2001 protège leur droit foncier coutumier (hak ulayat). Le règlement régional n° 1 de 2015 sur les villages fait de Kanekes un village coutumier (desa adat), et le règlement du chef du kabupaten (Bupati) n° 38 de 2023 en organise le gouvernement : le chef du village (Jaro Pamarentah) est désigné par l'institution coutumière, le droit coutumier baduy s'applique sur un territoire de 5 212,41 hectares, et ce territoire est soumis au droit foncier coutumier. Le règlement n° 98 de 2023 charge le gouvernement du district d'inscrire cette terre coutumière (mesure, cartographie, inscription sur la liste foncière) en vue de la reconnaissance du droit foncier de la communauté.
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:

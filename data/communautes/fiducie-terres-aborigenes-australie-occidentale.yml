@@ -17,7 +17,7 @@ resume: >-
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
-  - {instrument: "Aboriginal Affairs Planning Authority Act 1972 (Australie-Occidentale), loi no 24 de 1972, sanctionnée le 9 juin 1972, version consolidée du 28 mai 2026", nature: "loi", annee: 1972, source: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1.html"}
+  - {instrument: "Aboriginal Affairs Planning Authority Act 1972 (Australie-Occidentale), loi n° 24 de 1972, sanctionnée le 9 juin 1972, version consolidée du 28 mai 2026", nature: "loi", annee: 1972, source: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/law_a1.html"}
   - {instrument: "Aboriginal Affairs Planning Authority Act Regulations 1972, règlement 8 (autorisations d'entrée sur les terres réservées)", nature: "loi", annee: 1972, source: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_29665.htm"}
 droits:
   autogouvernement: {valeur: "partiel", note: "La fiducie est une personne morale (s. 20) composée exclusivement de personnes d'ascendance aborigène, un président et six membres nommés par le ministre (s. 21) ; le ministre peut lui adresser des directives qu'elle doit suivre et n'est pas tenu par ses recommandations (s. 7).", source: "https://www.legislation.wa.gov.au/legislation/statutes.nsf/RedirectURL?OpenAgent&query=mrdoc_49436.htm"}
@@ -38,7 +38,7 @@ chronologie:
   - {annee: 1972, evenement: "Sanction de l'Aboriginal Affairs Planning Authority Act le 9 juin : création de l'Aboriginal Lands Trust et régime des terres réservées (partie III)."}
   - {annee: 1982, evenement: "Insertion de la section 21A : la fiducie peut déléguer sa consultation sur les autorisations d'entrée."}
   - {annee: 2010, evenement: "Insertion de la section 33A, qui confirme le pouvoir de consentir des baux sur les terres de la partie III."}
-  - {annee: 2013, evenement: "Entrée en vigueur, le 7 août, de la loi no 38 de 2012, qui abroge la partie IV de la loi."}
+  - {annee: 2013, evenement: "Entrée en vigueur, le 7 août, de la loi n° 38 de 2012, qui abroge la partie IV de la loi."}
   - {annee: 2026, evenement: "Consultation publique du 3 août au 4 septembre sur l'Aboriginal Affairs Planning Authority Amendment Bill 2026 : transfert des réserves de la partie III à des corporations aborigènes et délégation de la délivrance des autorisations."}
 fiabilite:
   verifie: ["Sections 7, 8, 20, 21, 21A, 23, 24, 27, 28, 30, 31, 32 et 33A de la loi, version consolidée du 28 mai 2026 (legislation.wa.gov.au).", "285 propriétés distinctes, dont 81 réserves de la partie III, et 218 797 km² au total dans le jeu de données officiel DPLH-003, relevé le 1er octobre 2026.", "Chiffres du ministère (page mise à jour le 3 décembre 2025) : environ 22 millions d'hectares, 8,7 % de l'État, 12 000 habitants estimés, 142 établissements permanents, 81 réserves de la partie III.", "Règlement 8 des Aboriginal Affairs Planning Authority Act Regulations 1972 (autorisation d'entrée, consultation de la fiducie, rapport au Parlement).", "Aborigines Act 1889, 15 millions d'hectares réservés en 1947, titre maintenu à la Couronne : Commission australienne de réforme du droit, rapport 126, § 3.32.", "Objet du projet de loi de modification 2026 et dates de la consultation (haveyoursay.dplh.wa.gov.au) ; la page indique le 6 octobre 2026 que la consultation est close.", "Version consolidée de la loi du 28 mai 2026 toujours en vigueur au 6 octobre 2026 (legislation.wa.gov.au)."]

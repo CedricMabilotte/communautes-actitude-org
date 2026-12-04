@@ -39,7 +39,7 @@ droits:
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
 effectivite: {valeur: "contestee", note: "Les autorités russes ont interdit le Mejlis comme « extrémiste » en 2016 ; il siège depuis à Kyiv (Minority Rights Group). La Cour internationale de justice a jugé le 31 janvier 2024 que la Russie, en maintenant des restrictions au Mejlis, a violé son ordonnance de mesures conservatoires du 19 avril 2017, et a rejeté les autres demandes de l'Ukraine fondées sur la Convention sur l'élimination de la discrimination raciale. Les droits de la loi de 2021 liés aux terres et ressources de Crimée ne s'exercent pas sur un territoire hors du contrôle de l'Ukraine.", source: "https://www.icj-cij.org/node/203486"}
 chronologie:
-  - {annee: 2014, evenement: "Résolution de la Verkhovna Rada reconnaissant le peuple tatar de Crimée comme autochtone, ainsi que le Qurultay et le Mejlis (20 mars)  ; la Russie prend le contrôle de la Crimée ; l'Assemblée générale des Nations unies affirme l'intégrité territoriale de l'Ukraine (résolution 68/262, 27 mars)."}
+  - {annee: 2014, evenement: "Résolution de la Verkhovna Rada reconnaissant le peuple tatar de Crimée comme autochtone, ainsi que le Qurultay et le Mejlis (20 mars) ; la Russie prend le contrôle de la Crimée ; l'Assemblée générale des Nations unies affirme l'intégrité territoriale de l'Ukraine (résolution 68/262, 27 mars)."}
   - {annee: 2016, evenement: "Interdiction du Mejlis par les autorités russes."}
   - {annee: 2017, evenement: "Ordonnance de la Cour internationale de justice : la Russie doit s'abstenir de restreindre les institutions représentatives tatares, dont le Mejlis (19 avril)."}
   - {annee: 2021, evenement: "Loi sur les peuples autochtones de l'Ukraine (1er juillet)."}

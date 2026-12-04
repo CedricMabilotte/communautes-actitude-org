@@ -8,7 +8,7 @@ coord: [11.5, -15.9]
 type: "communaute_locale"
 types_secondaires: []
 base: "territoriale"
-population: {valeur: 2928, annee: 2009, perimetre: "habitants des 33 tabancas (villages) de l'aire, recensement de 2009 cité par l'Institut de la biodiversité et des aires protégées (IBAP) ; le plan de gestion indique 2572 habitants au recensement de 1991", source: "https://ibapgbissau.org/urok/"}
+population: {valeur: 2928, annee: 2009, perimetre: "habitants des 33 tabancas (villages) de l'aire, recensement de 2009 cité par l'Institut de la biodiversité et des aires protégées (IBAP) ; le plan de gestion indique 2 572 habitants au recensement de 1991", source: "https://ibapgbissau.org/urok/"}
 lieux: {valeur: 3, unite: "îles principales habitées (Formosa, Nago, Chediã)", annee: 2005, source: "https://ibapgbissau.org/wp-content/uploads/2022/06/Decreto-Urok-1.pdf"}
 surface_km2: {valeur: 545, annee: 2005, perimetre: "ensemble des îles Urok et de leurs espaces côtiers : 147 km² de terres, 66 km² de mangrove, 203 km² de vasières intertidales et 8 km² de chenaux profonds (préambule du décret n° 8/2005)", source: "https://ibapgbissau.org/wp-content/uploads/2022/06/Decreto-Urok-1.pdf"}
 villages: {valeur: 33, annee: 2009, perimetre: "tabancas (villages) de l'aire, recensement de 2009 ; le même nombre figure pour 1991 dans le plan de gestion", source: "https://ibapgbissau.org/urok/"}
@@ -41,12 +41,12 @@ chronologie:
   - {annee: 2001, evenement: "Début de deux ans d'expérimentation (2001-2002) de règles de gestion fondées sur les règles traditionnelles bijagó et d'un système de comités de gestion."}
   - {annee: 2003, evenement: "Plan de gestion de la zone côtière des îles Formosa, Nago et Chediã pour 2004-2008 (Bissau, novembre 2003), soumis au gouvernement."}
   - {annee: 2005, evenement: "Décrets n° 8/2005 (création de l'aire) et n° 9/2005 (plan de gestion), approuvés en Conseil des ministres le 15 avril, promulgués le 12 mai et publiés au Bulletin officiel n° 28 du 12 juillet."}
-  - {annee: 2009, evenement: "Quatrième rapport national à la Convention sur la diversité biologique : l'aire est citée au titre des aires protégées qui respectent l'article 8 j ; recensement de 2009 : 2928 habitants dans 33 tabancas."}
+  - {annee: 2009, evenement: "Quatrième rapport national à la Convention sur la diversité biologique : l'aire est citée au titre des aires protégées qui respectent l'article 8 j ; recensement de 2009 : 2 928 habitants dans 33 tabancas."}
   - {annee: 2011, evenement: "Décret-loi n° 5-A/2011 du 1er mars : révision de la loi-cadre des aires protégées, qui définit l'aire protégée communautaire (art. 4 i)."}
 fiabilite:
   verifie:
     - "Texte du décret n° 8/2005 (Bulletin officiel n° 28, supplément, 12 juillet 2005, copie publiée par l'IBAP) : art. 1 à 16, dont les zones et l'accès réservé aux résidents (art. 4 et 6), la fiscalisation et les sanctions (art. 7), la composition des organes (art. 9) et la répartition des recettes (art. 11)."
-    - "Texte du décret n° 9/2005 et du plan de gestion annexé (FAOLEX) : population de 2572 habitants dans 33 tabancas au recensement de 1991, surface de 545 km², organes de gestion (comités de tabanca, assemblées insulaires, assemblée générale, comité de gestion, conseil des anciens, comité technique)."
+    - "Texte du décret n° 9/2005 et du plan de gestion annexé (FAOLEX) : population de 2 572 habitants dans 33 tabancas au recensement de 1991, surface de 545 km², organes de gestion (comités de tabanca, assemblées insulaires, assemblée générale, comité de gestion, conseil des anciens, comité technique)."
     - "Décret-loi n° 5-A/2011 (copie publiée par l'IBAP) : art. 3 et 4 i (aire protégée communautaire), 6 et 7 (accord et négociation avec les communautés résidentes), 15 et 16 (conseil de gestion), 20 (qualité de membre d'une communauté résidente), 23 (titres d'exploitation pouvant être attribués à une communauté résidente)."
     - "Mention de l'aire dans le quatrième rapport national (2009) et dans la stratégie nationale pour la biodiversité 2015-2020 transmis au secrétariat de la Convention sur la diversité biologique."
   non_confirme:

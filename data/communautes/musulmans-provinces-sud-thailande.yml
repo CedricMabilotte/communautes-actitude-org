@@ -8,7 +8,7 @@ coord: [6.6, 101.1]
 type: "minorite_nationale"
 base: "mixte"
 types_secondaires: []
-population: {valeur: 1400000, annee: 2011, perimetre: "Thaïlandais d'ascendance malaise des provinces frontalières du Sud (Yala, Pattani, Narathiwat, Satun et Songkhla), chiffre arrondi donné par l'État dans son rapport au CERD", source: "https://docs.un.org/en/CERD/C/THA/1-3"}
+population: {valeur: 1400000, annee: 2011, perimetre: "Thaïlandais d'ascendance malaise des provinces frontalières du Sud (Yala, Pattani, Narathiwat, Satun et Songkhla, cette dernière hors du champ de la loi de 1946 et des quatre provinces de la fiche), chiffre arrondi donné par l'État dans son rapport au CERD", source: "https://docs.un.org/en/CERD/C/THA/1-3"}
 lieux: {valeur: 4, unite: "provinces", annee: 1946, source: "https://journal.uinjkt.ac.id/ahkam/article/view/30437"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}

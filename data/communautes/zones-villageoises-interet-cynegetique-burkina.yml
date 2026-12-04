@@ -15,8 +15,7 @@ villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   Une zone villageoise d'intérêt cynégétique (ZOVIC, zone de chasse villageoise) est une partie du terroir d'une communauté de base que celle-ci affecte à l'exploitation de la faune. Le régime figure dans le code forestier de 1997, puis dans la loi n° 003-2011/AN du 5 avril 2011 portant code forestier (art. 103 à 106). La création est proposée par l'organe villageois et confirmée par arrêté de l'autorité locale ; la gestion revient à des associations ou groupements villageois, qui peuvent louer la zone à des professionnels de la chasse. Une association en recense 68 en 2020, pour environ 600 km², dont 58 dans la région de l'Est ; le rapport national de 2010 et une note de la Banque mondiale de 2022 en mentionnent une centaine.
 reconnaissance_regionale: []
-reconnaissance_onu:
-  - {mecanisme: "cdb_8j", detail: "Quatrième rapport national du Burkina Faso à la Convention sur la diversité biologique (juillet 2010) : décrit les ZOVIC comme des espaces délimités par les populations locales sur leurs terroirs villageois, dont les profits sont gérés par les comités villageois de gestion de la faune (CVGF), et dénombre 75 ZOVIC dans la région de l'Est.", annee: 2010, source: "https://www.cbd.int/doc/world/bf/bf-nr-04-fr.pdf"}
+reconnaissance_onu: []
 base_nationale:
   - {instrument: "Loi n° 006/97/ADP du 31 janvier 1997 portant code forestier, art. 99 à 102 (abrogée)", nature: "loi", annee: 1997, source: "https://faolex.fao.org/docs/pdf/bkf11545.pdf"}
   - {instrument: "Loi n° 003-2011/AN du 5 avril 2011 portant code forestier au Burkina Faso, art. 103 à 106", nature: "loi", annee: 2011, source: "https://faolex.fao.org/docs/pdf/bkf106703.pdf"}

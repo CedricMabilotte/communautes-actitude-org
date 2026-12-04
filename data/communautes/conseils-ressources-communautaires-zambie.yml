@@ -15,8 +15,7 @@ villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   Fiche agrégée : elle couvre les communautés locales qui vivent dans les Game Management Areas (zones de gestion du gibier, aires protégées où l'habitat humain est admis) et dans les zones ouvertes de la Zambie. La loi n° 14 de 2015 sur la faune (Zambia Wildlife Act) permet à la communauté d'une chefferie (territoire d'un chef coutumier reconnu) de s'enregistrer auprès du ministre comme conseil communautaire des ressources (Community Resources Board). Le conseil compte sept à dix représentants élus par la communauté pour trois ans, un représentant du conseil local (city, municipal ou district council), un représentant du chef et un agent détaché par le ministre (art. 32). Il gère la faune dans les quotas fixés par le département des parcs nationaux et de la faune, nomme des gardes communautaires, négocie avec ce département les accords de cogestion avec les organisateurs de chasse et reçoit une part des recettes dans un fonds propre (art. 5, 33 et 35). Une étude de 2022 compte 36 zones de gestion du gibier et 76 conseils élus.
 reconnaissance_regionale: []
-reconnaissance_onu:
-  - {mecanisme: "cdb_8j", detail: "Sixième rapport national de la Zambie à la Convention sur la diversité biologique (soumis le 28 février 2019) : il cite les Community Resource Boards prévus par la loi sur la faune comme mécanisme de partage avec les communautés des recettes de la chasse et des concessions dans les zones de gestion du gibier, et indique que la loi est appliquée, partage des bénéfices compris", annee: 2019, source: "https://chm.cbd.int/database/record?documentID=241363"}
+reconnaissance_onu: []
 base_nationale:
   - {instrument: "Zambia Wildlife Act, 2015 (loi n° 14 de 2015), art. 5 (2) (o), 28, 32 à 35 ; en vigueur le 6 novembre 2015 (SI 84 de 2015)", nature: "loi", annee: 2015, source: "https://www.zambialaws.com/z/411-zambia-wildlife-act"}
 droits:

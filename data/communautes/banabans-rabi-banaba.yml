@@ -44,7 +44,8 @@ chronologie:
   - {annee: 2013, evenement: "Dissolution du conseil élu de Rabi ; Constitution de Fidji : terres banabanes inaliénables (art. 28)."}
   - {annee: 2023, evenement: "Le Premier ministre de Fidji nomme un administrateur du Conseil ; accord d'exploration du phosphate à Banaba avec Centrex, suspendu après les objections de la communauté."}
   - {annee: 2024, evenement: "L'administrateur impose l'enregistrement des visiteurs non banabans à Rabi."}
-  - {annee: 2025, evenement: "Le gouvernement fidjien annonce la révision du Banaban Settlement Act avant toute élection du Conseil ; la Haute Cour de Suva se déclare incompétente pour les documents relatifs à Banaba."}
+  - {annee: 2025, evenement: "Le gouvernement fidjien annonce la révision du Banaban Settlement Act avant toute élection du Conseil."}
+  - {annee: 2026, evenement: "La Haute Cour de Suva se déclare incompétente pour les documents relatifs à Banaba (décision du 6 janvier)."}
   - {annee: 2026, evenement: "Le Conseil écarte Centrex et engage une étude de faisabilité minière avec Kiribati et la société nauruane RONPHOS."}
 fiabilite:
   verifie: ["Art. 117 à 125 de la Constitution de Kiribati (texte Constitute Project, révision 2013).", "Art. 26, 28 et 30 de la Constitution de Fidji.", "Base légale et fonds de subvention du Conseil de Rabi (bureau du Premier ministre de Fidji).", "Pouvoir réglementaire du Conseil, quatre villages de Rabi et 703 personnes réinstallées en 1945 (J. McAdam, 2016).", "Population de Banaba en 2020 (recensement de Kiribati, tableau G-1).", "Dissolution du conseil élu, administrateur nommé et report des élections (PINA 2023, RNZ 2024, Fiji Sun 2025)."]

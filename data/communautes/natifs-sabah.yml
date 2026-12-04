@@ -8,7 +8,7 @@ coord: [5.3, 117.0]
 type: "peuple_autochtone"
 base: "mixte"
 types_secondaires: []
-population: {valeur: 2076500, annee: 2020, perimetre: "Citoyens résidant au Sabah classés « autres Bumiputera » (Bumiputera hors Malais), chiffre du recensement de 2020 ajusté, arrondi au millier ; comprend les groupes autochtones du Sabah et, le cas échéant, des Bumiputera d'autres États résidant au Sabah ; les Malais du Sabah (236 900) et les non-citoyens ne sont pas comptés", source: "https://open.dosm.gov.my/data-catalogue/population_state"}
+population: {valeur: 2076500, annee: 2020, perimetre: "Citoyens résidant au Sabah classés « autres Bumiputera » (Bumiputera hors Malais), chiffre du recensement de 2020 ajusté, arrondi à la centaine ; comprend les groupes autochtones du Sabah et, le cas échéant, des Bumiputera d'autres États résidant au Sabah ; les Malais du Sabah (236 900) et les non-citoyens ne sont pas comptés", source: "https://open.dosm.gov.my/data-catalogue/population_state"}
 lieux: {valeur: null, unite: "", annee: null, source: ""}
 surface_km2: {valeur: 72500, annee: 2026, perimetre: "Superficie de l'État du Sabah, ressort de la cour d'appel autochtone (s. 5 de la loi de 1992) ; valeur arrondie publiée par le portail de l'État, consulté en 2026", source: "https://sabah.gov.my/introduction"}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}

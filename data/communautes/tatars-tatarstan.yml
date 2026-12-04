@@ -8,7 +8,7 @@ coord: [55.5, 50.5]
 type: "minorite_nationale"
 base: "territoriale"
 types_secondaires: []
-population: {valeur: 2091175, annee: 2021, perimetre: "personnes résidant dans la République qui se sont déclarées tatares au recensement de 2021, soit 53,6 % des 4 004 809 habitants", source: "https://www.tatar-inform.ru/news/itogi-perepisi-2021-tatarstan-rastet-no-tatar-v-rossii-stalo-mense-5892351"}
+population: {valeur: 2091175, annee: 2021, perimetre: "personnes résidant dans la République qui se sont déclarées tatares au recensement de 2021, soit 52,2 % des 4 004 809 habitants", source: "https://www.tatar-inform.ru/news/itogi-perepisi-2021-tatarstan-rastet-no-tatar-v-rossii-stalo-mense-5892351"}
 lieux: {valeur: 1, unite: "république (sujet de la Fédération, art. 65 de la Constitution fédérale)", annee: 2020, source: "https://www.consultant.ru/document/cons_doc_LAW_28399/d027bc5c1fa488e9337111c52c7aa947104dc7ad/"}
 surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 villages: {valeur: null, annee: null, perimetre: "", source: ""}

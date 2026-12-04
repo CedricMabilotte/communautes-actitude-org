@@ -15,8 +15,7 @@ surface_km2: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   L'ordonnance 92-037 du 21 août 1992 crée les « marchés ruraux » de bois : des lieux de vente situés hors des grandes villes, administrés par une structure locale de gestion (SLG), c'est-à-dire une organisation de villageois reconnue et enregistrée par le ministre chargé des forêts. L'adhésion à la SLG est réservée aux titulaires du droit d'usage coutumier sur la zone, d'autres personnes pouvant y être admises par la SLG en cas de nécessité ; seuls ses membres peuvent y exploiter le bois à titre commercial, dans la limite d'un quota annuel. La SLG encaisse la taxe sur le transport du bois et en conserve une part, partagée avec la collectivité territoriale et le Trésor public. La loi 2004-040 portant régime forestier et le décret 2018-191 reprennent ce régime.
 reconnaissance_regionale: []
-reconnaissance_onu:
-  - {mecanisme: "cdb_8j", detail: "Troisième rapport national du Niger à la Convention sur la diversité biologique (2005) : « Plus de 600 marchés ruraux de bois sont créés sur le territoire nigérien » ; la stratégie nationale pour la biodiversité révisée (2009), transmise au même secrétariat, prévoit un bilan des marchés ruraux de bois énergie.", annee: 2005, source: "https://www.cbd.int/doc/world/ne/ne-nr-03-fr.pdf"}
+reconnaissance_onu: []
 base_nationale:
   - {instrument: "Ordonnance n° 92-037 du 21 août 1992 portant organisation de la commercialisation et du transport de bois dans les grandes agglomérations, et la fiscalité qui lui est applicable (art. 4, 8 à 12, 22, 25)", nature: "loi", annee: 1992, source: "https://faolex.fao.org/docs/pdf/ner2259.pdf"}
   - {instrument: "Décret n° 92-279/PM/MHE du 21 août 1992 portant application de l'ordonnance 92-037", nature: "loi", annee: 1992, source: "https://faolex.fao.org/docs/pdf/ner2266.pdf"}

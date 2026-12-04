@@ -15,8 +15,7 @@ villages: {valeur: null, annee: null, perimetre: "", source: ""}
 resume: >-
   Fiche agrégée : elle couvre les habitants des zones tampons, c'est-à-dire les bandes de territoire habité que l'État déclare autour d'un parc national ou d'une réserve pour que la population locale y prélève des produits forestiers. Le régime vient du quatrième amendement de 1993 à la loi de 1973 sur les parcs nationaux et du règlement de 1996 sur la gestion des zones tampons. Les usagers élisent des comités qui gèrent des forêts communautaires de zone tampon et reçoivent une part des recettes du parc ; le gardien-chef du parc (warden) enregistre, contrôle et peut dissoudre ces comités. En 2020, le Département des parcs nationaux comptait 13 zones tampons pour 5 687,78 km².
 reconnaissance_regionale: []
-reconnaissance_onu:
-  - {mecanisme: "cdb_8j", detail: "Stratégie et plan d'action nationaux pour la biodiversité 2014-2020, transmis au secrétariat de la Convention sur la diversité biologique : 12 zones tampons, 143 comités d'usagers et 4 088 groupes d'usagers en 2012 ; action PA-A4 sur la gouvernance des zones tampons.", annee: 2014, source: "https://www.cbd.int/doc/world/np/np-nbsap-v2-en.pdf"}
+reconnaissance_onu: []
 base_nationale:
   - {instrument: "National Parks and Wildlife Conservation Act, 2029 (1973)", nature: "loi", annee: 1973, source: "https://faolex.fao.org/docs/pdf/nep187181.pdf"}
   - {instrument: "National Parks and Wild Life Conservation (Fourth Amendment) Act, 2049 (1993), sections 3A à 3C, 16C et 25A", nature: "loi", annee: 1993, source: "https://faolex.fao.org/docs/pdf/nep6222.pdf"}

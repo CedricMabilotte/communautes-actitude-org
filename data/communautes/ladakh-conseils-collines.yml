@@ -38,8 +38,8 @@ chronologie:
   - {annee: 1997, evenement: "Loi du Jammu-et-Cachemire sur les conseils du Ladakh, assentiment du 8 octobre."}
   - {annee: 2003, evenement: "Conseil de Kargil, juillet."}
   - {annee: 2019, evenement: "Le Ladakh devient territoire de l'Union le 31 octobre."}
-  - {annee: 2025, evenement: "Règlements de juin sur le domicile, les réservations et les langues officielles."}
   - {annee: 2024, evenement: "Le ministère de l'Intérieur porte le nombre de districts de deux à sept (août)."}
+  - {annee: 2025, evenement: "Règlements de juin sur le domicile, les réservations et les langues officielles."}
   - {annee: 2026, evenement: "Les cinq nouveaux districts deviennent opérationnels en avril ; le 14 juillet, l'administration annonce un conseil dans chacun des sept districts."}
 fiabilite:
   verifie: ["Articles 4, 23, 24, 29, 42, 43 et 52 de la loi de 1997 (texte FAOLEX).", "Dates de création des conseils de Leh et de Kargil (Organiser, site du district de Kargil).", "Villages de 2011 (sites des districts de Leh et de Kargil) ; population de Kargil (site du district) et de Leh (Ladakh Disaster Management Authority).", "Surface du territoire (Ladakh Disaster Management Authority).", "Règlements de juin 2025 (The Wire)."]

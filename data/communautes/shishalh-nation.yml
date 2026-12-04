@@ -29,7 +29,7 @@ droits:
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "partiel", note: "Compétence législative sur l'éducation des membres sur les terres shishalhes (art. 14(1) g).", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
-  fiscalite: {valeur: "partiel", note: "Compétence législative limitée aux impôts fonciers et aux taxes locales, y compris sur les occupants et locataires non membres (art. 14(1) e)) ; la loi ne prévoit pas de pouvoir général d'imposition.", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
+  fiscalite: {valeur: "partiel", note: "Compétence législative limitée aux impôts fonciers et aux taxes locales, y compris sur les occupants et locataires non membres (art. 14(1) e) ; la loi ne prévoit pas de pouvoir général d'imposition.", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "partiel", note: "La constitution de la Nation comporte un code d'appartenance (art. 10(1) d)) ; cette attribution ne peut être transférée au district (art. 21(1)) ; le statut d'Indien reste déterminé par la Loi sur les Indiens (art. 35(2)).", source: "https://laws-lois.justice.gc.ca/fra/lois/S-6.6/TexteComplet.html"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}

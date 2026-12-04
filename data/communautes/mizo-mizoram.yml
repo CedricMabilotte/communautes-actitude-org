@@ -37,9 +37,9 @@ droits:
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
 effectivite: {valeur: "effective", note: "L'Assemblée du Mizoram a rejeté par résolution unanime le 22 août 2023 l'amendement fédéral de 2023 à la loi sur la conservation des forêts (Morung Express), puis l'a rendu applicable au Mizoram par une résolution d'août 2025 qui se fonde sur l'art. 371G (Assam Tribune, 28 août 2025) ; la loi principale de 1980, antérieure à 1986, s'applique sans résolution.", source: "https://morungexpress.com/mizoram-assembly-adopts-resolution-opposing-forest-conservation-amendment-act"}
 chronologie:
+  - {annee: 1975, evenement: "Le Mizoram Official Language Act fait du mizo la langue des usages officiels."}
   - {annee: 1986, evenement: "Accord du Mizoram signé le 30 juin avec le Mizo National Front ; 53e amendement insérant l'art. 371G."}
   - {annee: 1987, evenement: "Le Mizoram devient un État ; l'art. 371G entre en vigueur le 20 février."}
-  - {annee: 1975, evenement: "Le Mizoram Official Language Act fait du mizo la langue des usages officiels."}
   - {annee: 2023, evenement: "L'Assemblée rejette l'application de l'amendement fédéral à la loi sur la conservation des forêts."}
   - {annee: 2025, evenement: "L'Assemblée rend cet amendement applicable au Mizoram à compter de 2025."}
   - {annee: 2026, evenement: "Le 10 mars, l'Assemblée adopte à l'unanimité une résolution demandant l'inscription du mizo à la huitième annexe de la Constitution."}

@@ -33,7 +33,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "non_etablie", note: "Loi adoptée en troisième lecture le 30 janvier 2025 ; aucune évaluation indépendante du fonctionnement de Te Tōpuni Kōkōrangi ou de Te Tōpuni Ngārahu n'a été trouvée. Le ministère de la Conservation indique que Te Tōpuni Kōkōrangi recueille jusqu'au 20 octobre 2026 des premières observations pour préparer He Kawa Ora, le plan de gestion du parc. The Indigenous World 2025 (IWGIA) décrivait en 2024 le projet de loi, alors en deuxième lecture, comme un dispositif de cogouvernance du parc national.", source: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/"}
+effectivite: {valeur: "non_etablie", note: "Loi adoptée en troisième lecture le 30 janvier 2025 ; aucune évaluation indépendante du fonctionnement de Te Tōpuni Kōkōrangi ou de Te Tōpuni Ngārahu n'a été trouvée. Le ministère de la Conservation indique que Te Tōpuni Kōkōrangi a recueilli jusqu'au 20 octobre 2026 des premières observations pour préparer He Kawa Ora, le plan de gestion du parc. The Indigenous World 2025 (IWGIA) décrivait en 2024 le projet de loi, alors en deuxième lecture, comme un dispositif de cogouvernance du parc national.", source: "https://www.doc.govt.nz/parks-and-recreation/places-to-go/taranaki/places/te-papa-kura-o-taranaki/"}
 chronologie:
   - {annee: 1865, evenement: "La Couronne confisque environ 1,2 million d'acres de terres de Taranaki, dont Taranaki Maunga."}
   - {annee: 1900, evenement: "Création du parc national d'Egmont, deuxième parc national du pays."}

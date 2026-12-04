@@ -17,7 +17,7 @@ resume: >-
 reconnaissance_regionale: []
 reconnaissance_onu: []
 base_nationale:
-  - {instrument: "Andaman and Nicobar Islands (Tribal Councils) Regulation, 2009 (règlement no 1 de 2009, promulgué par le Président le 31 décembre 2009 au titre de l'article 240 de la Constitution)", nature: "loi", annee: 2009, source: "https://indiankanoon.org/doc/155130333/"}
+  - {instrument: "Andaman and Nicobar Islands (Tribal Councils) Regulation, 2009 (règlement n° 1 de 2009, promulgué par le Président le 31 décembre 2009 au titre de l'article 240 de la Constitution)", nature: "loi", annee: 2009, source: "https://indiankanoon.org/doc/155130333/"}
   - {instrument: "Andaman and Nicobar Islands (Protection of Aboriginal Tribes) Regulation, 1956, qui prévaut sur le règlement de 2009 en cas de conflit (art. 112 du règlement de 2009)", nature: "loi", annee: 1956, source: "https://indiankanoon.org/doc/155130333/"}
 droits:
   autogouvernement: {valeur: "partiel", note: "Assemblée générale de village formée des Nicobarais inscrits (art. 3-4), conseil de village de 5 à 9 sièges élu au suffrage direct avec un premier capitaine (art. 11), conseil d'île avec un capitaine en chef élu au suffrage direct (art. 52-53), règlement de 2009 ; l'administrateur du territoire peut dissoudre les conseils (art. 49 et 88) et le commissaire adjoint (Deputy Commissioner, chef de l'administration du district) peut suspendre leurs résolutions (art. 47 et 86).", source: "https://indiankanoon.org/doc/155130333/"}

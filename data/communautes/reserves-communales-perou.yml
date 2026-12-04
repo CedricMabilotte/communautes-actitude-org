@@ -34,7 +34,7 @@ droits:
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
-effectivite: {valeur: "partielle", note: "Selon Mongabay (avril 2018), neuf des dix réserves alors établies avaient signé leur contrat d'administration, celui de Huimeki restant en attente ; les dirigeants des ECA citent l'exploitation minière, pétrolière et forestière comme menaces, et le SERNANP indique avoir besoin de ressources propres pour renforcer l'organisation des réserves.", source: "https://es.mongabay.com/2018/04/peru-reservas-comunales-pueblos-indigenas/"}
+effectivite: {valeur: "partielle", note: "Selon Mongabay (avril 2018), neuf des dix réserves alors établies avaient signé leur contrat d'administration, celui de Huimeki restant alors en attente ; les dix contrats étaient signés en 2019, celui de Huimeki le 23 avril 2019 (document de travail n° 35 du SERNANP et de l'ANECAP) ; en 2018, les dirigeants des ECA citent l'exploitation minière, pétrolière et forestière comme menaces, et le SERNANP indique avoir besoin de ressources propres pour renforcer l'organisation des réserves.", source: "https://es.mongabay.com/2018/04/peru-reservas-comunales-pueblos-indigenas/"}
 chronologie:
   - {annee: 1988, evenement: "Résolution suprême 0193-88-AG-DGFF : réserve communale Yanesha (34 744,70 ha, Pasco), au bénéfice de dix communautés natives yanesha."}
   - {annee: 1997, evenement: "Loi 26834 sur les aires naturelles protégées : la réserve communale devient une catégorie du système national d'aires protégées."}

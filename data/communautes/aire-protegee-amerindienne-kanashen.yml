@@ -17,7 +17,7 @@ resume: >-
 reconnaissance_regionale: []
 reconnaissance_onu:
   - {mecanisme: "registre_apac", detail: "La base mondiale des aires protégées (WDPA, PNUE-WCMC et UICN) enregistre l'aire avec le type de gouvernance « peuples autochtones », la propriété communale et le conseil de village de Kanashen comme autorité de gestion.", annee: 2026, source: "https://www.protectedplanet.net/41053"}
-  - {mecanisme: "dnudpa", detail: "Le Guyana vote pour la Déclaration des Nations unies sur les droits des peuples autochtones (résolution 61/295).", annee: 2007, source: "https://digitallibrary.un.org/record/609197"}
+  - {mecanisme: "dnudpa", detail: "Le Guyana a voté pour la Déclaration des Nations unies sur les droits des peuples autochtones (résolution 61/295).", annee: 2007, source: "https://digitallibrary.un.org/record/609197"}
 base_nationale:
   - {instrument: "Protected Areas Act 2011 (loi n° 14 de 2011), partie V : aires protégées amérindiennes", nature: "loi", annee: 2011, source: "https://faolex.fao.org/docs/pdf/guy172057.pdf"}
   - {instrument: "Declaration of Kanashen Village as an Amerindian Protected Area, avis pris en vertu de l'art. 39, Official Gazette du 18 août 2017", nature: "loi", annee: 2017, source: "https://faolex.fao.org/docs/pdf/guy172051.pdf"}
