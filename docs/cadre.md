@@ -86,6 +86,25 @@ Chaque droit : `{valeur, note, source}`. `note` = une phrase factuelle qui cite 
 - Le statut personnel seul (droit applicable sans institution propre) ne suffit pas à entrer dans l'atlas ; des sièges réservés seuls non plus ; un organe consultatif non plus.
 - Une institution confessionnelle reconnue par la loi (conseil, assemblée, gestion de biens de mainmorte ou waqf) compte comme `autogouvernement` « partiel ».
 
+## 3 ter. Cas limites, rendus explicites (2026-12-04)
+Règles appliquées pendant le chantier qualité du 2026-12-04, jusqu'ici implicites. Chacune a été lue sur des cas réels ; les cas encore ouverts sont listés à la fin.
+**Appliquées**
+- **Consultation et consentement.** Une simple obligation de consulter donne `partiel`. `reconnu` exige un consentement ou un accord requis avant la mesure (ou un droit de veto). Une consultation réservée à un organe consultatif, sans effet juridique, reste `non_etabli`. La rubrique sera scindée en deux (décision du 2026-12-04, voir plus bas).
+- **Droit inscrit mais non appliqué.** `conteste`, jamais `non_etabli` : le texte existe, c'est son application qui manque. Ne pas mêler les deux.
+- **Droit qui n'a pas d'objet dans le régime.** `non_applicable` quand le régime ne porte que sur une ressource ou un lieu (forêt communautaire, zone de pêche, réserve) et qu'un droit de la grille n'a pas de sens pour lui : langue, éducation, statut personnel, autodétermination externe. Ce n'est pas un jugement sur l'État : un régime de gestion forestière n'a pas à avoir de langue.
+- **Organe consultatif seul.** Il ne fait ni `autogouvernement` ni `pouvoir_normatif` (cf. §0).
+- **Tutelle.** Un pouvoir exercé sous approbation préalable de l'État est `partiel`, pas `reconnu`, même si le texte l'appelle « autonomie ».
+- **Nomination par l'État.** Des juges ou des responsables nommés par l'État sur simple proposition de la communauté ne font pas `justice_propre` ou `autogouvernement` « reconnu » : `partiel` au mieux, `non_etabli` si la région ne fait que proposer.
+- **Rapport remis par l'État lui-même.** Il ne compte pas comme reconnaissance ONU ou régionale (`reconnaissance_*`) ; il se range dans `sources`.
+- **Datation de l'effectivité.** « État au <date> » ne s'écrit que sur une source datée ; sinon « au <date de la source> » ou « suite non vérifiée ».
+- **Champ `source`.** Une URL ou une liste d'URL (décision du 2026-12-04). Un fait qui s'appuie sur deux textes cite les deux.
+**Décidé, pas encore appliqué**
+- **Scission du consentement** (décision du 2026-12-04) : deux rubriques, consultation d'une part, consentement libre, préalable et éclairé d'autre part. Migration à faire par étapes : étude d'impact sur le degré calculé, les pictogrammes, les traductions, puis fiches.
+**Ouverts (à arbitrer)**
+- Les « Sixth Schedule » indiennes : `pouvoir_normatif` et `justice_propre` « reconnu » pour tous les conseils, ou graduer.
+- L'éducation des communautés autonomes espagnoles (Aragon et sept autres fiches codées `reconnu`).
+- Le `type: minorite_nationale` pour les quatorze fiches éthiopiennes.
+- L'harmonisation de `statut_personnel` entre fiches sœurs (Paraguay et mennonites, Zambie, Zimbabwe, Ghana).
 ## 4. Degré d'autonomie — CALCULÉ, jamais saisi
 
 Calculé par `scripts/generate_site.py` (fonction `degre`). Seules les valeurs `reconnu` et `partiel` comptent. Première condition remplie, de haut en bas :
