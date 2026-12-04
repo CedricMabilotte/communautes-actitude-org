@@ -26,7 +26,7 @@ droits:
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "partiel", note: "L'article LO 6314-7 du CGCT permet à la collectivité de soumettre à déclaration les transferts entre vifs de propriétés foncières et d'exercer un droit de préemption (droit d'acheter en priorité) pour préserver la cohésion sociale et le droit au logement ; le Conseil constitutionnel a exigé que la durée de résidence retenue n'excède pas la mesure strictement nécessaire (décision 2007-547 DC, considérants 60 et 61).", source: "https://www.conseil-constitutionnel.fr/decision/2007/2007547DC.htm"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
-  consultation: {valeur: "partiel", note: "La loi organique de 2007 (CGCT, art. LO 6313-3) impose la consultation du conseil territorial sur les projets de loi, d'ordonnance et de décret qui introduisent, modifient ou suppriment des dispositions particulières à la collectivité, dans un délai d'un mois réduit à quinze jours en cas d'urgence ; l'avis ne lie pas l'État.", source: "https://www.senat.fr/rap/l09-055/l09-0551.html"}
+  consultation: {valeur: "partiel", note: "La loi organique de 2007 (CGCT, art. LO 6313-3) impose la consultation du conseil territorial sur les projets de loi, d'ordonnance et de décret qui introduisent, modifient ou suppriment des dispositions particulières à la collectivité, avec un délai de quinze jours en cas d'urgence.", source: "https://www.senat.fr/rap/l09-055/l09-0551.html"}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}

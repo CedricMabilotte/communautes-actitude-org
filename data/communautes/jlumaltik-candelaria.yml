@@ -29,7 +29,7 @@ droits:
   justice_propre: {valeur: "partiel", note: "La Constitution (art. 2 A II) reconnaît une juridiction autochtone exercée par les autorités communautaires, avec validation par les juges selon la loi.", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "partiel", note: "La Constitution (art. 2 A IX) accorde l'usage préférentiel des ressources naturelles des lieux habités, sauf les domaines stratégiques et les droits acquis par des tiers.", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"}
-  consultation: {valeur: "reconnu", note: "La Constitution (art. 2 A XIII, 2024) impose une consultation visant le consentement ou l'accord ; l'arrêt 344/2025 cite l'article 6 de la Convention 169 de l'OIT.", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"}
+  consultation: {valeur: "reconnu", note: "La Constitution (art. 2 A XIII, 2024) impose une consultation visant le consentement ou l'accord .", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"}
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "partiel", note: "La loi générale des droits linguistiques (art. 4, 2003) fait des langues autochtones, dont le tsotsil, des langues nationales ayant la même validité que l'espagnol.", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGDLPI.pdf"}
   education: {valeur: "partiel", note: "La Constitution (art. 2 A VI) prévoit la participation des peuples à la construction des modèles éducatifs.", source: "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"}
