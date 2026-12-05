@@ -19,7 +19,7 @@ reconnaissance_onu: []
 base_nationale:
   - {instrument: "First Nations Voice Act 2023 (Australie-Méridionale), version du 1er janvier 2024", nature: "loi", annee: 2023, source: "https://www.legislation.sa.gov.au/__legislation/lz/c/a/first%20nations%20voice%20act%202023/current/2023.9.auth.pdf"}
 droits:
-  autogouvernement: {valeur: "partiel", note: "Six Voix locales, personnes morales élues par les membres des Premières Nations inscrits sur les listes électorales de l'État et indépendantes du gouvernement (s. 9 à 11, annexe 1) ; la Voix d'État réunit leurs coprésidents (s. 12 et 24). Ces organes ont une fonction consultative et ne gouvernent aucun territoire ni aucune population.", source: "https://www.legislation.sa.gov.au/__legislation/lz/c/a/first%20nations%20voice%20act%202023/current/2023.9.auth.pdf"}
+  autogouvernement: {valeur: "non_etabli", note: "Six Voix locales, personnes morales élues par les membres des Premières Nations inscrits sur les listes électorales de l'État et indépendantes du gouvernement (s. 9 à 11, annexe 1) ; la Voix d'État réunit leurs coprésidents (s. 12 et 24). Ces organes ont une fonction consultative et ne gouvernent aucun territoire ni aucune population.", source: "https://www.legislation.sa.gov.au/__legislation/lz/c/a/first%20nations%20voice%20act%202023/current/2023.9.auth.pdf"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
