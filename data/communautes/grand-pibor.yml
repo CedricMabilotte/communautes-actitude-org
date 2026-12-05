@@ -33,7 +33,7 @@ droits:
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
-  fiscalite: {valeur: "conteste", note: "Accord du 9 mai 2014, art. 8 (matrice de mise en œuvre) : fonds spécial de développement financé par le budget national pour la zone ; selon le rapport du Secrétaire général S/2014/708 (par. 11), l'administrateur en chef n'avait reçu aucun budget de développement en septembre 2014 ; application après le rétablissement de 2020 non établie.", source: "https://www.files.ethz.ch/isn/192325/HSBA-WP35-Greater-Pibor.pdf"}
+  fiscalite: {valeur: "conteste", note: "Accord du 9 mai 2014, art. 8 (matrice de mise en œuvre) : création d'un fonds spécial de développement financé par le budget national pour la zone. Selon l'étude Small Arms Survey (2015), le financement public était encore en attente en mars 2015 ; l'application après le rétablissement de 2020 n'est pas établie.", source: "https://www.files.ethz.ch/isn/192325/HSBA-WP35-Greater-Pibor.pdf"}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_etabli", note: "", source: ""}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}
