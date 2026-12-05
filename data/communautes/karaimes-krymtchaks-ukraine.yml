@@ -21,7 +21,7 @@ base_nationale:
   - {instrument: "Résolution de la Verkhovna Rada n° 1140-VII du 20 mars 2014 sur la garantie des droits du peuple tatar de Crimée (point 4 : soutien à la Déclaration des Nations unies ; point 8 : nomme les Karaïmes et les Krymtchaks parmi les habitants de Crimée)", nature: "loi", annee: 2014, source: "https://zakon.rada.gov.ua/laws/show/1140-18"}
   - {instrument: "Loi n° 1616-IX du 1er juillet 2021 sur les peuples autochtones de l'Ukraine (version du 31 mars 2023)", nature: "loi", annee: 2021, source: "https://zakon.rada.gov.ua/laws/show/1616-20"}
 droits:
-  autogouvernement: {valeur: "partiel", note: "Droit à l'autonomie (самоврядування) dans les affaires internes, y compris pour fixer la manière de créer des organes représentatifs, loi de 2021, art. 2, al. 2 ; ces organes n'acquièrent leurs droits qu'après une décision du Conseil des ministres fixant leur statut juridique, art. 8, al. 1 ; aucun organe karaïme ou krymtchak n'avait ce statut en janvier 2026.", source: "https://zakon.rada.gov.ua/laws/show/1616-20"}
+  autogouvernement: {valeur: "partiel", note: "Droit à l'autonomie (самоврядування) dans les affaires internes, y compris pour fixer la manière de créer des organes représentatifs, loi de 2021, art. 2, al. 2 ; ces organes n'acquièrent leurs droits qu'après une décision du Conseil des ministres fixant leur statut juridique, art. 8, al. 1.", source: "https://zakon.rada.gov.ua/laws/show/1616-20"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
