@@ -28,7 +28,7 @@ droits:
   consentement: {valeur: "partiel", note: "La création sur une terre grevée de droits exige le consentement des titulaires ou la prise en compte de ces droits (loi n° 10 de 1996, art. 35 (2)).", source: "https://faolex.fao.org/docs/pdf/tan22410.pdf"}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}
-  fiscalite: {valeur: "partiel", note: "Le groupe peut créer un fonds et y verser les droits et amendes perçus en application de l'accord (loi n° 10 de 1996, art. 40 (e)) ; ces sommes sont exclues du Fonds de développement forestier (art. 81 (c)). Lorsqu'un tribunal condamne pour une infraction portant sur des produits d'une aire communautaire, les biens confisqués et les sommes dues sont attribués au groupe, sauf complicité de celui-ci (art. 96 (2)).", source: "https://faolex.fao.org/docs/pdf/tan22410.pdf"}
+  fiscalite: {valeur: "partiel", note: "Le groupe peut créer un fonds et y verser les droits et pénalités perçus en application de l'accord (loi n° 10 de 1996, art. 40 (e)) ; ces sommes sont exclues du Fonds de développement forestier (art. 81 (c)). Lorsqu'un tribunal condamne pour une infraction portant sur des produits d'une aire communautaire, les biens confisqués, les indemnités et les sommes égales à dix fois les redevances éludées sont attribués au groupe, sauf s'il a aidé ou encouragé l'infraction (art. 96 (2)).", source: "https://faolex.fao.org/docs/pdf/tan22410.pdf"}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}

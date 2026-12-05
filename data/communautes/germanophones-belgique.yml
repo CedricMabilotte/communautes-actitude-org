@@ -19,8 +19,8 @@ reconnaissance_onu: []
 base_nationale:
   - {instrument: "Constitution de la Belgique (1994), art. 2, 4, 67, 115, 121, 130, 139, 170 et 176, texte révisé jusqu'en 2014", nature: "constitution", annee: 1994, source: "https://www.constituteproject.org/constitution/Belgium_2014"}
 droits:
-  autogouvernement: {valeur: "reconnu", note: "Parlement et gouvernement de la Communauté germanophone, Constitution, art. 115 et 121 ; le parlement compte 25 membres élus au suffrage direct à la proportionnelle, dernières élections le 9 juin 2024.", source: "https://www.constituteproject.org/constitution/Belgium_2014"}
-  pouvoir_normatif: {valeur: "reconnu", note: "Le parlement règle par décret (loi fédérée) les matières culturelles, les matières personnalisables (santé, aide aux personnes, famille), l'enseignement et l'emploi des langues dans l'enseignement, Constitution, art. 130 ; il exerce par décrets concordants avec la Région wallonne des compétences de celle-ci, art. 139.", source: "https://www.constituteproject.org/constitution/Belgium_2014"}
+  autogouvernement: {valeur: "reconnu", note: "Parlement et gouvernement de la Communauté germanophone, Constitution, art. 115 et 121, dont la composition et le fonctionnement sont fixés par la loi ; les parlementaires sont élus directement (art. 116).", source: "https://www.constituteproject.org/constitution/Belgium_2014"}
+  pouvoir_normatif: {valeur: "reconnu", note: "Le parlement règle par décret (loi fédérée) les matières culturelles, les matières personnalisables, l'enseignement dans les limites de l'article 127 et l'emploi des langues dans l'enseignement, Constitution, art. 130 ; ces décrets ont force de loi dans la région de langue allemande. Il peut aussi exercer, par accord commun avec le Parlement wallon, des compétences de la Région wallonne, art. 139.", source: "https://www.constituteproject.org/constitution/Belgium_2014"}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
   ressources: {valeur: "non_etabli", note: "", source: ""}
