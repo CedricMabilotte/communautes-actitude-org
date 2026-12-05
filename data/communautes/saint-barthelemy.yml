@@ -31,7 +31,7 @@ droits:
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_etabli", note: "", source: ""}
   education: {valeur: "non_etabli", note: "", source: ""}
-  fiscalite: {valeur: "reconnu", note: "La collectivité fixe les impôts, droits et taxes et perçoit le produit des impositions qu'elle établit (CGCT, art. LO 6214-3, I, 1°) ; l'État peut instituer des taxes liées à ses missions de sécurité aérienne et de communications électroniques (art. LO 6214-4, III).", source: "https://www.conseil-constitutionnel.fr/decision/2007/2007547DC.htm"}
+  fiscalite: {valeur: "reconnu", note: "La collectivité reçoit le produit des impositions qu'elle établit sur son territoire (CGCT, art. LO 6214-3, I, 1°, cité dans la décision 2007-547 DC du Conseil constitutionnel). Le Conseil a censuré les mots qui bornaient le pouvoir de l'État d'instituer des taxes à la sécurité aérienne et aux communications électroniques (art. LO 6214-4, III).", source: "https://www.conseil-constitutionnel.fr/decision/2007/2007547DC.htm"}
   representation: {valeur: "reconnu", note: "La loi organique de 2007 crée un siège de sénateur propre à Saint-Barthélemy.", source: "https://www.senat.fr/rap/l06-025-1/l06-025-1_mono.html"}
   statut_personnel: {valeur: "partiel", note: "L'article LO 6214-4 (I, 1°) du CGCT, dans le texte en vigueur depuis le 19 novembre 2015, soumet l'accès au régime fiscal local à une résidence d'au moins cinq ans sur l'île pour les personnes physiques, et à une condition équivalente pour les personnes morales ; ce statut de résidence est limité à la fiscalité.", source: "https://www.senat.fr/rap/l06-025-1/l06-025-1_mono.html"}
   autodetermination_externe: {valeur: "non_etabli", note: "", source: ""}

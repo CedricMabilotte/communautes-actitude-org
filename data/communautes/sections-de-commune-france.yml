@@ -30,7 +30,7 @@ droits:
   consentement: {valeur: "non_etabli", note: "", source: ""}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}
-  fiscalite: {valeur: "partiel", note: "Quand une commission syndicale est constituée, le budget de la section est un budget annexe de la commune, que le conseil municipal peut modifier (CGCT, art. L. 2412-1) ; les revenus en espèces y figurent et les membres ne peuvent pas les percevoir (art. L. 2411-10). La section acquitte les taxes foncières sur ses biens (Code général des impôts, art. 1401).", source: "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-territoire-communal/ladministration-des-sections-de-communes"}
+  fiscalite: {valeur: "partiel", note: "Quand une commission syndicale est constituée, le budget de la section est un budget annexe de la commune, que le conseil municipal peut modifier (CGCT, art. L. 2412-1) ; les revenus en espèces y figurent et les membres ne peuvent pas les percevoir (art. L. 2411-10). Le paiement des taxes foncières sur les biens sectionaux est à la charge de la section, propriétaire de ces biens.", source: "https://www.collectivites-locales.gouv.fr/connaitre-les-acteurs-et-les-institutions/structures-territoriales/les-communes/le-territoire-communal/ladministration-des-sections-de-communes"}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
