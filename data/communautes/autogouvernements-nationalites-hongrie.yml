@@ -22,7 +22,7 @@ base_nationale:
   - {instrument: "Loi CLXXIX de 2011 sur les droits des nationalités", nature: "loi", annee: 2011, source: "https://njt.hu/translation/J2011T0179P_20171221_FINrev.pdf"}
   - {instrument: "Loi CCIII de 2011 sur l'élection des membres de l'Assemblée nationale (mandat préférentiel et porte-parole des nationalités)", nature: "loi", annee: 2011, source: "https://www.world-autonomies.info/non-territorial-autonomies/hungary"}
 droits:
-  autogouvernement: {valeur: "reconnu", note: "Les nationalités ont le droit de créer des autogouvernements locaux et nationaux, Loi fondamentale, art. XXIX, al. 2 ; la loi CLXXIX de 2011 fixe les règles de leur élection ; en 2019, 574 autogouvernements locaux et 27 territoriaux pour ces onze nationalités, plus un autogouvernement national par nationalité (Office national des élections, cité par B. Dobos, 2022).", source: "https://www.constituteproject.org/constitution/Hungary_2016"}
+  autogouvernement: {valeur: "reconnu", note: "Les nationalités ont le droit de créer des autogouvernements locaux et nationaux (Loi fondamentale, art. XXIX, al. 2) ; la loi CLXXIX de 2011 prévoit des autogouvernements de commune, régionaux et nationaux élus au suffrage direct (art. 50), une élection locale étant convoquée si le recensement compte au moins trente personnes de la nationalité (art. 56, al. 1).", source: "https://www.constituteproject.org/constitution/Hungary_2016"}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
   terres: {valeur: "non_etabli", note: "", source: ""}
