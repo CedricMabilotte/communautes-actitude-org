@@ -29,7 +29,7 @@ droits:
   consentement: {valeur: "partiel", note: "Les activités annoncées par un tiers ne peuvent être modifiées sans le consentement des populations concernées (art. 19, al. 3).", source: "https://faolex.fao.org/docs/pdf/gbs16728.pdf"}
   langue: {valeur: "non_applicable", note: "", source: ""}
   education: {valeur: "non_applicable", note: "", source: ""}
-  fiscalite: {valeur: "partiel", note: "Le produit de l'impôt foncier dû sur les concessions revient pour 20 % aux communautés locales (art. 40, al. 1 b), qui gèrent et administrent cette part (art. 44 e) ; les concessions de 5 hectares ou moins en sont exonérées (art. 41, al. 2).", source: "https://faolex.fao.org/docs/pdf/gbs16728.pdf"}
+  fiscalite: {valeur: "partiel", note: "Le produit de l'impôt foncier dû sur les concessions revient pour 20 % aux communautés locales (loi n° 5/98, art. 40, al. 1 b) ; les concessions de 5 hectares ou moins en sont exonérées (art. 41, al. 2). Les communautés gèrent et administrent aussi la part des recettes de taxes qui leur revient selon la loi (art. 44 e).", source: "https://faolex.fao.org/docs/pdf/gbs16728.pdf"}
   representation: {valeur: "non_etabli", note: "", source: ""}
   statut_personnel: {valeur: "non_applicable", note: "", source: ""}
   autodetermination_externe: {valeur: "non_applicable", note: "", source: ""}
