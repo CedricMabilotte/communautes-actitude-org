@@ -4,7 +4,7 @@ endonyme: ""
 territoire: "Huit réserves de l'Amazonie péruvienne (Loreto, Ucayali, Huánuco, Madre de Dios, Cusco)"
 etats: ["Pérou"]
 region: "ameriques"
-coord: [-9.4, -73.2]
+coord: [-9.0, -73.0]
 type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []

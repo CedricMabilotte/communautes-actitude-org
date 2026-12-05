@@ -4,7 +4,7 @@ endonyme: ""
 territoire: "Îles Andaman-et-Nicobar (territoire de l'Union)"
 etats: ["Inde"]
 region: "asie"
-coord: [11.9, 92.7]
+coord: [12.0, 93.0]
 type: "peuple_tribal"
 base: "territoriale"
 types_secondaires: []

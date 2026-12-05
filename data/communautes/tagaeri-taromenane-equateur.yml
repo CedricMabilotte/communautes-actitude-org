@@ -4,7 +4,7 @@ endonyme: ""
 territoire: "Zone intangible Tagaeri-Taromenane (ZITT), Parc national Yasuní et territoire waorani, provinces d'Orellana et de Pastaza"
 etats: ["Équateur"]
 region: "ameriques"
-coord: [-1.3, -76.3]
+coord: [-1.0, -76.0]
 type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []

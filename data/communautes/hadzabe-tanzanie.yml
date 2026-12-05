@@ -4,7 +4,7 @@ endonyme: "Hadzabe"
 territoire: "Vallée de Yaeda et bassin du lac Eyasi (nord de la Tanzanie)"
 etats: ["Tanzanie"]
 region: "afrique"
-coord: [-3.8, 35.2]
+coord: [-4.0, 35.0]
 type: "peuple_autochtone"
 base: "territoriale"
 types_secondaires: []

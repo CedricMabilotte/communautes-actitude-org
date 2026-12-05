@@ -4,7 +4,7 @@ endonyme: ""
 territoire: "Village de Mendha-Lekha, taluka de Dhanora, district de Gadchiroli (Maharashtra)"
 etats: ["Inde"]
 region: "asie"
-coord: [20.3, 80.3]
+coord: [20.0, 80.0]
 type: "peuple_tribal"
 base: "territoriale"
 types_secondaires: []
