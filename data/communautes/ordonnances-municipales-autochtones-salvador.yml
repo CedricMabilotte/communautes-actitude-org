@@ -33,7 +33,7 @@ droits:
   ressources: {valeur: "non_etabli", note: "", source: ""}
   consultation: {valeur: "partiel", note: "Toute activité, entreprise ou projet touchant la terre, le territoire ou les ressources de la communauté doit lui être soumis au préalable, par ses représentants propres ; la consultation est « libre, préalable et éclairée » et ses résultats sont pesés selon le droit de la communauté à définir son destin (ordonnance d'Izalco, art. 23, 2012). La portée est municipale et le texte ne prévoit pas de veto.", source: "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2012/04/96747.PDF"}
   consentement: {valeur: "non_etabli", note: "", source: ""}
-  langue: {valeur: "partiel", note: "La mairie promeut la préservation et la diffusion du nahuat, en coordination avec le ministère de l'Éducation (ordonnance d'Izalco, art. 10, 2012). Le nahuat n'a pas de statut officiel.", source: "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2012/04/96747.PDF"}
+  langue: {valeur: "partiel", note: "La mairie promeut la préservation et la diffusion du nahuat et peut coordonner son action avec le ministère de l'Éducation (ordonnance d'Izalco, art. 10, 2012). Le nahuat n'a pas de statut officiel.", source: "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2010-2019/2012/04/96747.PDF"}
   education: {valeur: "non_etabli", note: "", source: ""}
   fiscalite: {valeur: "non_etabli", note: "", source: ""}
   representation: {valeur: "non_etabli", note: "", source: ""}
