@@ -33,7 +33,7 @@ droits:
   autogouvernement: {valeur: "non_etabli", note: "", source: ""}
   pouvoir_normatif: {valeur: "non_etabli", note: "", source: ""}
   justice_propre: {valeur: "non_etabli", note: "", source: ""}
-  terres: {valeur: "partiel", note: "Art. 63 de la Constitution de 2010 : les terres communautaires appartiennent aux communautés identifiées par l'ethnie ou la culture, y compris les terres ancestrales et les pâturages ; les terres publiques en sont exclues. Disposition générale (catégorie constitutionnelle) : aucun instrument ne nomme les Endorois et aucun enregistrement de terres endorois n'a été trouvé. Les terres du lac Bogoria restent une réserve ; la restitution demandée en 2009 n'a pas eu lieu.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
+  terres: {valeur: "partiel", note: "Art. 63 de la Constitution de 2010 : les terres communautaires appartiennent aux communautés identifiées par l'ethnie ou la culture, y compris les terres ancestrales et les pâturages ; les terres publiques en sont exclues. Disposition générale (catégorie constitutionnelle) : aucun instrument ne nomme les Endorois et aucun enregistrement de terres endorois n'a été trouvé.", source: "https://www.constituteproject.org/constitution/Kenya_2010?lang=en"}
   ressources: {valeur: "non_etabli", note: "", source: ""}
   consultation: {valeur: "non_etabli", note: "", source: ""}
   consentement: {valeur: "non_etabli", note: "", source: ""}
